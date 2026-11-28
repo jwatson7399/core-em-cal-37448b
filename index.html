@@ -147,9 +147,9 @@ h2:first-child{margin-top:4px}
 .weekbar{display:flex;align-items:center;gap:8px;margin:8px 4px 8px}
 .weekbar .lbl{flex:1;font-weight:700}
 .smallbtn{font-size:14px;font-weight:600;padding:0 14px;min-height:44px;border-radius:999px;background:var(--card2)}
-.strip{display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 7.5%;scrollbar-width:none;-webkit-overflow-scrolling:touch;flex:1 1 auto;min-height:160px;align-items:stretch;overscroll-behavior-x:contain;touch-action:pan-x}
+.strip{display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 9%;scrollbar-width:none;-webkit-overflow-scrolling:touch;flex:1 1 auto;min-height:160px;align-items:stretch;overscroll-behavior-x:contain;touch-action:pan-x}
 .strip::-webkit-scrollbar{display:none}
-.day{flex:0 0 85%;scroll-snap-align:center;scroll-snap-stop:always;background:var(--card2);border-radius:20px;padding:14px;height:auto;min-height:0;max-height:100%;overflow:hidden;display:flex;flex-direction:column}
+.day{flex:0 0 100%;box-sizing:border-box;scroll-snap-align:center;scroll-snap-stop:always;background:var(--card2);border-radius:20px;padding:14px;height:auto;min-height:0;max-height:100%;overflow:hidden;display:flex;flex-direction:column}
 .day h3{margin:0 0 10px;font-size:18px;display:flex;align-items:center;gap:8px}
 .day.is-today h3 .tb{font-size:12px;background:var(--accent);color:var(--accentText);padding:2px 8px;border-radius:999px}
 .day .row{background:var(--card)}
@@ -974,20 +974,27 @@ function snappedDay() {
   const root = $("#strip");
   if (!root) return null;
   const cards = root.querySelectorAll(".day[data-date]");
-  const left = root.getBoundingClientRect().left;
+  const r = root.getBoundingClientRect();
+  const mid = r.left + r.width / 2;
   let best = null, bestDist = Infinity;
   for (const el of cards) {
-    const dist = Math.abs(el.getBoundingClientRect().left - left);
+    const c = el.getBoundingClientRect();
+    const dist = Math.abs(c.left + c.width / 2 - mid);
     if (dist < bestDist) { bestDist = dist; best = el; }
   }
   return best ? best.dataset.date : null;
 }
+/* Wait until the strip has stopped moving before touching the page, so redraws
+   never interrupt the browser's own snapping. */
 function onStripScroll() {
   if (programmatic) return;
-  const day = snappedDay();
-  if (!day || day === S.selected) return;
-  S.selected = day;
-  updateCalendarChrome();
+  clearTimeout(onStripScroll.t);
+  onStripScroll.t = setTimeout(() => {
+    const day = snappedDay();
+    if (!day || day === S.selected) return;
+    S.selected = day;
+    updateCalendarChrome();
+  }, 90);
 }
 function scrollStripTo(date, smooth) {
   const el = document.querySelector(`#strip .day[data-date="${date}"]`);
