@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T08:40:44-05:00",
+  "generatedAt": "2026-11-29T10:43:16-05:00",
   "dataAsOf": "Sunday, November 29, 2026, 8:40 AM ET",
   "today": "2026-11-29",
   "igPaused": false,
@@ -1722,8 +1722,8 @@
           "href": "https://drive.google.com/file/d/1-2ewmAvEqWSL4lofCvb8Wu2_LgtFZ6c2/view"
         }
       ],
-      "sheetStatus": "READY",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-11-28 9:47 AM ET",
+      "posted": true,
       "thumb": "asset:dress-ig.jpg",
       "ratio": "800/1422"
     },
