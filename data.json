@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T11:33:55-05:00",
+  "generatedAt": "2026-11-29T11:42:26-05:00",
   "dataAsOf": "Sunday, November 29, 2026, 8:40 AM ET",
   "today": "2026-11-29",
   "igPaused": false,
@@ -813,8 +813,8 @@
       "ratio": "800/999"
     },
     {
-      "id": "2026-11-29|X|Wound Irrigation in the ED: A Simple Hack for Better Pressure, More Volume, and Less Splash",
-      "date": "2026-11-29",
+      "id": "unscheduled|X|Wound Irrigation in the ED: A Simple Hack for Better Pressure, More Volume, and Less Splash",
+      "date": "unscheduled",
       "platform": "X",
       "title": "Wound Irrigation in the ED: A Simple Hack for Better Pressure, More Volume, and Less Splash",
       "format": "carousel",
@@ -842,11 +842,10 @@
           "file": "media/bag-and-guard/card3.jpg"
         }
       ],
-      "sheetStatus": "CARDS MADE. Post time: 12:00 PM ET. Moved 2026-11-29 from Wed 12/2 8:00 AM ET to Sun 11/29 12:00 PM ET (Julian: post today as soon as practical, after the residency lecture X post was placed on hold). Earlier: moved 2026-11-28 from Sat 11/28 7:30 PM to Wed 12/2 8:00 AM, the next open X day (Julian: post early, not 7:30 PM). Moved for 4-week timing test 2026-11-26, was Sat 2026-11-28, no set time. Unposted cards (Content Log row 47, REVIEW). A Bag & Guard video was already posted 2026-11-15, so this is the card set only. Text and media unchanged.",
+      "sheetStatus": "HOLD / unscheduled. Duplicate topic of the posted Bag & Guard video (2026-11-15). Julian 2026-11-29. No new date. Was Sun 11/29/2026 12:00 PM ET.",
       "posted": false,
       "thumb": "asset:bag-cards.jpg",
-      "ratio": "800/800",
-      "time": "12:00 PM ET"
+      "ratio": "800/800"
     },
     {
       "id": "2026-12-01|X|Point-of-Care Ultrasound for Suspected Pulmonary Embolism",
