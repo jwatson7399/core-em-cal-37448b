@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T13:09:12-05:00",
+  "generatedAt": "2026-11-29T17:50:00-05:00",
   "dataAsOf": "Sunday, November 29, 2026, 8:40 AM ET",
   "today": "2026-11-29",
   "igPaused": false,
@@ -1014,30 +1014,30 @@
       "media": [
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1uQ7Xsz-sppapjP0SELcRbrsDt0JTDTuT/view"
+          "href": "https://drive.google.com/file/d/1yjfwcDZnM2fuSfib1gKSVjhcFcznRhvd/view"
         },
         {
           "label": "Card 1",
-          "href": "https://drive.google.com/file/d/1M77Rq7FQ7DjbOHK7TFKWKHCEWN2nF9AL/view"
+          "href": "https://drive.google.com/file/d/17VEO2DKFSohtWmT8L8XGAETeze5OF46s/view"
         },
         {
           "label": "Card 2",
-          "href": "https://drive.google.com/file/d/1Y2_9WmkFLPkJlvfsg3aR_BlwMkKB5Ldz/view"
+          "href": "https://drive.google.com/file/d/1sAbOcuMrC3PRr5rX230u4YsxvUGDCgck/view"
         },
         {
           "label": "Card 3",
-          "href": "https://drive.google.com/file/d/1XX_lADQvILQlHlDNiC9IbX4PCemsOu6x/view"
+          "href": "https://drive.google.com/file/d/1xu5slUyRBjm0pXEtc0C6b-TpkytH-vWV/view"
         },
         {
           "label": "Card 4",
-          "href": "https://drive.google.com/file/d/19cwHTkQqYpIEOTR34TrgxdQhsqPaflY3/view"
+          "href": "https://drive.google.com/file/d/1aU9jm85TnBFc9rcxk2ufUcAgiIkmOV2-/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 1:30 PM ET. Moved 2026-11-29 from Tue 2027-01-19 to Sun 2026-11-29 1:30 PM ET so Julian can post the 4-card set today (today's X slot was empty). Cards normalized to 1080x1350 (scale to fit, pad with each card's edge background; no crop). Julian posts it himself. Instagram Jan 19 slot left unchanged.",
+      "sheetStatus": "READY. Post time: 6:30 PM ET tonight. The earlier 1:30 PM ET slot on Sun 11/29 had passed; Julian will post tonight. Final approved set 2026-11-29 (t395u): card 1 is the v2 ChatGPT design Julian picked; cards 2-4 are the audited v7. New Drive files are in the final subfolder; earlier uploads kept but no longer referenced. Instagram Jan 19 slot left unchanged.",
       "posted": false,
       "thumb": "asset:txa-crash2-card1.jpg",
       "ratio": "1080/1350",
-      "time": "1:30 PM ET"
+      "time": "6:30 PM ET"
     },
     {
       "id": "2027-01-23|X|Classic EM: Prehospital TXA for Severe Trauma? (PATCH-Trauma)",
