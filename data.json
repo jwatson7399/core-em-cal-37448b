@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T11:42:26-05:00",
+  "generatedAt": "2026-11-29T13:09:12-05:00",
   "dataAsOf": "Sunday, November 29, 2026, 8:40 AM ET",
   "today": "2026-11-29",
   "igPaused": false,
@@ -1003,19 +1003,41 @@
       "ratio": ""
     },
     {
-      "id": "2027-01-19|X|Classic EM: TXA for Bleeding Trauma Patients? (CRASH-2)",
-      "date": "2027-01-19",
+      "id": "2026-11-29|X|Classic EM: TXA for Bleeding Trauma Patients? (CRASH-2)",
+      "date": "2026-11-29",
       "platform": "X",
       "title": "Classic EM: TXA for Bleeding Trauma Patients? (CRASH-2)",
       "format": "carousel",
       "slotType": "X",
       "author": "Michael Mojica, MD",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "TO MAKE",
+      "postText": "TXA in bleeding trauma comes with a clock.\n\nCRASH-2 enrolled patients up to 8 hours after injury.\nThe benefit didn't last that long.\n\nWhen you give it matters as much as whether you give it.\nSwipe for the window.\n\nDr. Michael Mojica and Dr. Jude Luke break down CRASH-2:\nhttps://coreem.net/journal-reviews/txa-for-bleeding-trauma-patients-crash-2/\n#FOAMed #EmergencyMedicine",
+      "media": [
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1uQ7Xsz-sppapjP0SELcRbrsDt0JTDTuT/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1M77Rq7FQ7DjbOHK7TFKWKHCEWN2nF9AL/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1Y2_9WmkFLPkJlvfsg3aR_BlwMkKB5Ldz/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1XX_lADQvILQlHlDNiC9IbX4PCemsOu6x/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/19cwHTkQqYpIEOTR34TrgxdQhsqPaflY3/view"
+        }
+      ],
+      "sheetStatus": "READY. Post time: 1:30 PM ET. Moved 2026-11-29 from Tue 2027-01-19 to Sun 2026-11-29 1:30 PM ET so Julian can post the 4-card set today (today's X slot was empty). Cards normalized to 1080x1350 (scale to fit, pad with each card's edge background; no crop). Julian posts it himself. Instagram Jan 19 slot left unchanged.",
       "posted": false,
-      "thumb": "",
-      "ratio": ""
+      "thumb": "asset:txa-crash2-card1.jpg",
+      "ratio": "1080/1350",
+      "time": "1:30 PM ET"
     },
     {
       "id": "2027-01-23|X|Classic EM: Prehospital TXA for Severe Trauma? (PATCH-Trauma)",
