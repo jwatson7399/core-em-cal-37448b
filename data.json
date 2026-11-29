@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T11:59:12-05:00",
-  "dataAsOf": "Saturday, November 28, 2026, 8:33 AM ET",
-  "today": "2026-11-28",
+  "generatedAt": "2026-11-29T08:40:44-05:00",
+  "dataAsOf": "Sunday, November 29, 2026, 8:40 AM ET",
+  "today": "2026-11-29",
   "igPaused": false,
   "posts": [
     {
@@ -753,6 +753,27 @@
       "textStatus": "awaiting_ok"
     },
     {
+      "id": "2026-11-28|X|EKG 13176 LVAD VT",
+      "date": "2026-11-28",
+      "platform": "X",
+      "title": "EKG 13176 LVAD VT",
+      "format": "video",
+      "slotType": "EKG series",
+      "author": "Jonathan Kobles, MD",
+      "postText": "Wide, regular, fast with an LVAD: VT until proven otherwise.\n\nContinuous flow lets VT be tolerated, so symptoms can be vague.\nStable? Check for suction first.\nShock with AP pads, never over the pump.\n\nEKG: Jonathan Kobles, MD\nhttps://coreem.net/ekgs/13176/\n#FOAMed",
+      "media": [
+        {
+          "label": "Video (X 9:16 v3, 3:40)",
+          "href": "https://drive.google.com/file/d/1DHL_wIQa5FvaBdT2Mx_DJWZbZqYRHQes/view"
+        }
+      ],
+      "sheetStatus": "READY / POSTED",
+      "posted": true,
+      "thumb": "asset:ekg13176-x.jpg",
+      "ratio": "800/1422",
+      "time": "10:00 AM ET"
+    },
+    {
       "id": "2026-11-25|X|Hemoptysis",
       "date": "2026-11-25",
       "platform": "X",
@@ -822,7 +843,7 @@
           "file": "media/bag-and-guard/card3.jpg"
         }
       ],
-      "sheetStatus": "CARDS MADE. Post time: 8:00 AM ET. Moved 2026-11-28 from Sat 11/28 (Julian: post early, not 7:30 PM) to the next open X day, Wed 12/2.",
+      "sheetStatus": "CARDS MADE",
       "posted": false,
       "thumb": "asset:bag-cards.jpg",
       "ratio": "800/800",
@@ -3008,7 +3029,7 @@
           "href": "https://drive.google.com/file/d/1OxwjLBHdqtttrjflq_jxqEsyWuRA4ob8/view | IG 9:16 v3 (2:58)"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. EKG series pilot. v3 (2026-11-28): paced one-line-at-a-time teaching text and infographics, 2:58. v2 kept: https://drive.google.com/file/d/1eKHXNdA3Z55jBVa7e-MXjwzHP77tYcpU/view. The X 9:16 v3 cut (3:40) posts on X Sat 11/28 10:00 AM ET. Julian has not yet approved v3 for IG.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. EKG series pilot. Slotted 2026-11-27 in the next open ~10 AM IG day after Ep 212 (Sat 12-19). v3 (2026-11-28): paced one-line-at-a-time teaching text and infographics, 2:58, Drive https://drive.google.com/file/d/1OxwjLBHdqtttrjflq_jxqEsyWuRA4ob8/view (Content Log row 57). v2 kept: https://drive.google.com/file/d/1eKHXNdA3Z55jBVa7e-MXjwzHP77tYcpU/view (id 1eKHXNdA3Z55jBVa7e-MXjwzHP77tYcpU). v1 kept: https://drive.google.com/file/d/196srHE24S4kOfQOosqfe2Mb_9tYQkKMK/view. The X 9:16 v3 cut (3:40) posts on X Sat 11/28 10:00 AM ET. Julian has not yet approved v3 for IG.",
       "posted": false,
       "thumb": "asset:ekg13176-ig.jpg",
       "ratio": "800/1422",
@@ -3035,27 +3056,6 @@
       "ratio": "800/1422",
       "time": "10:00 AM ET",
       "textStatus": "awaiting_ok"
-    },
-    {
-      "id": "2026-11-28|X|EKG 13176 LVAD VT",
-      "date": "2026-11-28",
-      "platform": "X",
-      "title": "EKG 13176 LVAD VT",
-      "format": "video",
-      "slotType": "EKG series",
-      "author": "Jonathan Kobles, MD",
-      "postText": "Wide, regular, fast with an LVAD: VT until proven otherwise.\n\nContinuous flow lets VT be tolerated, so symptoms can be vague.\nStable? Check for suction first.\nShock with AP pads, never over the pump.\n\nEKG: Jonathan Kobles, MD\nhttps://coreem.net/ekgs/13176/\n#FOAMed",
-      "media": [
-        {
-          "label": "Video (X 9:16 v3, 3:40)",
-          "href": "https://drive.google.com/file/d/1DHL_wIQa5FvaBdT2Mx_DJWZbZqYRHQes/view"
-        }
-      ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET (Julian asked to post today, t361u; X Premium confirmed, t362u). X 9:16 v3 cut, 220.7 s (3:40). Julian posts it himself. IG v3 cut (2:58) stays slotted Sun 12/20.",
-      "posted": false,
-      "thumb": "asset:ekg13176-x.jpg",
-      "ratio": "800/1422",
-      "time": "10:00 AM ET"
     }
   ],
   "replies": [
