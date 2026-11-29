@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T10:43:16-05:00",
+  "generatedAt": "2026-11-29T11:23:58-05:00",
   "dataAsOf": "Sunday, November 29, 2026, 8:40 AM ET",
   "today": "2026-11-29",
   "igPaused": false,
@@ -731,8 +731,8 @@
       "ratio": ""
     },
     {
-      "id": "2026-11-29|X|Residency lecture 01 Creepy Crawlies (Edom Girma, MD)",
-      "date": "2026-11-29",
+      "id": "unscheduled|X|Residency lecture 01 Creepy Crawlies (Edom Girma, MD)",
+      "date": "unscheduled",
       "platform": "X",
       "title": "Residency lecture 01 Creepy Crawlies (Edom Girma, MD)",
       "format": "video",
@@ -745,11 +745,10 @@
           "href": "https://drive.google.com/file/d/1J7o9dkfNVepN4lxKi485tSzB2t_-A0WY/view"
         }
       ],
-      "sheetStatus": "READY",
+      "sheetStatus": "HOLD / unscheduled. Pending Edom Girma's final review. No new date. Was Sun 11/29/2026 8:00 AM ET.",
       "posted": false,
       "thumb": "asset:lecture-x.jpg",
       "ratio": "4/5",
-      "time": "8:00 AM ET",
       "textStatus": "awaiting_ok"
     },
     {
@@ -814,8 +813,8 @@
       "ratio": "800/999"
     },
     {
-      "id": "2026-12-02|X|Wound Irrigation in the ED: A Simple Hack for Better Pressure, More Volume, and Less Splash",
-      "date": "2026-12-02",
+      "id": "2026-11-29|X|Wound Irrigation in the ED: A Simple Hack for Better Pressure, More Volume, and Less Splash",
+      "date": "2026-11-29",
       "platform": "X",
       "title": "Wound Irrigation in the ED: A Simple Hack for Better Pressure, More Volume, and Less Splash",
       "format": "carousel",
@@ -843,11 +842,11 @@
           "file": "media/bag-and-guard/card3.jpg"
         }
       ],
-      "sheetStatus": "CARDS MADE",
+      "sheetStatus": "CARDS MADE. Post time: 12:00 PM ET. Moved 2026-11-29 from Wed 12/2 8:00 AM ET to Sun 11/29 12:00 PM ET (Julian: post today as soon as practical, after the residency lecture X post was placed on hold). Earlier: moved 2026-11-28 from Sat 11/28 7:30 PM to Wed 12/2 8:00 AM, the next open X day (Julian: post early, not 7:30 PM). Moved for 4-week timing test 2026-11-26, was Sat 2026-11-28, no set time. Unposted cards (Content Log row 47, REVIEW). A Bag & Guard video was already posted 2026-11-15, so this is the card set only. Text and media unchanged.",
       "posted": false,
       "thumb": "asset:bag-cards.jpg",
       "ratio": "800/800",
-      "time": "8:00 AM ET"
+      "time": "12:00 PM ET"
     },
     {
       "id": "2026-12-01|X|Point-of-Care Ultrasound for Suspected Pulmonary Embolism",
@@ -1678,10 +1677,10 @@
       "media": [
         {
           "label": "Video",
-          "href": "https://drive.google.com/file/d/1XlGHmjZ3-43IgG22HbhSi-UIMYpmCt-W/view"
+          "href": "https://drive.google.com/file/d/17-wo-aGexR27f2K6vLaiLbgqh327cOcn/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Moved 2026-11-26 from Thu 2026-11-26 to Fri 2026-12-18 to follow the X remake (Mon 11-30 already has the Ep 218 SCAPE catch-up).",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Moved 2026-11-26 from Thu 2026-11-26 to Fri 2026-12-18 to follow the X remake (Mon 11-30 already has the Ep 218 SCAPE catch-up). 2026-11-29: media pointed to the full X 4:5 remake (Content Log row 54, 332.6 s), replacing the superseded 116 s v2 file.",
       "posted": false,
       "thumb": "asset:thyroid-x.jpg",
       "ratio": "800/1422",
@@ -1739,10 +1738,10 @@
       "media": [
         {
           "label": "Video",
-          "href": "https://drive.google.com/file/d/1N9za8h2g0gIfxScIlBHc23M70ODc956g/view | IG reach cut 1:47 (was 5:33)"
+          "href": "https://drive.google.com/file/d/1crvMDsC141oBk1z3iTDaVpD2FhxVZZjf/view"
         }
       ],
-      "sheetStatus": "READY",
+      "sheetStatus": "READY. 2026-11-29: media pointed to the full X cut (Content Log row 44, 332.7 s), replacing the 1:47 IG reach cut.",
       "posted": false,
       "thumb": "asset:postrosc-ig.jpg",
       "ratio": "800/1422"
@@ -1759,10 +1758,10 @@
       "media": [
         {
           "label": "Video",
-          "href": "https://drive.google.com/file/d/15XdBMJBVRSZo1KuXM6qk0aDx-6Qf_7l0/view | IG reach cut 1:58 (was 5:08)"
+          "href": "https://drive.google.com/file/d/1nv_7FqmwoNE17ygH2pTR5PnzLx2fNtcm/view"
         }
       ],
-      "sheetStatus": "READY",
+      "sheetStatus": "READY. 2026-11-29: media pointed to the full X cut (Content Log row 48, 308.06 s), replacing the 1:58 IG reach cut.",
       "posted": false,
       "thumb": "asset:scape-ig.jpg",
       "ratio": "800/1422"
@@ -1779,10 +1778,10 @@
       "media": [
         {
           "label": "Video",
-          "href": "https://drive.google.com/file/d/1_FjMxQVZRz3VEkBexw5CMonB62MefDka/view | IG reach cut 1:53 (was 3:09)"
+          "href": "https://drive.google.com/file/d/1evddY-yAneUOzYDMG1CKg4pD1_Pq0fYQ/view"
         }
       ],
-      "sheetStatus": "READY",
+      "sheetStatus": "READY. 2026-11-29: media pointed to the full X cut (Content Log row 40, 188.83 s), replacing the 1:53 IG reach cut.",
       "posted": false,
       "thumb": "asset:iron-ig.jpg",
       "ratio": "800/1422"
@@ -1819,10 +1818,10 @@
       "media": [
         {
           "label": "Video",
-          "href": "https://drive.google.com/file/d/19qD_M-JHqGeMBowK8Cu5n-l_RVuntDPM/view | IG reach cut 1:35 (was 5:51)"
+          "href": "https://drive.google.com/file/d/1ssQDt5XuQJ-TIXPksdzC_Lcdgk06w0JD/view"
         }
       ],
-      "sheetStatus": "READY",
+      "sheetStatus": "READY. 2026-11-29: media pointed to the full X cut (Content Log row 50, 350.97 s), replacing the 1:35 IG reach cut.",
       "posted": false,
       "thumb": "asset:ep214-ig.jpg",
       "ratio": "800/1422"
@@ -1909,10 +1908,10 @@
       "media": [
         {
           "label": "Video",
-          "href": "https://drive.google.com/file/d/14782j7l6JzPR6Qee2AfG0k7Y6MAs-z_7/view | IG 9:16 3-min cut v2 (2:55)"
+          "href": "https://drive.google.com/file/d/13wsH9ch2ambZct0TbjiSXg2kAn-WpU2t/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Swapped 2026-11-27 with Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves), which moved to Sat 2026-12-19 10:00 AM ET (Julian t353u). v2 preview-crop fix (all elements inside the 4:5 crop). Drive: https://drive.google.com/file/d/14782j7l6JzPR6Qee2AfG0k7Y6MAs-z_7/view. v1 kept: https://drive.google.com/file/d/1aBEGJeJzlPjprwKYP3YeeJoXA8mNs3Q0/view.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Swapped 2026-11-27 with Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves), which moved to Sat 2026-12-19 10:00 AM ET (Julian t353u). v2 preview-crop fix (all elements inside the 4:5 crop). Drive: https://drive.google.com/file/d/14782j7l6JzPR6Qee2AfG0k7Y6MAs-z_7/view. v1 kept: https://drive.google.com/file/d/1aBEGJeJzlPjprwKYP3YeeJoXA8mNs3Q0/view. 2026-11-29: media pointed to the full X 4:5 remake v3 (Content Log row 55, 328.97 s), replacing the IG 9:16 3-min cut v2. Caption left unchanged.",
       "posted": false,
       "thumb": "asset:ep212-ig.jpg",
       "ratio": "800/1422",
@@ -2002,7 +2001,12 @@
       "slotType": "MIRROR X",
       "author": "",
       "postText": "",
-      "media": [],
+      "media": [
+        {
+          "label": "Video",
+          "href": "https://drive.google.com/file/d/1HhQgDu3REDclesY3CaEf6M4fGnkcwKd0/view"
+        }
+      ],
       "sheetStatus": "TO WRITE",
       "posted": false,
       "thumb": "",
@@ -2062,7 +2066,12 @@
       "slotType": "MIRROR X",
       "author": "",
       "postText": "",
-      "media": [],
+      "media": [
+        {
+          "label": "Video",
+          "href": "https://drive.google.com/file/d/1f8oSqqSK0lKPubV7vAvSTclh-FnJX4iD/view"
+        }
+      ],
       "sheetStatus": "TO WRITE",
       "posted": false,
       "thumb": "",
@@ -3026,10 +3035,10 @@
       "media": [
         {
           "label": "Video",
-          "href": "https://drive.google.com/file/d/1OxwjLBHdqtttrjflq_jxqEsyWuRA4ob8/view | IG 9:16 v3 (2:58)"
+          "href": "https://drive.google.com/file/d/1DHL_wIQa5FvaBdT2Mx_DJWZbZqYRHQes/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. EKG series pilot. Slotted 2026-11-27 in the next open ~10 AM IG day after Ep 212 (Sat 12-19). v3 (2026-11-28): paced one-line-at-a-time teaching text and infographics, 2:58, Drive https://drive.google.com/file/d/1OxwjLBHdqtttrjflq_jxqEsyWuRA4ob8/view (Content Log row 57). v2 kept: https://drive.google.com/file/d/1eKHXNdA3Z55jBVa7e-MXjwzHP77tYcpU/view (id 1eKHXNdA3Z55jBVa7e-MXjwzHP77tYcpU). v1 kept: https://drive.google.com/file/d/196srHE24S4kOfQOosqfe2Mb_9tYQkKMK/view. The X 9:16 v3 cut (3:40) posts on X Sat 11/28 10:00 AM ET. Julian has not yet approved v3 for IG.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. EKG series pilot. Slotted 2026-11-27 in the next open ~10 AM IG day after Ep 212 (Sat 12-19). v3 (2026-11-28): paced one-line-at-a-time teaching text and infographics, 2:58, Drive https://drive.google.com/file/d/1OxwjLBHdqtttrjflq_jxqEsyWuRA4ob8/view (Content Log row 57). v2 kept: https://drive.google.com/file/d/1eKHXNdA3Z55jBVa7e-MXjwzHP77tYcpU/view (id 1eKHXNdA3Z55jBVa7e-MXjwzHP77tYcpU). v1 kept: https://drive.google.com/file/d/196srHE24S4kOfQOosqfe2Mb_9tYQkKMK/view. The X 9:16 v3 cut (3:40) was posted on X Sat 11/28 10:00 AM ET. 2026-11-29: media pointed to the full X 9:16 v3 cut (Content Log row 60, 220.7 s / 3:40.7), replacing the IG v3 cut. Instagram now uses the same file already posted on X.",
       "posted": false,
       "thumb": "asset:ekg13176-ig.jpg",
       "ratio": "800/1422",
@@ -3046,11 +3055,11 @@
       "postText": "",
       "media": [
         {
-          "label": "IG Reel",
-          "href": "https://drive.google.com/file/d/1UNOVFSqFvGqLsDINOG4XKqCyqliLu_X4/view | IG 9:16 reel v3 (2:59.3)"
+          "label": "Video",
+          "href": "https://drive.google.com/file/d/1J7o9dkfNVepN4lxKi485tSzB2t_-A0WY/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Earliest open IG day (IG is booked daily through 12-22). Julian approved scheduling 2026-11-27 (t360u). Post text drafted, awaiting Julian's OK; held out of the caption field per rule 53 (draft: /workspace/coreem/lectures/lecture01/drafts/lecture01_IG_draft.txt). Julian posts it himself.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Earliest open IG day (IG is booked daily through 12-22). Julian approved scheduling 2026-11-27 (t360u). Post text drafted, awaiting Julian's OK; held out of the caption field per rule 53 (draft: /workspace/coreem/lectures/lecture01/drafts/lecture01_IG_draft.txt). Julian posts it himself. 2026-11-29: media pointed to the full X 4:5 v3 cut (Content Log row 58, 481.6 s / 8:01.6), replacing the IG 9:16 reel v3 (2:59.3). Caption still held for Julian's OK.",
       "posted": false,
       "thumb": "asset:lecture-ig.jpg",
       "ratio": "800/1422",
