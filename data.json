@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T17:50:00-05:00",
-  "dataAsOf": "Sunday, November 29, 2026, 8:40 AM ET",
-  "today": "2026-11-29",
+  "generatedAt": "2026-11-30T08:34:12-05:00",
+  "dataAsOf": "Monday, November 30, 2026, 8:34 AM ET",
+  "today": "2026-11-30",
   "igPaused": false,
   "posts": [
     {
@@ -731,8 +731,8 @@
       "ratio": ""
     },
     {
-      "id": "unscheduled|X|Residency lecture 01 Creepy Crawlies (Edom Girma, MD)",
-      "date": "unscheduled",
+      "id": "|X|Residency lecture 01 Creepy Crawlies (Edom Girma, MD)",
+      "date": "",
       "platform": "X",
       "title": "Residency lecture 01 Creepy Crawlies (Edom Girma, MD)",
       "format": "video",
@@ -745,7 +745,7 @@
           "href": "https://drive.google.com/file/d/1J7o9dkfNVepN4lxKi485tSzB2t_-A0WY/view"
         }
       ],
-      "sheetStatus": "HOLD / unscheduled. Pending Edom Girma's final review. No new date. Was Sun 11/29/2026 8:00 AM ET.",
+      "sheetStatus": "HOLD",
       "posted": false,
       "thumb": "asset:lecture-x.jpg",
       "ratio": "4/5",
@@ -813,8 +813,8 @@
       "ratio": "800/999"
     },
     {
-      "id": "unscheduled|X|Wound Irrigation in the ED: A Simple Hack for Better Pressure, More Volume, and Less Splash",
-      "date": "unscheduled",
+      "id": "|X|Wound Irrigation in the ED: A Simple Hack for Better Pressure, More Volume, and Less Splash",
+      "date": "",
       "platform": "X",
       "title": "Wound Irrigation in the ED: A Simple Hack for Better Pressure, More Volume, and Less Splash",
       "format": "carousel",
@@ -842,7 +842,7 @@
           "file": "media/bag-and-guard/card3.jpg"
         }
       ],
-      "sheetStatus": "HOLD / unscheduled. Duplicate topic of the posted Bag & Guard video (2026-11-15). Julian 2026-11-29. No new date. Was Sun 11/29/2026 12:00 PM ET.",
+      "sheetStatus": "HOLD / unscheduled. Duplicate topic of the posted Bag & Guard video (2026-11-15). Julian 2026-11-29.",
       "posted": false,
       "thumb": "asset:bag-cards.jpg",
       "ratio": "800/800"
@@ -1033,8 +1033,8 @@
           "href": "https://drive.google.com/file/d/1aU9jm85TnBFc9rcxk2ufUcAgiIkmOV2-/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 6:30 PM ET tonight. The earlier 1:30 PM ET slot on Sun 11/29 had passed; Julian will post tonight. Final approved set 2026-11-29 (t395u): card 1 is the v2 ChatGPT design Julian picked; cards 2-4 are the audited v7. New Drive files are in the final subfolder; earlier uploads kept but no longer referenced. Instagram Jan 19 slot left unchanged.",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-11-29 7:15 PM ET https://x.com/Core_EM/status/2127194861220532656",
+      "posted": true,
       "thumb": "asset:txa-crash2-card1.jpg",
       "ratio": "1080/1350",
       "time": "6:30 PM ET"
