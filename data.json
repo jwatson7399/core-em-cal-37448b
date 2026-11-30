@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T08:34:12-05:00",
+  "generatedAt": "2026-11-30T08:38:41-05:00",
   "dataAsOf": "Monday, November 30, 2026, 8:34 AM ET",
   "today": "2026-11-30",
   "igPaused": false,
@@ -1762,8 +1762,8 @@
           "href": "https://drive.google.com/file/d/1crvMDsC141oBk1z3iTDaVpD2FhxVZZjf/view"
         }
       ],
-      "sheetStatus": "READY. 2026-11-29: media pointed to the full X cut (Content Log row 44, 332.7 s), replacing the 1:47 IG reach cut.",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-11-29 11:51 AM ET. Live caption differs from the Sheet caption (it opens \"Getting a pulse back feels like winning.\"). 2026-11-29: media pointed to the full X cut (Content Log row 44, 332.7 s), replacing the 1:47 IG reach cut.",
+      "posted": true,
       "thumb": "asset:postrosc-ig.jpg",
       "ratio": "800/1422"
     },
