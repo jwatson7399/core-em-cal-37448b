@@ -490,14 +490,14 @@ function themeSeg() {
 function todayET() {
   return new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 }
-const toUTC = (s) => { const [y, m, d] = s.split("-").map(Number); return Date.UTC(y, m - 1, d); };
-const fromUTC = (t) => new Date(t).toISOString().slice(0, 10);
-const addDays = (s, n) => fromUTC(toUTC(s) + n * 864e5);
-const fmt = (s, o) => new Date(toUTC(s)).toLocaleDateString("en-US", { timeZone: "UTC", ...o });
-const fmtDay = (s) => fmt(s, { weekday: "short", month: "short", day: "numeric" });
-const weekday = (s) => new Date(toUTC(s)).getUTCDay();
-const weekStartOf = (s) => addDays(s, -weekday(s));
 const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s || "");
+const toUTC = (s) => { if (!isDate(s)) return NaN; const [y, m, d] = s.split("-").map(Number); return Date.UTC(y, m - 1, d); };
+const fromUTC = (t) => { if (!Number.isFinite(t)) return ""; const d = new Date(t); return isNaN(d.getTime()) ? "" : d.toISOString().slice(0, 10); };
+const addDays = (s, n) => { const t = toUTC(s); return Number.isFinite(t) ? fromUTC(t + n * 864e5) : ""; };
+const fmt = (s, o) => { const t = toUTC(s); return Number.isFinite(t) ? new Date(t).toLocaleDateString("en-US", { timeZone: "UTC", ...o }) : "unscheduled"; };
+const fmtDay = (s) => fmt(s, { weekday: "short", month: "short", day: "numeric" });
+const weekday = (s) => { const t = toUTC(s); return Number.isFinite(t) ? new Date(t).getUTCDay() : 0; };
+const weekStartOf = (s) => isDate(s) ? addDays(s, -weekday(s)) : "";
 
 const SYM = {
   posted: '<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5l2.3 2.3L9.5 3.8"/></svg>',
@@ -727,6 +727,9 @@ function derive() {
       continue;
     }
     if (o && o.posted) { out.push({ ...base, key: id, status: "posted", local: "posted" }); continue; }
+    // HOLD / unscheduled rows, or rows with no calendar date, must not be
+    // counted as missed or used as the min date in the week strip.
+    if (/^HOLD/i.test(ss) || !isDate(p.date)) { out.push({ ...base, key: id, status: "held" }); continue; }
     out.push({ ...base, key: id, status: due(p, p.date) });
   }
   const order = { X: 0, IG: 1 };
@@ -734,7 +737,11 @@ function derive() {
   S.items = out;
   S.byKey = new Map(out.map((i) => [i.key, i]));
   S.byDate = new Map();
-  for (const i of out) { if (!S.byDate.has(i.date)) S.byDate.set(i.date, []); S.byDate.get(i.date).push(i); }
+  for (const i of out) {
+    if (!isDate(i.date)) continue;
+    if (!S.byDate.has(i.date)) S.byDate.set(i.date, []);
+    S.byDate.get(i.date).push(i);
+  }
   S.stripBuiltFor = null;
 }
 
@@ -856,7 +863,8 @@ function thumb(i, cls = "thumb") {
 }
 function dateLine(i) {
   const bits = [];
-  if (i.date !== S.today) bits.push(fmtDay(i.date));
+  if (isDate(i.date) && i.date !== S.today) bits.push(fmtDay(i.date));
+  else if (!isDate(i.date)) bits.push("Unscheduled");
   if (i.time) bits.push(esc(i.time));
   return bits.filter(Boolean).join(" · ");
 }
@@ -949,25 +957,33 @@ function renderToday() {
 const signedOutBanner = () => `<div class="banner bad">You are signed out.<button data-act="signin">Sign in</button></div>`;
 
 function stripRange() {
-  const dates = S.items.map((i) => i.date);
+  const dates = S.items.map((i) => i.date).filter(isDate).sort();
   let a = addDays(S.today, -14), b = addDays(S.today, 28);
   if (dates.length) { if (dates[0] < a) a = dates[0]; if (dates[dates.length - 1] > b) b = dates[dates.length - 1]; }
   return [a, b];
 }
 function buildStrip() {
-  const [a, b] = stripRange();
-  let h = "";
-  for (let d = a; d <= b; d = addDays(d, 1)) {
-    const list = S.byDate.get(d) || [];
-    const shown = list.slice(0, 3), extra = list.length - shown.length;
-    h += `<section class="day${d === S.today ? " is-today" : ""}" data-date="${d}">
+  try {
+    const [a, b] = stripRange();
+    let h = "";
+    if (isDate(a) && isDate(b) && a <= b) {
+      for (let d = a; isDate(d) && d <= b; d = addDays(d, 1)) {
+        const list = S.byDate.get(d) || [];
+        const shown = list.slice(0, 3), extra = list.length - shown.length;
+        h += `<section class="day${d === S.today ? " is-today" : ""}" data-date="${d}">
       <h3>${fmtDay(d)}${d === S.today ? '<span class="tb">Today</span>' : ""}</h3>
       ${list.length ? shown.map((i) => rowHTML(i)).join("") : `<div class="nothing">Nothing scheduled</div>`}
       ${extra > 0 ? `<button class="smallbtn" data-act="daysheet" data-date="${d}">+${extra} more</button>` : ""}
     </section>`;
+      }
+    }
+    $("#strip").innerHTML = h;
+    S.stripBuiltFor = S.today;
+  } catch (e) {
+    console.error("buildStrip failed", e);
+    if ($("#strip")) $("#strip").innerHTML = `<div class="nothing">Couldn't draw the week strip. Try refresh.</div>`;
+    S.stripBuiltFor = S.today;
   }
-  $("#strip").innerHTML = h;
-  S.stripBuiltFor = S.today;
 }
 let programmatic = false;
 function snappedDay() {
@@ -1019,29 +1035,36 @@ function updateCalendarChrome() {
 }
 
 function renderMonth() {
-  const focus = S.selected || S.today;
-  const monthKey = S.month || focus.slice(0, 7);
-  const [y, m] = monthKey.split("-").map(Number);
-  const first = `${monthKey}-01`;
-  const dim = new Date(Date.UTC(y, m, 0)).getUTCDate();
-  const last = `${monthKey}-${String(dim).padStart(2, "0")}`;
-  const gridStart = weekStartOf(first);
-  const gridEnd = addDays(weekStartOf(last), 6);
-  const weekA = weekStartOf(focus);
-  const weekB = addDays(weekA, 6);
-  if ($("#monthlbl")) $("#monthlbl").textContent = fmt(first, { month: "long", year: "numeric" });
-  let h = ["S", "M", "T", "W", "T", "F", "S"].map((d) => `<div class="wd">${d}</div>`).join("");
-  for (let d = gridStart; d <= gridEnd; d = addDays(d, 1)) {
-    const list = S.byDate.get(d) || [];
-    const inMonth = d >= first && d <= last;
-    const cls = ["cell", d === S.today ? "today" : "", d === focus ? "focus" : "", (d >= weekA && d <= weekB) ? "in-week" : "", inMonth ? "" : "out", d < S.today ? "past" : ""].filter(Boolean).join(" ");
-    const n = Number(d.slice(8, 10));
-    const chips = list.slice(0, 3).map((i) => chip(i.platform, i.status, i)).join("");
-    const bits = list.map((i) => [PLATFORM_NAME[i.platform] || i.platform, formatLabel(i)].filter(Boolean).join(" "));
-    const label = `${fmtDay(d)}${list.length ? ", " + bits.join("; ") : ", no posts"}`;
-    h += `<button class="${cls}" data-act="day" data-date="${d}" aria-label="${label}"><span class="n">${n}</span>${chips}${list.length > 3 ? `<span class="plus">+${list.length - 3}</span>` : ""}</button>`;
+  try {
+    const focus = (isDate(S.selected) && S.selected) || S.today;
+    const monthKey = (S.month && /^\d{4}-\d{2}$/.test(S.month) && S.month) || (isDate(focus) ? focus.slice(0, 7) : S.today.slice(0, 7));
+    const [y, m] = monthKey.split("-").map(Number);
+    const first = `${monthKey}-01`;
+    const dim = new Date(Date.UTC(y, m, 0)).getUTCDate();
+    const last = `${monthKey}-${String(dim).padStart(2, "0")}`;
+    const gridStart = weekStartOf(first);
+    const gridEnd = addDays(weekStartOf(last), 6);
+    const weekA = weekStartOf(focus);
+    const weekB = addDays(weekA, 6);
+    if ($("#monthlbl")) $("#monthlbl").textContent = fmt(first, { month: "long", year: "numeric" });
+    let h = ["S", "M", "T", "W", "T", "F", "S"].map((d) => `<div class="wd">${d}</div>`).join("");
+    if (isDate(gridStart) && isDate(gridEnd)) {
+      for (let d = gridStart; isDate(d) && d <= gridEnd; d = addDays(d, 1)) {
+        const list = S.byDate.get(d) || [];
+        const inMonth = d >= first && d <= last;
+        const cls = ["cell", d === S.today ? "today" : "", d === focus ? "focus" : "", (d >= weekA && d <= weekB) ? "in-week" : "", inMonth ? "" : "out", d < S.today ? "past" : ""].filter(Boolean).join(" ");
+        const n = Number(d.slice(8, 10));
+        const chips = list.slice(0, 3).map((i) => chip(i.platform, i.status, i)).join("");
+        const bits = list.map((i) => [PLATFORM_NAME[i.platform] || i.platform, formatLabel(i)].filter(Boolean).join(" "));
+        const label = `${fmtDay(d)}${list.length ? ", " + bits.join("; ") : ", no posts"}`;
+        h += `<button class="${cls}" data-act="day" data-date="${d}" aria-label="${label}"><span class="n">${n}</span>${chips}${list.length > 3 ? `<span class="plus">+${list.length - 3}</span>` : ""}</button>`;
+      }
+    }
+    if ($("#grid")) $("#grid").innerHTML = h;
+  } catch (e) {
+    console.error("renderMonth failed", e);
+    if ($("#grid")) $("#grid").innerHTML = `<div class="empty">Couldn't draw the month grid. Try refresh.</div>`;
   }
-  if ($("#grid")) $("#grid").innerHTML = h;
 }
 
 function renderBadge() {
@@ -1062,12 +1085,17 @@ function render() {
   renderBadge();
   if (S.view === "playbook") renderPlaybook();
   if (S.view === "calendar") {
-    const target = S.selected || S.today;
-    programmatic = true;
-    if (S.stripBuiltFor !== S.today) buildStrip();
-    S.month = target.slice(0, 7);
-    renderMonth();
-    requestAnimationFrame(() => scrollStripTo(target, false));
+    try {
+      const target = (isDate(S.selected) && S.selected) || S.today;
+      programmatic = true;
+      if (S.stripBuiltFor !== S.today) buildStrip();
+      S.month = isDate(target) ? target.slice(0, 7) : S.today.slice(0, 7);
+      renderMonth();
+      requestAnimationFrame(() => scrollStripTo(target, false));
+    } catch (e) {
+      console.error("calendar render failed", e);
+      try { renderMonth(); } catch (e2) { console.error(e2); }
+    }
   }
 }
 function setView(v) { S.view = v; render(); window.scrollTo(0, 0); document.body.scrollTop = 0; if (v === "playbook") pbSpy(); }

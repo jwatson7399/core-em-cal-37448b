@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T12:40:26-05:00",
+  "generatedAt": "2026-11-30T12:47:31-05:00",
   "dataAsOf": "Monday, November 30, 2026, 8:34 AM ET",
   "today": "2026-11-30",
   "igPaused": false,
@@ -1768,8 +1768,8 @@
       "ratio": "800/1422"
     },
     {
-      "id": "2026-11-30|IG|Ep 218 SCAPE",
-      "date": "2026-11-30",
+      "id": "2026-12-30|IG|Ep 218 SCAPE",
+      "date": "2026-12-30",
       "platform": "IG",
       "title": "Ep 218 SCAPE",
       "format": "Reel",
@@ -1782,10 +1782,11 @@
           "href": "https://drive.google.com/file/d/1nv_7FqmwoNE17ygH2pTR5PnzLx2fNtcm/view"
         }
       ],
-      "sheetStatus": "READY. 2026-11-29: media pointed to the full X cut (Content Log row 48, 308.06 s), replacing the 1:58 IG reach cut.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Moved 2026-11-30 from Mon 2026-11-30 to Wed 2026-12-30 because Julian posted the TXA CRASH-2 cards on Instagram today instead of this reel (t420u). Next free IG morning after 11/30; 12/25 (Christmas) left empty, matching the existing calendar gap. 2026-11-29: media pointed to the full X cut (Content Log row 48, 308.06 s), replacing the 1:58 IG reach cut.",
       "posted": false,
       "thumb": "asset:scape-ig.jpg",
-      "ratio": "800/1422"
+      "ratio": "800/1422",
+      "time": "10:00 AM ET"
     },
     {
       "id": "2026-12-12|IG|Ep 229 Iron Poisoning #TBT",
@@ -2371,18 +2372,39 @@
       "ratio": ""
     },
     {
-      "id": "2027-01-19|IG|Classic EM: TXA for Bleeding Trauma Patients? (CRASH-2)",
-      "date": "2027-01-19",
+      "id": "2026-11-30|IG|Classic EM: TXA for Bleeding Trauma Patients? (CRASH-2)",
+      "date": "2026-11-30",
       "platform": "IG",
       "title": "Classic EM: TXA for Bleeding Trauma Patients? (CRASH-2)",
       "format": "carousel",
       "slotType": "MIRROR X",
       "author": "",
       "postText": "",
-      "media": [],
-      "sheetStatus": "TO WRITE",
-      "posted": false,
-      "thumb": "",
+      "media": [
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1yjfwcDZnM2fuSfib1gKSVjhcFcznRhvd/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/17VEO2DKFSohtWmT8L8XGAETeze5OF46s/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1sAbOcuMrC3PRr5rX230u4YsxvUGDCgck/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1xu5slUyRBjm0pXEtc0C6b-TpkytH-vWV/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1aU9jm85TnBFc9rcxk2ufUcAgiIkmOV2-/view"
+        }
+      ],
+      "sheetStatus": "POSTED 2026-11-30. Julian posted the TXA cards on Instagram today instead of the scheduled Ep 218 SCAPE reel (t420u). Was scheduled Tue 2027-01-19. No IG URL provided. The Jan 19 slot is vacated (same cards, already posted).",
+      "posted": true,
+      "thumb": "asset:txa-crash2-card1.jpg",
       "ratio": ""
     },
     {
