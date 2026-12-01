@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T08:37:21-05:00",
+  "generatedAt": "2026-12-01T16:25:22-05:00",
   "dataAsOf": "Tuesday, December 1, 2026, 8:37 AM ET",
   "today": "2026-12-01",
   "igPaused": false,
@@ -856,8 +856,29 @@
       "slotType": "X",
       "author": "Cooper Urban (MS4), Jackie Gomberg MD",
       "postText": "A normal bedside echo can't rule out PE. A strained right ventricle is harder to ignore.\n4 cards: where POCUS fits, RV:LV ≥1, the D-sign, and McConnell's sign plus TAPSE <17 mm. By Cooper Urban (MS4) & Jackie Gomberg MD.\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
-      "media": [],
-      "sheetStatus": "SCHEDULED. Pending final media approval",
+      "media": [
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/10oEOvuDzQIBbyzYZB3OxHwCgefTCHCK4/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1uVlOs_wzSpZ9qNOib1ckCe3mkSGRRC9g/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1NN0gohIayQgjKwdIj1XqBmqO7WBc3oJ5/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1hz-NUUcpm9sZl4Qq33b7d0MSemkceaOA/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1sHTlJQdFqZabSi13qMbWtD9wIhRZtcWf/view"
+        }
+      ],
+      "sheetStatus": "SCHEDULED. Media on Drive 2026-12-01. Not posted. Caption alternatives sent in chat 12/1.",
       "posted": false,
       "thumb": "",
       "ratio": "",
@@ -1797,8 +1818,29 @@
       "slotType": "MIRROR X",
       "author": "Cooper Urban (MS4) & Jackie Gomberg MD",
       "postText": "A normal bedside echo can't rule out PE.\nA strained right ventricle is harder to ignore.\n\nSwipe for where POCUS fits, and the signs that should slow you down.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism",
-      "media": [],
-      "sheetStatus": "SCHEDULED. Pending final media approval. Post time: 10:00 AM ET. Julian approved 2026-11-30 (t418u). Card 1 patch still in progress; do not post until media is approved. Ep 229 Iron Poisoning catch-up moved to Sat 2026-12-12.",
+      "media": [
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/10oEOvuDzQIBbyzYZB3OxHwCgefTCHCK4/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1uVlOs_wzSpZ9qNOib1ckCe3mkSGRRC9g/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1NN0gohIayQgjKwdIj1XqBmqO7WBc3oJ5/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1hz-NUUcpm9sZl4Qq33b7d0MSemkceaOA/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1sHTlJQdFqZabSi13qMbWtD9wIhRZtcWf/view"
+        }
+      ],
+      "sheetStatus": "SCHEDULED. Media on Drive 2026-12-01. Not posted. Post time: 10:00 AM ET. Caption alternatives sent in chat 12/1; existing post text left unchanged.",
       "posted": false,
       "thumb": "",
       "ratio": "",
