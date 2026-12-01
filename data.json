@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T12:47:31-05:00",
-  "dataAsOf": "Monday, November 30, 2026, 8:34 AM ET",
-  "today": "2026-11-30",
+  "generatedAt": "2026-12-01T08:36:40-05:00",
+  "dataAsOf": "Tuesday, December 1, 2026, 8:45 AM ET",
+  "today": "2026-12-01",
   "igPaused": false,
   "posts": [
     {
@@ -20,8 +20,8 @@
           "href": "https://drive.google.com/file/d/13wsH9ch2ambZct0TbjiSXg2kAn-WpU2t/view"
         }
       ],
-      "sheetStatus": "READY",
-      "posted": false,
+      "sheetStatus": "POSTED",
+      "posted": true,
       "thumb": "asset:ep212-x.jpg",
       "ratio": "4/5",
       "time": "8:00 AM ET"
@@ -41,7 +41,7 @@
           "href": "https://drive.google.com/file/d/17-wo-aGexR27f2K6vLaiLbgqh327cOcn/view"
         }
       ],
-      "sheetStatus": "POSTED / POSTED",
+      "sheetStatus": "POSTED",
       "posted": true,
       "thumb": "asset:thyroid-x.jpg",
       "ratio": "800/1422",
@@ -73,7 +73,7 @@
       "author": "",
       "postText": "",
       "media": [],
-      "sheetStatus": "QUEUED. Moved 2026-11-30 from Thu 12/3 to Fri 12/4 8:00 AM ET (Julian t418u).",
+      "sheetStatus": "QUEUED",
       "posted": false,
       "thumb": "asset:ep214-x.jpg",
       "ratio": "800/1422",
@@ -854,10 +854,10 @@
       "title": "Point-of-Care Ultrasound for Suspected Pulmonary Embolism",
       "format": "carousel",
       "slotType": "X",
-      "author": "Cooper Urban (MS4) & Jackie Gomberg MD",
+      "author": "Cooper Urban (MS4), Jackie Gomberg MD",
       "postText": "A normal bedside echo can't rule out PE. A strained right ventricle is harder to ignore.\n4 cards: where POCUS fits, RV:LV ≥1, the D-sign, and McConnell's sign plus TAPSE <17 mm. By Cooper Urban (MS4) & Jackie Gomberg MD.\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
       "media": [],
-      "sheetStatus": "SCHEDULED. Pending final media approval. Post time: 8:00 AM ET. One multi-image post. Card 1 patch still in progress.",
+      "sheetStatus": "SCHEDULED. Pending final media approval",
       "posted": false,
       "thumb": "",
       "ratio": "",
@@ -1789,24 +1789,20 @@
       "time": "10:00 AM ET"
     },
     {
-      "id": "2026-12-12|IG|Ep 229 Iron Poisoning #TBT",
-      "date": "2026-12-12",
+      "id": "2026-12-01|IG|Point-of-Care Ultrasound for Suspected Pulmonary Embolism",
+      "date": "2026-12-01",
       "platform": "IG",
-      "title": "Ep 229 Iron Poisoning #TBT",
-      "format": "Reel",
-      "slotType": "CATCH-UP",
-      "author": "",
-      "postText": "The vomiting stopped. They look better.\nThat is exactly when iron gets dangerous.\n\nWatch for the dose math that actually matters, and why you stop waiting on the serum level when they're in shock.\n\n#TBT Core EM Ep 229 (2026) with Dr. Brian Chastain and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #IronPoisoning",
-      "media": [
-        {
-          "label": "Video",
-          "href": "https://drive.google.com/file/d/1evddY-yAneUOzYDMG1CKg4pD1_Pq0fYQ/view"
-        }
-      ],
-      "sheetStatus": "READY. Moved 2026-11-30 from Tue 2026-12-01 to Sat 2026-12-12 so the POCUS for PE cards could take the 12/1 IG mirror slot (Julian t418u). This was the slot vacated by those cards. 2026-11-29: media pointed to the full X cut (Content Log row 40, 188.83 s), replacing the 1:53 IG reach cut.",
+      "title": "Point-of-Care Ultrasound for Suspected Pulmonary Embolism",
+      "format": "carousel",
+      "slotType": "MIRROR X",
+      "author": "Cooper Urban (MS4) & Jackie Gomberg MD",
+      "postText": "A normal bedside echo can't rule out PE.\nA strained right ventricle is harder to ignore.\n\nSwipe for where POCUS fits, and the signs that should slow you down.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism",
+      "media": [],
+      "sheetStatus": "SCHEDULED. Pending final media approval. Post time: 10:00 AM ET. Julian approved 2026-11-30 (t418u). Card 1 patch still in progress; do not post until media is approved. Ep 229 Iron Poisoning catch-up moved to Sat 2026-12-12.",
       "posted": false,
-      "thumb": "asset:iron-ig.jpg",
-      "ratio": "800/1422"
+      "thumb": "",
+      "ratio": "",
+      "time": "10:00 AM ET"
     },
     {
       "id": "2026-12-02|IG|Bag & Guard video",
@@ -1829,24 +1825,19 @@
       "ratio": "800/1422"
     },
     {
-      "id": "2026-12-27|IG|Ep 214 Acute Pulmonary Embolism",
-      "date": "2026-12-27",
+      "id": "2026-12-03|IG|POCUS for PE infographic video",
+      "date": "2026-12-03",
       "platform": "IG",
-      "title": "Ep 214 Acute Pulmonary Embolism",
+      "title": "POCUS for PE infographic video",
       "format": "Reel",
       "slotType": "MIRROR X",
-      "author": "",
-      "postText": "Pneumonia. ACS. Dissection. Heart failure.\nPE can impersonate all of them.\nAnd when it is PE, the RV punishes your usual resuscitation reflexes.\n\nWatch for why fluids, intubation, and the wrong pressor can make a sick PE sicker.\n\n#TBT Core EM Ep 214 (2025) with Dr. Vivian Chiu and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PulmonaryEmbolism",
-      "media": [
-        {
-          "label": "Video",
-          "href": "https://drive.google.com/file/d/1ssQDt5XuQJ-TIXPksdzC_Lcdgk06w0JD/view"
-        }
-      ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Moved 2026-11-30 from Thu 2026-12-03 to Sun 2026-12-27 so the POCUS for PE infographic video could take the 12/3 IG mirror slot (Julian t418u). Next free IG morning after Iron took 12/12; 12/25 (Christmas) left empty, matching the existing calendar gap. 2026-11-29: media pointed to the full X cut (Content Log row 50, 350.97 s), replacing the 1:35 IG reach cut.",
+      "author": "Cooper Urban (MS4) & Jackie Gomberg MD",
+      "postText": "A normal bedside echo can't rule out PE.\nA strained right ventricle is harder to ignore.\n\nWatch for where POCUS fits, and the signs of strain you can catch at the bedside.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism",
+      "media": [],
+      "sheetStatus": "SCHEDULED. Pending final media approval. Post time: 10:00 AM ET. Julian approved 2026-11-30 (t418u). Instagram uses the full X version once approved. Fixes still pending: hypokinetic wording, remove 3D labels, 3:30 beat. Do not post until media is approved. Ep 214 Acute PE IG mirror moved to Sun 2026-12-27.",
       "posted": false,
-      "thumb": "asset:ep214-ig.jpg",
-      "ratio": "800/1422",
+      "thumb": "",
+      "ratio": "",
       "time": "10:00 AM ET"
     },
     {
@@ -2051,20 +2042,24 @@
       "ratio": ""
     },
     {
-      "id": "2026-12-01|IG|Point-of-Care Ultrasound for Suspected Pulmonary Embolism",
-      "date": "2026-12-01",
+      "id": "2026-12-12|IG|Ep 229 Iron Poisoning #TBT",
+      "date": "2026-12-12",
       "platform": "IG",
-      "title": "Point-of-Care Ultrasound for Suspected Pulmonary Embolism",
-      "format": "carousel",
-      "slotType": "MIRROR X",
-      "author": "Cooper Urban (MS4) & Jackie Gomberg MD",
-      "postText": "A normal bedside echo can't rule out PE.\nA strained right ventricle is harder to ignore.\n\nSwipe for where POCUS fits, and the signs that should slow you down.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism",
-      "media": [],
-      "sheetStatus": "SCHEDULED. Pending final media approval. Post time: 10:00 AM ET. Card 1 patch still in progress.",
+      "title": "Ep 229 Iron Poisoning #TBT",
+      "format": "Reel",
+      "slotType": "CATCH-UP",
+      "author": "",
+      "postText": "The vomiting stopped. They look better.\nThat is exactly when iron gets dangerous.\n\nWatch for the dose math that actually matters, and why you stop waiting on the serum level when they're in shock.\n\n#TBT Core EM Ep 229 (2026) with Dr. Brian Chastain and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #IronPoisoning",
+      "media": [
+        {
+          "label": "Video",
+          "href": "https://drive.google.com/file/d/1evddY-yAneUOzYDMG1CKg4pD1_Pq0fYQ/view"
+        }
+      ],
+      "sheetStatus": "READY. Moved 2026-11-30 from Tue 2026-12-01 to Sat 2026-12-12 so the POCUS for PE cards could take the 12/1 IG mirror slot (Julian t418u). This was the slot vacated by those cards. 2026-11-29: media pointed to the full X cut (Content Log row 40, 188.83 s), replacing the 1:53 IG reach cut.",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
-      "time": "10:00 AM ET"
+      "thumb": "asset:iron-ig.jpg",
+      "ratio": "800/1422"
     },
     {
       "id": "2026-12-13|IG|Abnormal Uterine Bleeding",
@@ -2402,7 +2397,7 @@
           "href": "https://drive.google.com/file/d/1aU9jm85TnBFc9rcxk2ufUcAgiIkmOV2-/view"
         }
       ],
-      "sheetStatus": "POSTED 2026-11-30. Julian posted the TXA cards on Instagram today instead of the scheduled Ep 218 SCAPE reel (t420u). Was scheduled Tue 2027-01-19. No IG URL provided. The Jan 19 slot is vacated (same cards, already posted).",
+      "sheetStatus": "POSTED 2026-11-30. Julian posted the TXA cards on Instagram today instead of the scheduled Ep 218 SCAPE reel (t420u). Was scheduled Tue 2027-01-19. No IG URL provided. The Jan 19 slot is vacated (same cards, already posted). Ep 218 SCAPE moved to Wed 2026-12-30 10:00 AM ET.",
       "posted": true,
       "thumb": "asset:txa-crash2-card1.jpg",
       "ratio": ""
@@ -3112,35 +3107,24 @@
       "textStatus": "awaiting_ok"
     },
     {
-      "id": "2026-12-03|X|POCUS for PE infographic video",
-      "date": "2026-12-03",
-      "platform": "X",
-      "title": "POCUS for PE infographic video",
-      "format": "video",
-      "slotType": "X",
-      "author": "Cooper Urban (MS4) & Jackie Gomberg MD",
-      "postText": "A normal bedside echo can't rule out PE.\nA strained right ventricle is harder to ignore.\n\nWatch for where POCUS fits, and the signs of strain you can catch at the bedside.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
-      "media": [],
-      "sheetStatus": "SCHEDULED. Pending final media approval. Post time: 8:00 AM ET. Fixes still pending: hypokinetic wording, remove 3D labels, 3:30 beat. Instagram uses the full X version once approved.",
-      "posted": false,
-      "thumb": "",
-      "ratio": "",
-      "time": "8:00 AM ET"
-    },
-    {
-      "id": "2026-12-03|IG|POCUS for PE infographic video",
-      "date": "2026-12-03",
+      "id": "2026-12-27|IG|Ep 214 Acute Pulmonary Embolism",
+      "date": "2026-12-27",
       "platform": "IG",
-      "title": "POCUS for PE infographic video",
+      "title": "Ep 214 Acute Pulmonary Embolism",
       "format": "Reel",
       "slotType": "MIRROR X",
-      "author": "Cooper Urban (MS4) & Jackie Gomberg MD",
-      "postText": "A normal bedside echo can't rule out PE.\nA strained right ventricle is harder to ignore.\n\nWatch for where POCUS fits, and the signs of strain you can catch at the bedside.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism",
-      "media": [],
-      "sheetStatus": "SCHEDULED. Pending final media approval. Post time: 10:00 AM ET. Instagram uses the full X version once approved. Fixes still pending: hypokinetic wording, remove 3D labels, 3:30 beat.",
+      "author": "",
+      "postText": "Pneumonia. ACS. Dissection. Heart failure.\nPE can impersonate all of them.\nAnd when it is PE, the RV punishes your usual resuscitation reflexes.\n\nWatch for why fluids, intubation, and the wrong pressor can make a sick PE sicker.\n\n#TBT Core EM Ep 214 (2025) with Dr. Vivian Chiu and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PulmonaryEmbolism",
+      "media": [
+        {
+          "label": "Video",
+          "href": "https://drive.google.com/file/d/1ssQDt5XuQJ-TIXPksdzC_Lcdgk06w0JD/view"
+        }
+      ],
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Moved 2026-11-30 from Thu 2026-12-03 to Sun 2026-12-27 so the POCUS for PE infographic video could take the 12/3 IG mirror slot (Julian t418u). Next free IG morning after Iron took 12/12; 12/25 (Christmas) left empty, matching the existing calendar gap. 2026-11-29: media pointed to the full X cut (Content Log row 50, 350.97 s), replacing the 1:35 IG reach cut.",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:ep214-ig.jpg",
+      "ratio": "800/1422",
       "time": "10:00 AM ET"
     }
   ],
