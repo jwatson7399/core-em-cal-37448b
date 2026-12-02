@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T10:11:24-05:00",
-  "dataAsOf": "Wednesday, December 2, 2026, 10:10 AM ET",
+  "generatedAt": "2026-12-02T10:16:21-05:00",
+  "dataAsOf": "Wednesday, December 2, 2026, 10:16 AM ET",
   "today": "2026-12-02",
   "igPaused": false,
   "posts": [
@@ -48,8 +48,8 @@
       "time": "10:44 AM ET"
     },
     {
-      "id": "2027-05-06|X|Ep 149 Simplified Approach to Peds Trauma",
-      "date": "2027-05-06",
+      "id": "2027-05-10|X|Ep 149 Simplified Approach to Peds Trauma",
+      "date": "2027-05-10",
       "platform": "X",
       "title": "Ep 149 Simplified Approach to Peds Trauma",
       "format": "video",
@@ -111,8 +111,8 @@
       ]
     },
     {
-      "id": "2026-12-10|X|Ep 204 Necrotizing Fasciitis",
-      "date": "2026-12-10",
+      "id": "2026-12-14|X|Ep 204 Necrotizing Fasciitis",
+      "date": "2026-12-14",
       "platform": "X",
       "title": "Ep 204 Necrotizing Fasciitis",
       "format": "video",
@@ -132,8 +132,8 @@
       ]
     },
     {
-      "id": "2026-12-14|X|Ep 213 Pneumothorax",
-      "date": "2026-12-14",
+      "id": "2026-12-17|X|Ep 213 Pneumothorax",
+      "date": "2026-12-17",
       "platform": "X",
       "title": "Ep 213 Pneumothorax",
       "format": "video",
@@ -153,8 +153,8 @@
       ]
     },
     {
-      "id": "2026-12-17|X|Ep 9.1 The Evolution of Pain Management with Sergey Motov",
-      "date": "2026-12-17",
+      "id": "2026-12-21|X|Ep 9.1 The Evolution of Pain Management with Sergey Motov",
+      "date": "2026-12-21",
       "platform": "X",
       "title": "Ep 9.1 The Evolution of Pain Management with Sergey Motov",
       "format": "video",
@@ -174,8 +174,8 @@
       ]
     },
     {
-      "id": "2026-12-21|X|Ep 225 Group A Strep",
-      "date": "2026-12-21",
+      "id": "2026-12-24|X|Ep 225 Group A Strep",
+      "date": "2026-12-24",
       "platform": "X",
       "title": "Ep 225 Group A Strep",
       "format": "video",
@@ -195,8 +195,8 @@
       ]
     },
     {
-      "id": "2026-12-24|X|Ep 224 Kidney Stones",
-      "date": "2026-12-24",
+      "id": "2026-12-28|X|Ep 224 Kidney Stones",
+      "date": "2026-12-28",
       "platform": "X",
       "title": "Ep 224 Kidney Stones",
       "format": "video",
@@ -216,8 +216,8 @@
       ]
     },
     {
-      "id": "2026-12-28|X|Ep 129 Toxic Alcohols",
-      "date": "2026-12-28",
+      "id": "2026-12-31|X|Ep 129 Toxic Alcohols",
+      "date": "2026-12-31",
       "platform": "X",
       "title": "Ep 129 Toxic Alcohols",
       "format": "video",
@@ -229,6 +229,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Toxic alcohols don't announce themselves.\nThe labs do, if you know where to look.\n\nWatch for how to diagnose and treat methanol and ethylene glycol.\n\n#TBT Core EM Ep 129 (2018) with Dr. Meghan Spyres\nhttps://coreem.net/podcast/episode-129-0-toxic-alcohols/\n#FOAMed",
         "The patient looks drunk.\nThe gap says something else is going on.\n\nWatch for the clues that point to a toxic alcohol.\n\n#TBT Core EM Ep 129 (2018) with Dr. Meghan Spyres\nhttps://coreem.net/podcast/episode-129-0-toxic-alcohols/\n#FOAMed",
@@ -236,8 +237,8 @@
       ]
     },
     {
-      "id": "2026-12-31|X|Ep 221 High-Output Heart Failure",
-      "date": "2026-12-31",
+      "id": "2027-01-04|X|Ep 221 High-Output Heart Failure",
+      "date": "2027-01-04",
       "platform": "X",
       "title": "Ep 221 High-Output Heart Failure",
       "format": "video",
@@ -249,6 +250,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "A heart that pumps too much can still fail.\nThat's the paradox.\n\nWatch for how to recognize high-output heart failure and treat the cause.\n\n#TBT Core EM Ep 221 (2026) with Dr. Nicolas Gonzalez\nhttps://coreem.net/podcast/episode-221-high-output-heart-failure/\n#FOAMed",
         "Warm hands, bounding pulses, and heart failure.\nIt doesn't fit the usual picture.\n\nWatch for why high-output failure needs a different playbook.\n\n#TBT Core EM Ep 221 (2026) with Dr. Nicolas Gonzalez\nhttps://coreem.net/podcast/episode-221-high-output-heart-failure/\n#FOAMed",
@@ -256,8 +258,8 @@
       ]
     },
     {
-      "id": "2027-01-04|X|Ep 228 Tickborne Illnesses",
-      "date": "2027-01-04",
+      "id": "2027-01-07|X|Ep 228 Tickborne Illnesses",
+      "date": "2027-01-07",
       "platform": "X",
       "title": "Ep 228 Tickborne Illnesses",
       "format": "video",
@@ -269,6 +271,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "A tick bite is easy to ignore.\nThe illnesses that follow are not.\n\nWatch for attachment time, the rash, the smear, and who gets prophylaxis.\n\n#TBT Core EM Ep 228 (2026) with Dr. Samantha Nakos\nhttps://coreem.net/podcast/episode-228-tickborne-illnesses/\n#FOAMed",
         "Ticks carry more than Lyme.\nYour differential should too.\n\nWatch for the tickborne infections worth knowing for the ED.\n\n#TBT Core EM Ep 228 (2026) with Dr. Samantha Nakos\nhttps://coreem.net/podcast/episode-228-tickborne-illnesses/\n#FOAMed",
@@ -276,8 +279,8 @@
       ]
     },
     {
-      "id": "2027-01-07|X|Ep 14 Grand Rounds with Mike Stone - US Guided Nerve Blocks",
-      "date": "2027-01-07",
+      "id": "2027-01-11|X|Ep 14 Grand Rounds with Mike Stone - US Guided Nerve Blocks",
+      "date": "2027-01-11",
       "platform": "X",
       "title": "Ep 14 Grand Rounds with Mike Stone - US Guided Nerve Blocks",
       "format": "video",
@@ -289,6 +292,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "The best analgesic in the department\nmight be a probe and a needle.\n\nWatch for ultrasound-guided nerve blocks from a master of the craft.\n\n#TBT Core EM Ep 14 (2015) with Dr. Mike Stone\nhttps://coreem.net/podcast/episode-14-0/\n#FOAMed",
         "Regional anesthesia isn't just for the OR.\nIt belongs in the ED too.\n\nWatch for how ultrasound-guided blocks fit into emergency care.\n\n#TBT Core EM Ep 14 (2015) with Dr. Mike Stone\nhttps://coreem.net/podcast/episode-14-0/\n#FOAMed",
@@ -296,8 +300,8 @@
       ]
     },
     {
-      "id": "2027-01-11|X|Ep 215 Marburg Virus and Global EM",
-      "date": "2027-01-11",
+      "id": "2027-01-14|X|Ep 215 Marburg Virus and Global EM",
+      "date": "2027-01-14",
       "platform": "X",
       "title": "Ep 215 Marburg Virus and Global EM",
       "format": "video",
@@ -309,6 +313,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "An outbreak tests the system long before it tests the cure.\n\nWatch for lessons from Rwanda's Marburg outbreak.\n\n#TBT Core EM Ep 215 (2025) with Dr. Tsion Firew\nhttps://coreem.net/podcast/episode-215-marburg-virus-and-global-em/\n#FOAMed",
         "Marburg is rare.\nThe lessons from responding to it are not.\n\nWatch for what an outbreak teaches about building resilient emergency care.\n\n#TBT Core EM Ep 215 (2025) with Dr. Tsion Firew\nhttps://coreem.net/podcast/episode-215-marburg-virus-and-global-em/\n#FOAMed",
@@ -316,8 +321,8 @@
       ]
     },
     {
-      "id": "2027-01-14|X|Ep 39 Killer Back Pain",
-      "date": "2027-01-14",
+      "id": "2027-01-18|X|Ep 39 Killer Back Pain",
+      "date": "2027-01-18",
       "platform": "X",
       "title": "Ep 39 Killer Back Pain",
       "format": "video",
@@ -329,6 +334,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Most back pain is benign.\nThe rest is why you can't stop asking questions.\n\nWatch for the red flags behind killer back pain.\n\n#TBT Core EM Ep 39 (2016) with Dr. Michael Bond\nhttps://coreem.net/podcast/episode-39-0-killer-back-pain/\n#FOAMed",
         "Back pain is one of the most common complaints in the ED.\nA few causes are among the most dangerous.\n\nWatch for how to find the dangerous ones without scanning everyone.\n\n#TBT Core EM Ep 39 (2016) with Dr. Michael Bond\nhttps://coreem.net/podcast/episode-39-0-killer-back-pain/\n#FOAMed",
@@ -336,8 +342,8 @@
       ]
     },
     {
-      "id": "2027-01-18|X|Ep 211 Granulomatosis with Polyangiitis",
-      "date": "2027-01-18",
+      "id": "2027-01-21|X|Ep 211 Granulomatosis with Polyangiitis",
+      "date": "2027-01-21",
       "platform": "X",
       "title": "Ep 211 Granulomatosis with Polyangiitis",
       "format": "video",
@@ -349,6 +355,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Sinusitis, cough, and a bad kidney.\nIt might not be three problems.\n\nWatch for how GPA ties it together and why it matters in the ED.\n\n#TBT Core EM Ep 211 (2025) with Dr. Phoebe Draper\nhttps://coreem.net/podcast/episode-211-granulomatosis-with-polyangiitis/\n#FOAMed",
         "Vasculitis is rare enough to forget\nand dangerous enough that you shouldn't.\n\nWatch for recognizing and managing GPA in the ED.\n\n#TBT Core EM Ep 211 (2025) with Dr. Phoebe Draper\nhttps://coreem.net/podcast/episode-211-granulomatosis-with-polyangiitis/\n#FOAMed",
@@ -356,8 +363,8 @@
       ]
     },
     {
-      "id": "2027-01-21|X|Ep 77 Give TXA Now!",
-      "date": "2027-01-21",
+      "id": "2027-01-25|X|Ep 77 Give TXA Now!",
+      "date": "2027-01-25",
       "platform": "X",
       "title": "Ep 77 Give TXA Now!",
       "format": "video",
@@ -369,6 +376,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "TXA is cheap, simple, and easy to forget\nin the chaos of a trauma bay.\n\nWatch for the case for giving TXA early in bleeding trauma.\n\n#TBT Core EM Ep 77 (2016) with Dr. Jenny Beck-Esmay\nhttps://coreem.net/podcast/episode-77-0-give-txa-now/\n#FOAMed",
         "The bleeding patient can't wait for perfect.\nTXA doesn't ask you to.\n\nWatch for an All NYC EM talk on why and when to give TXA.\n\n#TBT Core EM Ep 77 (2016) with Dr. Jenny Beck-Esmay\nhttps://coreem.net/podcast/episode-77-0-give-txa-now/\n#FOAMed",
@@ -376,8 +384,8 @@
       ]
     },
     {
-      "id": "2027-01-25|X|Ep 210 Capacity Assessment",
-      "date": "2027-01-25",
+      "id": "2027-01-28|X|Ep 210 Capacity Assessment",
+      "date": "2027-01-28",
       "platform": "X",
       "title": "Ep 210 Capacity Assessment",
       "format": "video",
@@ -389,6 +397,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "The patient wants to leave.\nThe real question is whether they can decide that.\n\nWatch for how to assess capacity and document it well.\n\n#TBT Core EM Ep 210 (2025) with Dr. Anne Levine\nhttps://coreem.net/podcast/episode-210-capacity-assessment/\n#FOAMed",
         "Capacity isn't a diagnosis.\nIt's a decision about one choice at one moment.\n\nWatch for how to balance autonomy and safety at the bedside.\n\n#TBT Core EM Ep 210 (2025) with Dr. Anne Levine\nhttps://coreem.net/podcast/episode-210-capacity-assessment/\n#FOAMed",
@@ -396,8 +405,8 @@
       ]
     },
     {
-      "id": "2027-01-28|X|Ep 209 Blast Crisis",
-      "date": "2027-01-28",
+      "id": "2027-02-01|X|Ep 209 Blast Crisis",
+      "date": "2027-02-01",
       "platform": "X",
       "title": "Ep 209 Blast Crisis",
       "format": "video",
@@ -409,6 +418,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "A white count that high isn't just a number.\nIt's a clock.\n\nWatch for how to recognize and manage blast crisis in the ED.\n\n#TBT Core EM Ep 209 (2025) with Dr. Sadakat Chowdhury\nhttps://coreem.net/podcast/episode-209-blast-crisis/\n#FOAMed",
         "Blast crisis is a heme emergency\nthat often walks in looking like something else.\n\nWatch for the complications to anticipate and treat early.\n\n#TBT Core EM Ep 209 (2025) with Dr. Sadakat Chowdhury\nhttps://coreem.net/podcast/episode-209-blast-crisis/\n#FOAMed",
@@ -416,8 +426,8 @@
       ]
     },
     {
-      "id": "2027-02-01|X|Ep 185 Anticoagulation Reversal",
-      "date": "2027-02-01",
+      "id": "2027-02-04|X|Ep 185 Anticoagulation Reversal",
+      "date": "2027-02-04",
       "platform": "X",
       "title": "Ep 185 Anticoagulation Reversal",
       "format": "video",
@@ -429,6 +439,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Everyone is on a blood thinner.\nNot everyone needs it reversed.\n\nWatch for how and when to reverse anticoagulation in the bleeding patient.\n\n#TBT Core EM Ep 185 (2022) with Dr. Joe Offenbacher and Dr. Audrey Bree Tse\n\n#FOAMed",
         "Reversal agents are powerful.\nKnowing which one, and when, is the skill.\n\nWatch for matching the reversal to the drug and the bleed.\n\n#TBT Core EM Ep 185 (2022) with Dr. Joe Offenbacher and Dr. Audrey Bree Tse\n\n#FOAMed",
@@ -436,8 +447,8 @@
       ]
     },
     {
-      "id": "2027-02-04|X|Ep 208 Geriatric Emergency Medicine",
-      "date": "2027-02-04",
+      "id": "2027-02-08|X|Ep 208 Geriatric Emergency Medicine",
+      "date": "2027-02-08",
       "platform": "X",
       "title": "Ep 208 Geriatric Emergency Medicine",
       "format": "video",
@@ -449,6 +460,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Older patients aren't just adults with more birthdays.\nThey need a different kind of ED.\n\nWatch for what geriatric emergency medicine changes about your care.\n\n#TBT Core EM Ep 208 (2025) with Dr. Ula Hwang\nhttps://coreem.net/podcast/episode-208-geriatric-emergency-medicine/\n#FOAMed",
         "The oldest patients often have the quietest presentations\nand the highest stakes.\n\nWatch for how to see what's hiding in geriatric patients.\n\n#TBT Core EM Ep 208 (2025) with Dr. Ula Hwang\nhttps://coreem.net/podcast/episode-208-geriatric-emergency-medicine/\n#FOAMed",
@@ -456,8 +468,8 @@
       ]
     },
     {
-      "id": "2027-02-08|X|Ep 207 Smoke Inhalation Injury",
-      "date": "2027-02-08",
+      "id": "2027-02-11|X|Ep 207 Smoke Inhalation Injury",
+      "date": "2027-02-11",
       "platform": "X",
       "title": "Ep 207 Smoke Inhalation Injury",
       "format": "video",
@@ -469,6 +481,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "The burns are what you see.\nThe smoke is what can kill.\n\nWatch for airway injury, carbon monoxide, and cyanide after smoke exposure.\n\n#TBT Core EM Ep 207 (2025) with Dr. Sarah Fetterolf\nhttps://coreem.net/podcast/episode-207-smoke-inhalation-injury/\n#FOAMed",
         "Smoke inhalation is an airway problem,\na poisoning, and a clock all at once.\n\nWatch for how to approach the patient pulled from a fire.\n\n#TBT Core EM Ep 207 (2025) with Dr. Sarah Fetterolf\nhttps://coreem.net/podcast/episode-207-smoke-inhalation-injury/\n#FOAMed",
@@ -476,8 +489,8 @@
       ]
     },
     {
-      "id": "2027-02-11|X|Ep 179 Precipitous Breech Deliveries",
-      "date": "2027-02-11",
+      "id": "2027-02-15|X|Ep 179 Precipitous Breech Deliveries",
+      "date": "2027-02-15",
       "platform": "X",
       "title": "Ep 179 Precipitous Breech Deliveries",
       "format": "video",
@@ -489,6 +502,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "A breech delivery in the ED is rare.\nThat's why you need to know it cold.\n\nWatch for how to manage a precipitous vaginal breech delivery.\n\n#TBT Core EM Ep 179 (2020) with Dr. Audrey Bree Tse and Dr. Masashi Rotte\nhttps://coreem.net/podcast/episode-179-0-precipitous-breech-deliveries/\n#FOAMed",
         "Sometimes the baby decides\nbefore obstetrics can get there.\n\nWatch for the hands-off, then hands-on approach to breech delivery.\n\n#TBT Core EM Ep 179 (2020) with Dr. Audrey Bree Tse and Dr. Masashi Rotte\nhttps://coreem.net/podcast/episode-179-0-precipitous-breech-deliveries/\n#FOAMed",
@@ -496,8 +510,8 @@
       ]
     },
     {
-      "id": "2027-02-15|X|Ep 206 Acute Back Pain",
-      "date": "2027-02-15",
+      "id": "2027-02-18|X|Ep 206 Acute Back Pain",
+      "date": "2027-02-18",
       "platform": "X",
       "title": "Ep 206 Acute Back Pain",
       "format": "video",
@@ -509,6 +523,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Acute back pain is common.\nGood treatment for it is less common than you'd think.\n\nWatch for what actually helps and what mostly doesn't.\n\n#TBT Core EM Ep 206 (2025) with Dr. Benjamin Friedman\nhttps://coreem.net/podcast/episode-206-acute-back-pain/\n#FOAMed",
         "The back pain patient wants relief.\nThe evidence has opinions about how.\n\nWatch for treatment options for acute back pain, sorted by what works.\n\n#TBT Core EM Ep 206 (2025) with Dr. Benjamin Friedman\nhttps://coreem.net/podcast/episode-206-acute-back-pain/\n#FOAMed",
@@ -516,8 +531,8 @@
       ]
     },
     {
-      "id": "2027-02-18|X|Ep 205 Family Presence during Resuscitation",
-      "date": "2027-02-18",
+      "id": "2027-02-22|X|Ep 205 Family Presence during Resuscitation",
+      "date": "2027-02-22",
       "platform": "X",
       "title": "Ep 205 Family Presence during Resuscitation",
       "format": "video",
@@ -529,6 +544,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Should the family stay in the room?\nIt's a bigger question than it looks.\n\nWatch for what family presence during resuscitation means for families and teams.\n\n#TBT Core EM Ep 205 (2025) with Dr. Ellen Duncan\nhttps://coreem.net/podcast/episode-205-family-presence-during-resuscitation/\n#FOAMed",
         "The resuscitation room has an audience sometimes.\nThat can be a good thing.\n\nWatch for the impact of family presence during resuscitation.\n\n#TBT Core EM Ep 205 (2025) with Dr. Ellen Duncan\nhttps://coreem.net/podcast/episode-205-family-presence-during-resuscitation/\n#FOAMed",
@@ -536,8 +552,8 @@
       ]
     },
     {
-      "id": "2027-02-22|X|Ep 175 Posterior Circulation Stroke",
-      "date": "2027-02-22",
+      "id": "2027-02-25|X|Ep 175 Posterior Circulation Stroke",
+      "date": "2027-02-25",
       "platform": "X",
       "title": "Ep 175 Posterior Circulation Stroke",
       "format": "video",
@@ -549,6 +565,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Dizzy is a symptom.\nPosterior stroke is a diagnosis you can't afford to miss.\n\nWatch for how to find the stroke hiding behind vertigo.\n\n#TBT Core EM Ep 175 (2020) with Dr. Mukul Ramakrishnan and Dr. Audrey Bree Tse\nhttps://coreem.net/podcast/episode-175-0-posterior-circulation-stroke/\n#FOAMed",
         "Posterior strokes are easy to miss\nbecause they don't look like the stroke you trained on.\n\nWatch for diagnosing and managing posterior circulation stroke.\n\n#TBT Core EM Ep 175 (2020) with Dr. Mukul Ramakrishnan and Dr. Audrey Bree Tse\nhttps://coreem.net/podcast/episode-175-0-posterior-circulation-stroke/\n#FOAMed",
@@ -556,8 +573,8 @@
       ]
     },
     {
-      "id": "2027-02-25|X|Ep 203 Acetaminophen Toxicity",
-      "date": "2027-02-25",
+      "id": "2027-03-01|X|Ep 203 Acetaminophen Toxicity",
+      "date": "2027-03-01",
       "platform": "X",
       "title": "Ep 203 Acetaminophen Toxicity",
       "format": "video",
@@ -569,6 +586,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Acetaminophen is in half the medicine cabinet.\nIts overdose is quieter than it should be.\n\nWatch for timing, levels, and when to start NAC.\n\n#TBT Core EM Ep 203 (2024) with Dr. Marlis Gnirke\nhttps://coreem.net/podcast/episode-203-acetaminophen-toxicity/\n#FOAMed",
         "The scariest acetaminophen overdose\nis the one that looks fine on arrival.\n\nWatch for why timing matters so much in acetaminophen toxicity.\n\n#TBT Core EM Ep 203 (2024) with Dr. Marlis Gnirke\nhttps://coreem.net/podcast/episode-203-acetaminophen-toxicity/\n#FOAMed",
@@ -576,8 +594,8 @@
       ]
     },
     {
-      "id": "2027-03-01|X|Ep 202 Sexually Transmitted Infections 2.0",
-      "date": "2027-03-01",
+      "id": "2027-03-04|X|Ep 202 Sexually Transmitted Infections 2.0",
+      "date": "2027-03-04",
       "platform": "X",
       "title": "Ep 202 Sexually Transmitted Infections 2.0",
       "format": "video",
@@ -589,6 +607,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "STI treatment guidelines keep moving.\nYour default regimen might be out of date.\n\nWatch for the updates in diagnosis and treatment worth knowing.\n\n#TBT Core EM Ep 202 (2024) with Dr. Avir Mitra\nhttps://coreem.net/podcast/episode-202-sexually-transmitted-infections-2-0/\n#FOAMed",
         "STIs are common, treatable, and easy to undertreat.\nTime for a refresh.\n\nWatch for the pertinent updates in STI care for the ED.\n\n#TBT Core EM Ep 202 (2024) with Dr. Avir Mitra\nhttps://coreem.net/podcast/episode-202-sexually-transmitted-infections-2-0/\n#FOAMed",
@@ -596,8 +615,8 @@
       ]
     },
     {
-      "id": "2027-03-04|X|Ep 182 Wellens",
-      "date": "2027-03-04",
+      "id": "2027-03-08|X|Ep 182 Wellens",
+      "date": "2027-03-08",
       "platform": "X",
       "title": "Ep 182 Wellens",
       "format": "video",
@@ -609,6 +628,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "The patient is pain free.\nThe EKG is quietly warning you.\n\nWatch for the backstory of Wellens and why it's a must-not-miss pattern.\n\n#TBT Core EM Ep 182 (2021) with Dr. Joseph Offenbacher and Dr. Audrey Bree Tse\nhttps://coreem.net/podcast/episode-182-0-wellens/\n#FOAMed",
         "Some of the most dangerous EKGs\nlook almost boring.\n\nWatch for how to recognize Wellens before the artery closes.\n\n#TBT Core EM Ep 182 (2021) with Dr. Joseph Offenbacher and Dr. Audrey Bree Tse\nhttps://coreem.net/podcast/episode-182-0-wellens/\n#FOAMed",
@@ -616,8 +636,8 @@
       ]
     },
     {
-      "id": "2027-03-08|X|Ep 201 Migraines",
-      "date": "2027-03-08",
+      "id": "2027-03-11|X|Ep 201 Migraines",
+      "date": "2027-03-11",
       "platform": "X",
       "title": "Ep 201 Migraines",
       "format": "video",
@@ -629,6 +649,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Migraine is common.\nTreating it well in the ED is a skill.\n\nWatch for what works for migraine and what to leave out.\n\n#TBT Core EM Ep 201 (2024) with Dr. Benjamin Friedman\nhttps://coreem.net/podcast/episode-201-migraines/\n#FOAMed",
         "The migraine patient doesn't need another opioid.\nThey need a better plan.\n\nWatch for evidence-based migraine treatment from one of the field's authorities.\n\n#TBT Core EM Ep 201 (2024) with Dr. Benjamin Friedman\nhttps://coreem.net/podcast/episode-201-migraines/\n#FOAMed",
@@ -636,8 +657,8 @@
       ]
     },
     {
-      "id": "2027-03-11|X|Ep 200 Immune Checkpoint Inhibitors",
-      "date": "2027-03-11",
+      "id": "2027-03-15|X|Ep 200 Immune Checkpoint Inhibitors",
+      "date": "2027-03-15",
       "platform": "X",
       "title": "Ep 200 Immune Checkpoint Inhibitors",
       "format": "video",
@@ -649,6 +670,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Cancer patients on immunotherapy can get sick in new ways.\nThe immune system is the cause.\n\nWatch for the side effects of immune checkpoint inhibitors.\n\n#TBT Core EM Ep 200 (2024) with Dr. Avir Mitra\nhttps://coreem.net/podcast/episode-200-immune-checkpoint-inhibitors/\n#FOAMed",
         "Immunotherapy turns the immune system loose on cancer.\nSometimes it doesn't stop there.\n\nWatch for recognizing immune-related adverse events in the ED.\n\n#TBT Core EM Ep 200 (2024) with Dr. Avir Mitra\nhttps://coreem.net/podcast/episode-200-immune-checkpoint-inhibitors/\n#FOAMed",
@@ -656,8 +678,8 @@
       ]
     },
     {
-      "id": "2027-03-15|X|Ep 13 Diabetic Ketoacidosis: A Case",
-      "date": "2027-03-15",
+      "id": "2027-03-18|X|Ep 13 Diabetic Ketoacidosis: A Case",
+      "date": "2027-03-18",
       "platform": "X",
       "title": "Ep 13 Diabetic Ketoacidosis: A Case",
       "format": "video",
@@ -669,6 +691,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "DKA feels routine until it isn't.\nThe potassium decides that.\n\nWatch for the care of a critically ill DKA patient, step by step.\n\n#TBT Core EM Ep 13 (2015) with Dr. Lily Abrukin and Dr. Anand Swaminathan\nhttps://coreem.net/podcast/episode-13-0-dka/\n#FOAMed",
         "The glucose gets all the attention in DKA.\nIt's rarely what kills.\n\nWatch for how to manage DKA without getting burned by electrolytes.\n\n#TBT Core EM Ep 13 (2015) with Dr. Lily Abrukin and Dr. Anand Swaminathan\nhttps://coreem.net/podcast/episode-13-0-dka/\n#FOAMed",
@@ -676,8 +699,8 @@
       ]
     },
     {
-      "id": "2027-03-18|X|Ep 199 Ataxia in Children",
-      "date": "2027-03-18",
+      "id": "2027-03-22|X|Ep 199 Ataxia in Children",
+      "date": "2027-03-22",
       "platform": "X",
       "title": "Ep 199 Ataxia in Children",
       "format": "video",
@@ -689,6 +712,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "A child who suddenly can't walk straight\ngets everyone's attention.\n\nWatch for how to approach acute ataxia in children.\n\n#TBT Core EM Ep 199 (2024) with Dr. Ellen Duncan\nhttps://coreem.net/podcast/episode-199-ataxia-in-children/\n#FOAMed",
         "Pediatric ataxia is usually benign.\nYour job is to find the exception.\n\nWatch for the evaluation of a child with ataxia.\n\n#TBT Core EM Ep 199 (2024) with Dr. Ellen Duncan\nhttps://coreem.net/podcast/episode-199-ataxia-in-children/\n#FOAMed",
@@ -696,8 +720,8 @@
       ]
     },
     {
-      "id": "2027-03-22|X|Ep 198 Hypernatremia",
-      "date": "2027-03-22",
+      "id": "2027-03-25|X|Ep 198 Hypernatremia",
+      "date": "2027-03-25",
       "platform": "X",
       "title": "Ep 198 Hypernatremia",
       "format": "video",
@@ -709,6 +733,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "High sodium is a water problem.\nFixing it too fast becomes a brain problem.\n\nWatch for how to diagnose and correct hypernatremia safely.\n\n#TBT Core EM Ep 198 (2024) with Dr. Abigail Olinde\nhttps://coreem.net/podcast/episode-198-hypernatremia/\n#FOAMed",
         "Hypernatremia rarely shows up alone.\nIt's usually telling you about something else.\n\nWatch for the approach to high sodium in the ED.\n\n#TBT Core EM Ep 198 (2024) with Dr. Abigail Olinde\nhttps://coreem.net/podcast/episode-198-hypernatremia/\n#FOAMed",
@@ -716,8 +741,8 @@
       ]
     },
     {
-      "id": "2027-03-25|X|Ep 46 Grand Rounds (Ilene Claudius) - Pediatric SOB",
-      "date": "2027-03-25",
+      "id": "2027-03-29|X|Ep 46 Grand Rounds (Ilene Claudius) - Pediatric SOB",
+      "date": "2027-03-29",
       "platform": "X",
       "title": "Ep 46 Grand Rounds (Ilene Claudius) - Pediatric SOB",
       "format": "video",
@@ -729,6 +754,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "A child working hard to breathe\nis one of the scariest things in the ED.\n\nWatch for a Grand Rounds talk on pediatric shortness of breath.\n\n#TBT Core EM Ep 46 (2016) with Dr. Ilene Claudius\nhttps://coreem.net/podcast/episode-46-0/\n#FOAMed",
         "Kids in respiratory distress\ndon't give you much time to think.\n\nWatch for how to sort asthma, bronchiolitis, croup, and more.\n\n#TBT Core EM Ep 46 (2016) with Dr. Ilene Claudius\nhttps://coreem.net/podcast/episode-46-0/\n#FOAMed",
@@ -736,8 +762,8 @@
       ]
     },
     {
-      "id": "2027-03-29|X|Ep 197 Acute Agitation",
-      "date": "2027-03-29",
+      "id": "2027-04-01|X|Ep 197 Acute Agitation",
+      "date": "2027-04-01",
       "platform": "X",
       "title": "Ep 197 Acute Agitation",
       "format": "video",
@@ -749,6 +775,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Agitation is a symptom, not a diagnosis.\nSafety comes first, then the workup.\n\nWatch for an approach to the acutely agitated patient and the medications to use.\n\n#TBT Core EM Ep 197 (2024) with Dr. Jonathan Kobles\nhttps://coreem.net/podcast/episode-197-acute-agitation/\n#FOAMed",
         "The agitated patient needs calm.\nSo does the team.\n\nWatch for medications and strategies for acute agitation.\n\n#TBT Core EM Ep 197 (2024) with Dr. Jonathan Kobles\nhttps://coreem.net/podcast/episode-197-acute-agitation/\n#FOAMed",
@@ -756,8 +783,8 @@
       ]
     },
     {
-      "id": "2027-04-01|X|Ep 196 The Critically Ill Infant",
-      "date": "2027-04-01",
+      "id": "2027-04-05|X|Ep 196 The Critically Ill Infant",
+      "date": "2027-04-05",
       "platform": "X",
       "title": "Ep 196 The Critically Ill Infant",
       "format": "video",
@@ -769,6 +796,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "The critically ill infant\ncan make the whole room go quiet.\n\nWatch for a calm, practical approach to the sickest babies.\n\n#TBT Core EM Ep 196 (2024) with Dr. Ellen Duncan\nhttps://coreem.net/podcast/episode-196-the-critically-ill-infant/\n#FOAMed",
         "Infants hide illness well\nuntil they suddenly can't.\n\nWatch for how to approach the critically ill infant in the ED.\n\n#TBT Core EM Ep 196 (2024) with Dr. Ellen Duncan\nhttps://coreem.net/podcast/episode-196-the-critically-ill-infant/\n#FOAMed",
@@ -776,8 +804,8 @@
       ]
     },
     {
-      "id": "2027-04-05|X|Ep 115 Wernicke's Encephalopathy",
-      "date": "2027-04-05",
+      "id": "2027-04-08|X|Ep 115 Wernicke's Encephalopathy",
+      "date": "2027-04-08",
       "platform": "X",
       "title": "Ep 115 Wernicke's Encephalopathy",
       "format": "video",
@@ -789,6 +817,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Wernicke's is easy to treat\nand very easy to miss.\n\nWatch for why thiamine should be on your mind more often.\n\n#TBT Core EM Ep 115 (2017) with Dr. Meghan Spyres\nhttps://coreem.net/podcast/episode-115-0/\n#FOAMed",
         "The classic triad is a trap.\nMost patients don't show all three.\n\nWatch for how to recognize Wernicke's encephalopathy.\n\n#TBT Core EM Ep 115 (2017) with Dr. Meghan Spyres\nhttps://coreem.net/podcast/episode-115-0/\n#FOAMed",
@@ -796,8 +825,8 @@
       ]
     },
     {
-      "id": "2027-04-08|X|Ep 195 ARDS",
-      "date": "2027-04-08",
+      "id": "2027-04-12|X|Ep 195 ARDS",
+      "date": "2027-04-12",
       "platform": "X",
       "title": "Ep 195 ARDS",
       "format": "video",
@@ -809,6 +838,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "ARDS doesn't care what caused it.\nThe ventilator still has to be set right.\n\nWatch for recognition and ventilator strategy for ARDS.\n\n#TBT Core EM Ep 195 (2024) with Dr. Sadakat Chowdhury\nhttps://coreem.net/podcast/episode-195-ards/\n#FOAMed",
         "The lungs are stiff and the oxygen is falling.\nThe vent settings matter now.\n\nWatch for a review of acute respiratory distress syndrome.\n\n#TBT Core EM Ep 195 (2024) with Dr. Sadakat Chowdhury\nhttps://coreem.net/podcast/episode-195-ards/\n#FOAMed",
@@ -816,8 +846,8 @@
       ]
     },
     {
-      "id": "2027-04-12|X|Ep 194 Nitrous Oxide Toxicity",
-      "date": "2027-04-12",
+      "id": "2027-04-15|X|Ep 194 Nitrous Oxide Toxicity",
+      "date": "2027-04-15",
       "platform": "X",
       "title": "Ep 194 Nitrous Oxide Toxicity",
       "format": "video",
@@ -829,6 +859,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Whippets aren't harmless.\nThe spinal cord keeps score.\n\nWatch for the symptoms, diagnosis, and treatment of nitrous oxide toxicity.\n\n#TBT Core EM Ep 194 (2024) with Dr. Stefanie Biondi\nhttps://coreem.net/podcast/episode-194-nitrous-oxide-toxicity/\n#FOAMed",
         "The drug is legal and sold in bulk.\nThe neuro damage is real.\n\nWatch for how recreational nitrous oxide causes harm.\n\n#TBT Core EM Ep 194 (2024) with Dr. Stefanie Biondi\nhttps://coreem.net/podcast/episode-194-nitrous-oxide-toxicity/\n#FOAMed",
@@ -836,8 +867,8 @@
       ]
     },
     {
-      "id": "2027-04-15|X|Ep 56 Sedation of the Agitated Patient",
-      "date": "2027-04-15",
+      "id": "2027-04-19|X|Ep 56 Sedation of the Agitated Patient",
+      "date": "2027-04-19",
       "platform": "X",
       "title": "Ep 56 Sedation of the Agitated Patient",
       "format": "video",
@@ -849,6 +880,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Sedating the agitated patient\nis about safety for everyone in the room.\n\nWatch for pearls on sedation that protect patients and staff.\n\n#TBT Core EM Ep 56 (2016) with Dr. Reuben Strayer\nhttps://coreem.net/podcast/episode-56-0/\n#FOAMed",
         "The choice of sedative matters.\nSo does how fast you get there.\n\nWatch for an approach to the agitated patient from a talk by Reuben Strayer.\n\n#TBT Core EM Ep 56 (2016) with Dr. Reuben Strayer\nhttps://coreem.net/podcast/episode-56-0/\n#FOAMed",
@@ -856,8 +888,8 @@
       ]
     },
     {
-      "id": "2027-04-19|X|Ep 193 Threatened Abortion",
-      "date": "2027-04-19",
+      "id": "2027-04-22|X|Ep 193 Threatened Abortion",
+      "date": "2027-04-22",
       "platform": "X",
       "title": "Ep 193 Threatened Abortion",
       "format": "video",
@@ -869,6 +901,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Bleeding in early pregnancy\nis a medical problem and an emotional one.\n\nWatch for the complexities in caring for threatened abortion.\n\n#TBT Core EM Ep 193 (2024) with Dr. Stacey Frisch\nhttps://coreem.net/podcast/episode-193-threatened-abortion/\n#FOAMed",
         "The ultrasound is only part of the visit.\nThe conversation matters just as much.\n\nWatch for how to care for threatened abortion in the ED.\n\n#TBT Core EM Ep 193 (2024) with Dr. Stacey Frisch\nhttps://coreem.net/podcast/episode-193-threatened-abortion/\n#FOAMed",
@@ -876,8 +909,8 @@
       ]
     },
     {
-      "id": "2027-04-22|X|Ep 192 Syncope in Children",
-      "date": "2027-04-22",
+      "id": "2027-04-26|X|Ep 192 Syncope in Children",
+      "date": "2027-04-26",
       "platform": "X",
       "title": "Ep 192 Syncope in Children",
       "format": "video",
@@ -889,6 +922,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Most kids who faint are fine.\nA few have hearts that need a closer look.\n\nWatch for a general approach to syncope in children.\n\n#TBT Core EM Ep 192 (2024) with Dr. Ellen Duncan\nhttps://coreem.net/podcast/episode-192-syncope-in-children/\n#FOAMed",
         "Pediatric syncope is usually benign.\nThe EKG is how you earn that conclusion.\n\nWatch for the red flags that change the workup.\n\n#TBT Core EM Ep 192 (2024) with Dr. Ellen Duncan\nhttps://coreem.net/podcast/episode-192-syncope-in-children/\n#FOAMed",
@@ -896,8 +930,8 @@
       ]
     },
     {
-      "id": "2027-04-26|X|Ep 102 Valsalva Maneuver in SVT",
-      "date": "2027-04-26",
+      "id": "2027-04-29|X|Ep 102 Valsalva Maneuver in SVT",
+      "date": "2027-04-29",
       "platform": "X",
       "title": "Ep 102 Valsalva Maneuver in SVT",
       "format": "video",
@@ -909,6 +943,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Before the adenosine,\ntry a better Valsalva.\n\nWatch for the modified Valsalva maneuver for breaking SVT.\n\n#TBT Core EM Ep 102 (2017) with Dr. Andy Little\nhttps://coreem.net/podcast/episode-102-0/\n#FOAMed",
         "A simple change in position\nmakes the Valsalva work much more often.\n\nWatch for how the modified maneuver works and how to do it.\n\n#TBT Core EM Ep 102 (2017) with Dr. Andy Little\nhttps://coreem.net/podcast/episode-102-0/\n#FOAMed",
@@ -916,8 +951,8 @@
       ]
     },
     {
-      "id": "2027-04-29|X|Ep 191 Rapid Atrial Fibrillation",
-      "date": "2027-04-29",
+      "id": "2027-05-03|X|Ep 191 Rapid Atrial Fibrillation",
+      "date": "2027-05-03",
       "platform": "X",
       "title": "Ep 191 Rapid Atrial Fibrillation",
       "format": "video",
@@ -929,6 +964,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "Rapid AFib is common.\nThe right fix depends on why it's fast.\n\nWatch for the treatment of AFib with RVR.\n\n#TBT Core EM Ep 191 (2023) with Dr. Jonathan Kobles\nhttps://coreem.net/podcast/episode-191-rapid-atrial-fibrillation/\n#FOAMed",
         "Not every fast AFib needs the same drug.\nSome need no rate drug at all.\n\nWatch for how to pick a strategy for rapid atrial fibrillation.\n\n#TBT Core EM Ep 191 (2023) with Dr. Jonathan Kobles\nhttps://coreem.net/podcast/episode-191-rapid-atrial-fibrillation/\n#FOAMed",
@@ -936,8 +972,8 @@
       ]
     },
     {
-      "id": "2027-05-03|X|Ep 190 Electrical Storm",
-      "date": "2027-05-03",
+      "id": "2027-05-06|X|Ep 190 Electrical Storm",
+      "date": "2027-05-06",
       "platform": "X",
       "title": "Ep 190 Electrical Storm",
       "format": "video",
@@ -949,6 +985,7 @@
       "posted": false,
       "thumb": "",
       "ratio": "",
+      "time": "8:00 AM ET",
       "captions": [
         "One shock is a rough day.\nRecurrent VT is a storm.\n\nWatch for how to care for the very irritable heart.\n\n#TBT Core EM Ep 190 (2023) with Dr. Reed Colling\nhttps://coreem.net/podcast/episode-190-electrical-storm/\n#FOAMed",
         "Electrical storm is one of the scariest things\nyou'll see on a monitor.\n\nWatch for the approach to VT storm in the ED.\n\n#TBT Core EM Ep 190 (2023) with Dr. Reed Colling\nhttps://coreem.net/podcast/episode-190-electrical-storm/\n#FOAMed",
@@ -997,24 +1034,55 @@
       "time": "10:00 AM ET"
     },
     {
-      "id": "2026-12-03|X|POCUS for PE infographic video",
+      "id": "2026-12-03|X|POCUS for PE: Part 1",
       "date": "2026-12-03",
       "platform": "X",
-      "title": "POCUS for PE infographic video",
+      "title": "POCUS for PE: Part 1",
       "format": "video",
       "slotType": "X",
       "author": "",
-      "postText": "A normal bedside echo can't rule out PE.\nA strained right ventricle is harder to ignore.\n\nWatch for where POCUS fits, and the signs of strain you can catch at the bedside.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
-      "media": [],
-      "sheetStatus": "SCHEDULED. Pending final media approval",
+      "postText": "A normal bedside echo can't rule out PE.\nA strained right ventricle is harder to ignore.\n\nPart 1: the four bedside signs of RV strain. BIG. FLAT. LAZY. SHORT.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
+      "media": [
+        {
+          "label": "Video",
+          "href": "https://drive.google.com/file/d/1v7oz6XnxpA5DxU3DIxhD7OWCMbN9VJl9/view"
+        }
+      ],
+      "sheetStatus": "SCHEDULED. Media approved by Julian 2026-12-02 (t443u).",
       "posted": false,
       "thumb": "",
       "ratio": "",
       "time": "8:00 AM ET",
       "captions": [
-        "A normal bedside echo can't rule out PE.\nA strained right ventricle is harder to ignore.\n\nWatch for where POCUS fits, and the signs of strain you can catch at the bedside.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
-        "The left ventricle gets all the attention.\nIn PE, watch the right one.\n\nWatch for the bedside signs that the RV is in trouble.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
-        "Big, flat, lazy, short.\nFour ways the right ventricle tells you it's in trouble.\n\nWatch for RV size, the D-sign, McConnell's sign, and TAPSE in motion.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine"
+        "A normal bedside echo can't rule out PE.\nA strained right ventricle is harder to ignore.\n\nPart 1: the four bedside signs of RV strain. BIG. FLAT. LAZY. SHORT.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
+        "Big, flat, lazy, short.\nFour ways the right ventricle tells you it's in trouble.\n\nPart 1 of POCUS for PE: RV size, the D-sign, McConnell's sign, and TAPSE.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
+        "The left ventricle gets all the attention.\nIn PE, watch the right one.\n\nPart 1: the high-yield bedside exam for right heart strain. Part 2 (adjuncts and mimics) is next.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine"
+      ]
+    },
+    {
+      "id": "2026-12-10|X|POCUS for PE: Part 2",
+      "date": "2026-12-10",
+      "platform": "X",
+      "title": "POCUS for PE: Part 2",
+      "format": "video",
+      "slotType": "X",
+      "author": "",
+      "postText": "Right heart strain is not a PE exclusive.\nCOPD and chronic pulmonary hypertension can wear the same look.\n\nPart 2: adjuncts you can add at the bedside, and the clues that the strain is chronic.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
+      "media": [
+        {
+          "label": "Video",
+          "href": "https://drive.google.com/file/d/1frpW1P5mG9OWD5FMnUhhYAlCnT7qRPXx/view"
+        }
+      ],
+      "sheetStatus": "SCHEDULED. Media approved by Julian 2026-12-02 (t443u).",
+      "posted": false,
+      "thumb": "",
+      "ratio": "",
+      "time": "8:00 AM ET",
+      "captions": [
+        "Right heart strain is not a PE exclusive.\nCOPD and chronic pulmonary hypertension can wear the same look.\n\nPart 2: adjuncts you can add at the bedside, and the clues that the strain is chronic.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
+        "Sometimes you can see the clot itself.\nMore often, the advanced signs just back up what you already suspected.\n\nPart 2 of POCUS for PE: clot in transit, TR and pressures, PA flow, and the mimics.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
+        "The big four get you most of the way.\nPart 2 is for the adjuncts, and the mimics that fool you.\n\nClot in transit, the 60/60 sign, and clues to chronic strain, after the bedside core in Part 1.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine"
       ]
     },
     {
@@ -2369,24 +2437,29 @@
       ]
     },
     {
-      "id": "2026-12-03|IG|POCUS for PE infographic video",
+      "id": "2026-12-03|IG|POCUS for PE: Part 1",
       "date": "2026-12-03",
       "platform": "IG",
-      "title": "POCUS for PE infographic video",
+      "title": "POCUS for PE: Part 1",
       "format": "Reel",
       "slotType": "MIRROR X",
-      "author": "Cooper Urban (MS4) & Jackie Gomberg MD",
-      "postText": "A normal bedside echo can't rule out PE.\nA strained right ventricle is harder to ignore.\n\nWatch for where POCUS fits, and the signs of strain you can catch at the bedside.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism",
-      "media": [],
-      "sheetStatus": "SCHEDULED. Pending final media approval. Post time: 10:00 AM ET. Julian approved 2026-11-30 (t418u). Instagram uses the full X version once approved. Fixes still pending: hypokinetic wording, remove 3D labels, 3:30 beat. Do not post until media is approved. Ep 214 Acute PE IG mirror moved to Sun 2026-12-27.",
+      "author": "",
+      "postText": "A normal bedside echo can't rule out PE.\nA strained right ventricle is harder to ignore.\n\nPart 1: the four bedside signs of RV strain. BIG. FLAT. LAZY. SHORT.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism #POCUS",
+      "media": [
+        {
+          "label": "IG Reel",
+          "href": "https://drive.google.com/file/d/1v7oz6XnxpA5DxU3DIxhD7OWCMbN9VJl9/view"
+        }
+      ],
+      "sheetStatus": "SCHEDULED. Media approved by Julian 2026-12-02 (t443u). Post time: 10:00 AM ET. Julian approved the 12/3 slot 2026-11-30 (t418u). Instagram uses the full X Part 1 version. Ep 214 Acute PE IG mirror moved to Sun 2026-12-27.",
       "posted": false,
       "thumb": "",
       "ratio": "",
       "time": "10:00 AM ET",
       "captions": [
-        "A normal bedside echo can't rule out PE.\nA strained right ventricle is harder to ignore.\n\nWatch for where POCUS fits, and the signs of strain you can catch at the bedside.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism",
-        "The left ventricle gets all the attention.\nIn PE, watch the right one.\n\nWatch for the bedside signs that the RV is in trouble.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism",
-        "Big, flat, lazy, short.\nFour ways the right ventricle tells you it's in trouble.\n\nWatch for RV size, the D-sign, McConnell's sign, and TAPSE in motion.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism"
+        "A normal bedside echo can't rule out PE.\nA strained right ventricle is harder to ignore.\n\nPart 1: the four bedside signs of RV strain. BIG. FLAT. LAZY. SHORT.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism #POCUS",
+        "Big, flat, lazy, short.\nFour ways the right ventricle tells you it's in trouble.\n\nPart 1 of POCUS for PE: RV size, the D-sign, McConnell's sign, and TAPSE.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism #POCUS",
+        "The left ventricle gets all the attention.\nIn PE, watch the right one.\n\nPart 1: the high-yield bedside exam for right heart strain. Part 2 (adjuncts and mimics) is next.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism #POCUS"
       ]
     },
     {
@@ -4076,12 +4149,38 @@
         "The scary part of a big PE isn't the clot.\nIt's the right ventricle trying to push past it.\n\nWatch for how fluids, intubation, and pressor choice can help or hurt.\n\n#TBT Core EM Ep 214 (2025) with Dr. Vivian Chiu and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PulmonaryEmbolism",
         "PE is easy to order a scan for.\nIt is much harder to resuscitate.\n\nWatch for risk stratification and the moves that matter when it's massive.\n\n#TBT Core EM Ep 214 (2025) with Dr. Vivian Chiu and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PulmonaryEmbolism"
       ]
+    },
+    {
+      "id": "2027-01-03|IG|POCUS for PE: Part 2",
+      "date": "2027-01-03",
+      "platform": "IG",
+      "title": "POCUS for PE: Part 2",
+      "format": "Reel",
+      "slotType": "MIRROR X",
+      "author": "",
+      "postText": "Right heart strain is not a PE exclusive.\nCOPD and chronic pulmonary hypertension can wear the same look.\n\nPart 2: adjuncts you can add at the bedside, and the clues that the strain is chronic.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism #POCUS",
+      "media": [
+        {
+          "label": "IG Reel",
+          "href": "https://drive.google.com/file/d/1frpW1P5mG9OWD5FMnUhhYAlCnT7qRPXx/view"
+        }
+      ],
+      "sheetStatus": "SCHEDULED. Media approved by Julian 2026-12-02 (t443u). Post time: 10:00 AM ET. Next sensible free IG morning after the X post on Thu 2026-12-10; 12/25 (Christmas) and 1/1 (New Year's) left empty, matching the existing calendar gap practice. READY IG posts were not bumped. Julian posts it himself.",
+      "posted": false,
+      "thumb": "",
+      "ratio": "",
+      "time": "10:00 AM ET",
+      "captions": [
+        "Right heart strain is not a PE exclusive.\nCOPD and chronic pulmonary hypertension can wear the same look.\n\nPart 2: adjuncts you can add at the bedside, and the clues that the strain is chronic.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism #POCUS",
+        "Sometimes you can see the clot itself.\nMore often, the advanced signs just back up what you already suspected.\n\nPart 2 of POCUS for PE: clot in transit, TR and pressures, PA flow, and the mimics.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism #POCUS",
+        "The big four get you most of the way.\nPart 2 is for the adjuncts, and the mimics that fool you.\n\nClot in transit, the 60/60 sign, and clues to chronic strain, after the bedside core in Part 1.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism #POCUS"
+      ]
     }
   ],
   "internalGaps": [
     {
-      "id": "2027-05-06|X|Ep 149 Simplified Approach to Peds Trauma",
-      "date": "2027-05-06",
+      "id": "2027-05-10|X|Ep 149 Simplified Approach to Peds Trauma",
+      "date": "2027-05-10",
       "platform": "X",
       "title": "Ep 149 Simplified Approach to Peds Trauma",
       "gaps": [
@@ -4110,8 +4209,8 @@
       ]
     },
     {
-      "id": "2026-12-10|X|Ep 204 Necrotizing Fasciitis",
-      "date": "2026-12-10",
+      "id": "2026-12-14|X|Ep 204 Necrotizing Fasciitis",
+      "date": "2026-12-14",
       "platform": "X",
       "title": "Ep 204 Necrotizing Fasciitis",
       "gaps": [
@@ -4120,8 +4219,8 @@
       ]
     },
     {
-      "id": "2026-12-14|X|Ep 213 Pneumothorax",
-      "date": "2026-12-14",
+      "id": "2026-12-17|X|Ep 213 Pneumothorax",
+      "date": "2026-12-17",
       "platform": "X",
       "title": "Ep 213 Pneumothorax",
       "gaps": [
@@ -4130,8 +4229,8 @@
       ]
     },
     {
-      "id": "2026-12-17|X|Ep 9.1 The Evolution of Pain Management with Sergey Motov",
-      "date": "2026-12-17",
+      "id": "2026-12-21|X|Ep 9.1 The Evolution of Pain Management with Sergey Motov",
+      "date": "2026-12-21",
       "platform": "X",
       "title": "Ep 9.1 The Evolution of Pain Management with Sergey Motov",
       "gaps": [
@@ -4140,8 +4239,8 @@
       ]
     },
     {
-      "id": "2026-12-21|X|Ep 225 Group A Strep",
-      "date": "2026-12-21",
+      "id": "2026-12-24|X|Ep 225 Group A Strep",
+      "date": "2026-12-24",
       "platform": "X",
       "title": "Ep 225 Group A Strep",
       "gaps": [
@@ -4150,8 +4249,8 @@
       ]
     },
     {
-      "id": "2026-12-24|X|Ep 224 Kidney Stones",
-      "date": "2026-12-24",
+      "id": "2026-12-28|X|Ep 224 Kidney Stones",
+      "date": "2026-12-28",
       "platform": "X",
       "title": "Ep 224 Kidney Stones",
       "gaps": [
@@ -4160,8 +4259,8 @@
       ]
     },
     {
-      "id": "2026-12-28|X|Ep 129 Toxic Alcohols",
-      "date": "2026-12-28",
+      "id": "2026-12-31|X|Ep 129 Toxic Alcohols",
+      "date": "2026-12-31",
       "platform": "X",
       "title": "Ep 129 Toxic Alcohols",
       "gaps": [
@@ -4170,8 +4269,8 @@
       ]
     },
     {
-      "id": "2026-12-31|X|Ep 221 High-Output Heart Failure",
-      "date": "2026-12-31",
+      "id": "2027-01-04|X|Ep 221 High-Output Heart Failure",
+      "date": "2027-01-04",
       "platform": "X",
       "title": "Ep 221 High-Output Heart Failure",
       "gaps": [
@@ -4180,8 +4279,8 @@
       ]
     },
     {
-      "id": "2027-01-04|X|Ep 228 Tickborne Illnesses",
-      "date": "2027-01-04",
+      "id": "2027-01-07|X|Ep 228 Tickborne Illnesses",
+      "date": "2027-01-07",
       "platform": "X",
       "title": "Ep 228 Tickborne Illnesses",
       "gaps": [
@@ -4190,8 +4289,8 @@
       ]
     },
     {
-      "id": "2027-01-07|X|Ep 14 Grand Rounds with Mike Stone - US Guided Nerve Blocks",
-      "date": "2027-01-07",
+      "id": "2027-01-11|X|Ep 14 Grand Rounds with Mike Stone - US Guided Nerve Blocks",
+      "date": "2027-01-11",
       "platform": "X",
       "title": "Ep 14 Grand Rounds with Mike Stone - US Guided Nerve Blocks",
       "gaps": [
@@ -4200,8 +4299,8 @@
       ]
     },
     {
-      "id": "2027-01-11|X|Ep 215 Marburg Virus and Global EM",
-      "date": "2027-01-11",
+      "id": "2027-01-14|X|Ep 215 Marburg Virus and Global EM",
+      "date": "2027-01-14",
       "platform": "X",
       "title": "Ep 215 Marburg Virus and Global EM",
       "gaps": [
@@ -4210,8 +4309,8 @@
       ]
     },
     {
-      "id": "2027-01-14|X|Ep 39 Killer Back Pain",
-      "date": "2027-01-14",
+      "id": "2027-01-18|X|Ep 39 Killer Back Pain",
+      "date": "2027-01-18",
       "platform": "X",
       "title": "Ep 39 Killer Back Pain",
       "gaps": [
@@ -4220,8 +4319,8 @@
       ]
     },
     {
-      "id": "2027-01-18|X|Ep 211 Granulomatosis with Polyangiitis",
-      "date": "2027-01-18",
+      "id": "2027-01-21|X|Ep 211 Granulomatosis with Polyangiitis",
+      "date": "2027-01-21",
       "platform": "X",
       "title": "Ep 211 Granulomatosis with Polyangiitis",
       "gaps": [
@@ -4230,8 +4329,8 @@
       ]
     },
     {
-      "id": "2027-01-21|X|Ep 77 Give TXA Now!",
-      "date": "2027-01-21",
+      "id": "2027-01-25|X|Ep 77 Give TXA Now!",
+      "date": "2027-01-25",
       "platform": "X",
       "title": "Ep 77 Give TXA Now!",
       "gaps": [
@@ -4240,8 +4339,8 @@
       ]
     },
     {
-      "id": "2027-01-25|X|Ep 210 Capacity Assessment",
-      "date": "2027-01-25",
+      "id": "2027-01-28|X|Ep 210 Capacity Assessment",
+      "date": "2027-01-28",
       "platform": "X",
       "title": "Ep 210 Capacity Assessment",
       "gaps": [
@@ -4250,8 +4349,8 @@
       ]
     },
     {
-      "id": "2027-01-28|X|Ep 209 Blast Crisis",
-      "date": "2027-01-28",
+      "id": "2027-02-01|X|Ep 209 Blast Crisis",
+      "date": "2027-02-01",
       "platform": "X",
       "title": "Ep 209 Blast Crisis",
       "gaps": [
@@ -4260,8 +4359,8 @@
       ]
     },
     {
-      "id": "2027-02-01|X|Ep 185 Anticoagulation Reversal",
-      "date": "2027-02-01",
+      "id": "2027-02-04|X|Ep 185 Anticoagulation Reversal",
+      "date": "2027-02-04",
       "platform": "X",
       "title": "Ep 185 Anticoagulation Reversal",
       "gaps": [
@@ -4270,8 +4369,8 @@
       ]
     },
     {
-      "id": "2027-02-04|X|Ep 208 Geriatric Emergency Medicine",
-      "date": "2027-02-04",
+      "id": "2027-02-08|X|Ep 208 Geriatric Emergency Medicine",
+      "date": "2027-02-08",
       "platform": "X",
       "title": "Ep 208 Geriatric Emergency Medicine",
       "gaps": [
@@ -4280,8 +4379,8 @@
       ]
     },
     {
-      "id": "2027-02-08|X|Ep 207 Smoke Inhalation Injury",
-      "date": "2027-02-08",
+      "id": "2027-02-11|X|Ep 207 Smoke Inhalation Injury",
+      "date": "2027-02-11",
       "platform": "X",
       "title": "Ep 207 Smoke Inhalation Injury",
       "gaps": [
@@ -4290,8 +4389,8 @@
       ]
     },
     {
-      "id": "2027-02-11|X|Ep 179 Precipitous Breech Deliveries",
-      "date": "2027-02-11",
+      "id": "2027-02-15|X|Ep 179 Precipitous Breech Deliveries",
+      "date": "2027-02-15",
       "platform": "X",
       "title": "Ep 179 Precipitous Breech Deliveries",
       "gaps": [
@@ -4300,8 +4399,8 @@
       ]
     },
     {
-      "id": "2027-02-15|X|Ep 206 Acute Back Pain",
-      "date": "2027-02-15",
+      "id": "2027-02-18|X|Ep 206 Acute Back Pain",
+      "date": "2027-02-18",
       "platform": "X",
       "title": "Ep 206 Acute Back Pain",
       "gaps": [
@@ -4310,8 +4409,8 @@
       ]
     },
     {
-      "id": "2027-02-18|X|Ep 205 Family Presence during Resuscitation",
-      "date": "2027-02-18",
+      "id": "2027-02-22|X|Ep 205 Family Presence during Resuscitation",
+      "date": "2027-02-22",
       "platform": "X",
       "title": "Ep 205 Family Presence during Resuscitation",
       "gaps": [
@@ -4320,8 +4419,8 @@
       ]
     },
     {
-      "id": "2027-02-22|X|Ep 175 Posterior Circulation Stroke",
-      "date": "2027-02-22",
+      "id": "2027-02-25|X|Ep 175 Posterior Circulation Stroke",
+      "date": "2027-02-25",
       "platform": "X",
       "title": "Ep 175 Posterior Circulation Stroke",
       "gaps": [
@@ -4330,8 +4429,8 @@
       ]
     },
     {
-      "id": "2027-02-25|X|Ep 203 Acetaminophen Toxicity",
-      "date": "2027-02-25",
+      "id": "2027-03-01|X|Ep 203 Acetaminophen Toxicity",
+      "date": "2027-03-01",
       "platform": "X",
       "title": "Ep 203 Acetaminophen Toxicity",
       "gaps": [
@@ -4340,8 +4439,8 @@
       ]
     },
     {
-      "id": "2027-03-01|X|Ep 202 Sexually Transmitted Infections 2.0",
-      "date": "2027-03-01",
+      "id": "2027-03-04|X|Ep 202 Sexually Transmitted Infections 2.0",
+      "date": "2027-03-04",
       "platform": "X",
       "title": "Ep 202 Sexually Transmitted Infections 2.0",
       "gaps": [
@@ -4350,8 +4449,8 @@
       ]
     },
     {
-      "id": "2027-03-04|X|Ep 182 Wellens",
-      "date": "2027-03-04",
+      "id": "2027-03-08|X|Ep 182 Wellens",
+      "date": "2027-03-08",
       "platform": "X",
       "title": "Ep 182 Wellens",
       "gaps": [
@@ -4360,8 +4459,8 @@
       ]
     },
     {
-      "id": "2027-03-08|X|Ep 201 Migraines",
-      "date": "2027-03-08",
+      "id": "2027-03-11|X|Ep 201 Migraines",
+      "date": "2027-03-11",
       "platform": "X",
       "title": "Ep 201 Migraines",
       "gaps": [
@@ -4370,8 +4469,8 @@
       ]
     },
     {
-      "id": "2027-03-11|X|Ep 200 Immune Checkpoint Inhibitors",
-      "date": "2027-03-11",
+      "id": "2027-03-15|X|Ep 200 Immune Checkpoint Inhibitors",
+      "date": "2027-03-15",
       "platform": "X",
       "title": "Ep 200 Immune Checkpoint Inhibitors",
       "gaps": [
@@ -4380,8 +4479,8 @@
       ]
     },
     {
-      "id": "2027-03-15|X|Ep 13 Diabetic Ketoacidosis: A Case",
-      "date": "2027-03-15",
+      "id": "2027-03-18|X|Ep 13 Diabetic Ketoacidosis: A Case",
+      "date": "2027-03-18",
       "platform": "X",
       "title": "Ep 13 Diabetic Ketoacidosis: A Case",
       "gaps": [
@@ -4390,8 +4489,8 @@
       ]
     },
     {
-      "id": "2027-03-18|X|Ep 199 Ataxia in Children",
-      "date": "2027-03-18",
+      "id": "2027-03-22|X|Ep 199 Ataxia in Children",
+      "date": "2027-03-22",
       "platform": "X",
       "title": "Ep 199 Ataxia in Children",
       "gaps": [
@@ -4400,8 +4499,8 @@
       ]
     },
     {
-      "id": "2027-03-22|X|Ep 198 Hypernatremia",
-      "date": "2027-03-22",
+      "id": "2027-03-25|X|Ep 198 Hypernatremia",
+      "date": "2027-03-25",
       "platform": "X",
       "title": "Ep 198 Hypernatremia",
       "gaps": [
@@ -4410,8 +4509,8 @@
       ]
     },
     {
-      "id": "2027-03-25|X|Ep 46 Grand Rounds (Ilene Claudius) - Pediatric SOB",
-      "date": "2027-03-25",
+      "id": "2027-03-29|X|Ep 46 Grand Rounds (Ilene Claudius) - Pediatric SOB",
+      "date": "2027-03-29",
       "platform": "X",
       "title": "Ep 46 Grand Rounds (Ilene Claudius) - Pediatric SOB",
       "gaps": [
@@ -4420,8 +4519,8 @@
       ]
     },
     {
-      "id": "2027-03-29|X|Ep 197 Acute Agitation",
-      "date": "2027-03-29",
+      "id": "2027-04-01|X|Ep 197 Acute Agitation",
+      "date": "2027-04-01",
       "platform": "X",
       "title": "Ep 197 Acute Agitation",
       "gaps": [
@@ -4430,8 +4529,8 @@
       ]
     },
     {
-      "id": "2027-04-01|X|Ep 196 The Critically Ill Infant",
-      "date": "2027-04-01",
+      "id": "2027-04-05|X|Ep 196 The Critically Ill Infant",
+      "date": "2027-04-05",
       "platform": "X",
       "title": "Ep 196 The Critically Ill Infant",
       "gaps": [
@@ -4440,8 +4539,8 @@
       ]
     },
     {
-      "id": "2027-04-05|X|Ep 115 Wernicke's Encephalopathy",
-      "date": "2027-04-05",
+      "id": "2027-04-08|X|Ep 115 Wernicke's Encephalopathy",
+      "date": "2027-04-08",
       "platform": "X",
       "title": "Ep 115 Wernicke's Encephalopathy",
       "gaps": [
@@ -4450,8 +4549,8 @@
       ]
     },
     {
-      "id": "2027-04-08|X|Ep 195 ARDS",
-      "date": "2027-04-08",
+      "id": "2027-04-12|X|Ep 195 ARDS",
+      "date": "2027-04-12",
       "platform": "X",
       "title": "Ep 195 ARDS",
       "gaps": [
@@ -4460,8 +4559,8 @@
       ]
     },
     {
-      "id": "2027-04-12|X|Ep 194 Nitrous Oxide Toxicity",
-      "date": "2027-04-12",
+      "id": "2027-04-15|X|Ep 194 Nitrous Oxide Toxicity",
+      "date": "2027-04-15",
       "platform": "X",
       "title": "Ep 194 Nitrous Oxide Toxicity",
       "gaps": [
@@ -4470,8 +4569,8 @@
       ]
     },
     {
-      "id": "2027-04-15|X|Ep 56 Sedation of the Agitated Patient",
-      "date": "2027-04-15",
+      "id": "2027-04-19|X|Ep 56 Sedation of the Agitated Patient",
+      "date": "2027-04-19",
       "platform": "X",
       "title": "Ep 56 Sedation of the Agitated Patient",
       "gaps": [
@@ -4480,8 +4579,8 @@
       ]
     },
     {
-      "id": "2027-04-19|X|Ep 193 Threatened Abortion",
-      "date": "2027-04-19",
+      "id": "2027-04-22|X|Ep 193 Threatened Abortion",
+      "date": "2027-04-22",
       "platform": "X",
       "title": "Ep 193 Threatened Abortion",
       "gaps": [
@@ -4490,8 +4589,8 @@
       ]
     },
     {
-      "id": "2027-04-22|X|Ep 192 Syncope in Children",
-      "date": "2027-04-22",
+      "id": "2027-04-26|X|Ep 192 Syncope in Children",
+      "date": "2027-04-26",
       "platform": "X",
       "title": "Ep 192 Syncope in Children",
       "gaps": [
@@ -4500,8 +4599,8 @@
       ]
     },
     {
-      "id": "2027-04-26|X|Ep 102 Valsalva Maneuver in SVT",
-      "date": "2027-04-26",
+      "id": "2027-04-29|X|Ep 102 Valsalva Maneuver in SVT",
+      "date": "2027-04-29",
       "platform": "X",
       "title": "Ep 102 Valsalva Maneuver in SVT",
       "gaps": [
@@ -4510,8 +4609,8 @@
       ]
     },
     {
-      "id": "2027-04-29|X|Ep 191 Rapid Atrial Fibrillation",
-      "date": "2027-04-29",
+      "id": "2027-05-03|X|Ep 191 Rapid Atrial Fibrillation",
+      "date": "2027-05-03",
       "platform": "X",
       "title": "Ep 191 Rapid Atrial Fibrillation",
       "gaps": [
@@ -4520,22 +4619,13 @@
       ]
     },
     {
-      "id": "2027-05-03|X|Ep 190 Electrical Storm",
-      "date": "2027-05-03",
+      "id": "2027-05-06|X|Ep 190 Electrical Storm",
+      "date": "2027-05-06",
       "platform": "X",
       "title": "Ep 190 Electrical Storm",
       "gaps": [
         "needs media made",
         "no post text"
-      ]
-    },
-    {
-      "id": "2026-12-03|X|POCUS for PE infographic video",
-      "date": "2026-12-03",
-      "platform": "X",
-      "title": "POCUS for PE infographic video",
-      "gaps": [
-        "no media link"
       ]
     },
     {
@@ -4966,15 +5056,6 @@
       "gaps": [
         "needs media made",
         "no post text"
-      ]
-    },
-    {
-      "id": "2026-12-03|IG|POCUS for PE infographic video",
-      "date": "2026-12-03",
-      "platform": "IG",
-      "title": "POCUS for PE infographic video",
-      "gaps": [
-        "no media link"
       ]
     },
     {
