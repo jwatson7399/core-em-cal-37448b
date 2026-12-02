@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T02:10:29-05:00",
+  "generatedAt": "2026-12-02T08:35:00-05:00",
   "dataAsOf": "Wednesday, December 2, 2026, 2:09 AM ET",
   "today": "2026-12-02",
   "igPaused": false,
@@ -2338,16 +2338,11 @@
           "href": "https://drive.google.com/file/d/1sHTlJQdFqZabSi13qMbWtD9wIhRZtcWf/view"
         }
       ],
-      "sheetStatus": "SCHEDULED. Media on Drive 2026-12-01. Not posted. Post time: 10:00 AM ET. Julian approved 2026-11-30 (t418u). 2026-12-01 (t435u): uploaded final v3 cards to Drive (https://drive.google.com/drive/folders/1CIEKSIMFqS26EFl5c6C4qgJaaCRfalzF). Caption alternatives sent in chat 12/1; existing post text left unchanged. Ep 229 Iron Poisoning catch-up moved to Sat 2026-12-12.",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-01 ~4:29 PM ET. Found live on @core.em; no IG URL captured. Post time was 10:00 AM ET. Julian approved 2026-11-30 (t418u). 2026-12-01 (t435u): uploaded final v3 cards to Drive (https://drive.google.com/drive/folders/1CIEKSIMFqS26EFl5c6C4qgJaaCRfalzF). Caption alternatives sent in chat 12/1. Ep 229 Iron Poisoning catch-up moved to Sat 2026-12-12.",
+      "posted": true,
       "thumb": "",
       "ratio": "",
-      "time": "10:00 AM ET",
-      "captions": [
-        "A normal bedside echo can't rule out PE.\nA strained right ventricle is harder to ignore.\n\nSwipe for where POCUS fits, and the signs that should slow you down.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism",
-        "Big, flat, lazy, short.\nFour ways the right ventricle tells you it's in trouble.\n\nSwipe for RV:LV ratio, the D-sign, McConnell's sign, and TAPSE.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism",
-        "The left ventricle gets all the attention.\nIn suspected PE, look right.\n\nSwipe for four bedside signs of RV strain.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism"
-      ]
+      "time": "10:00 AM ET"
     },
     {
       "id": "2026-12-02|IG|Bag & Guard video",
