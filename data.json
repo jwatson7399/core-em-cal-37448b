@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T10:32:59-05:00",
-  "dataAsOf": "Wednesday, December 2, 2026, 10:32 AM ET",
+  "generatedAt": "2026-12-02T10:36:27-05:00",
+  "dataAsOf": "Wednesday, December 2, 2026, 10:36 AM ET",
   "today": "2026-12-02",
   "igPaused": false,
   "posts": [
@@ -4150,32 +4150,6 @@
       ]
     },
     {
-      "id": "2026-12-23|IG|Residency lecture 01: Creepy Crawlies (Edom Girma, MD)",
-      "date": "2026-12-23",
-      "platform": "IG",
-      "title": "Residency lecture 01: Creepy Crawlies (Edom Girma, MD)",
-      "format": "Reel",
-      "slotType": "Residency lecture",
-      "author": "",
-      "postText": "",
-      "media": [
-        {
-          "label": "Video",
-          "href": "https://drive.google.com/file/d/1J7o9dkfNVepN4lxKi485tSzB2t_-A0WY/view"
-        }
-      ],
-      "sheetStatus": "READY. Captions ready, no OK needed. Post time: 10:00 AM ET. Earliest open IG day (IG is booked daily through 12-22). Julian approved scheduling 2026-11-27 (t360u). Three suggested captions are in the Calendar app picker (t444u: captions never need his OK; he picks one when he posts). Julian posts it himself. 2026-11-29: media pointed to the full X 4:5 v3 cut (Content Log row 58, 481.6 s / 8:01.6), replacing the IG 9:16 reel v3 (2:59.3).",
-      "posted": false,
-      "thumb": "asset:lecture-ig.jpg",
-      "ratio": "800/1422",
-      "time": "10:00 AM ET",
-      "captions": [
-        "Pattern first, bug second.\nThe rash usually tells you who did it.\n\nWatch for lice, scabies, spider bites, and the ones that can't wait.\n\nCore EM residency lecture with Edom Girma, MD (PGY-3)\n#FOAMed #EmergencyMedicine #MedEd #BugBites",
-        "Not every itch is a bug.\nNot every bug bite is harmless.\n\nWatch for how to sort infestations and bites at the bedside.\n\nCore EM residency lecture with Edom Girma, MD (PGY-3)\n#FOAMed #EmergencyMedicine #MedEd #BugBites",
-        "Bugs are small.\nThe ED visits they cause can be surprisingly big.\n\nWatch for the creepy crawlies worth knowing, from scabies to black widows.\n\nCore EM residency lecture with Edom Girma, MD (PGY-3)\n#FOAMed #EmergencyMedicine #MedEd #BugBites"
-      ]
-    },
-    {
       "id": "2026-12-04|IG|Ep 214 Acute Pulmonary Embolism",
       "date": "2026-12-04",
       "platform": "IG",
@@ -6234,15 +6208,6 @@
       "title": "Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
       "gaps": [
         "no media link",
-        "no post text"
-      ]
-    },
-    {
-      "id": "2026-12-23|IG|Residency lecture 01: Creepy Crawlies (Edom Girma, MD)",
-      "date": "2026-12-23",
-      "platform": "IG",
-      "title": "Residency lecture 01: Creepy Crawlies (Edom Girma, MD)",
-      "gaps": [
         "no post text"
       ]
     },
