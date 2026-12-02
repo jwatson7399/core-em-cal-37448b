@@ -774,22 +774,18 @@ function derive() {
 }
 
 const isOpen = (i) => i.status === "planned" || i.status === "missed";
-function textState(i) {
-  return i.textStatus === "awaiting_ok" ? "awaiting_ok" : "drafting";
-}
 /* Production gaps (media, text, captions) are EM Bot's job. They are never shown as alerts or tags here.
    They are listed for EM Bot in data.json "internalGaps". */
 function prepGaps(i) { return []; }
 function quietText(i) {
-  if ((i.postText || "").trim()) return "";
-  return i.textStatus === "awaiting_ok" ? "Draft sent for your OK" : "";
+  return "";
 }
 const noTextMsg = (i) => (i.captions && i.captions.length)
   ? `${i.captions.length} caption options ready. Open the post to pick one.`
   : (quietText(i) ? quietText(i) + "." : "No post text yet.");
 /* Only things Julian himself must do: an OK only he can give. */
-const needsJulian = (i) => isOpen(i) && (i.textStatus === "awaiting_ok" || String(i.needsJulian || "").trim());
-const needsJulianMsg = (i) => String(i.needsJulian || "").trim() || "Draft waiting for your OK";
+const needsJulian = (i) => isOpen(i) && String(i.needsJulian || "").trim();
+const needsJulianMsg = (i) => String(i.needsJulian || "").trim();
 function pendingChanges() {
   const list = [];
   for (const [id, o] of Object.entries(S.overrides)) {
@@ -901,7 +897,6 @@ function tags(i) {
   if (isOpen(i) && i.captions && i.captions.length) {
     h += `<span class="tag edit">${i.capSel >= 0 ? "Caption " + (i.capSel + 1) + " of " + i.captions.length + (i.capEdited ? ", edited" : "") : i.captions.length + " caption options"}</span>`;
   }
-  if (isOpen(i) && i.textStatus === "awaiting_ok") h += `<span class="tag">Draft waiting for your OK</span>`;
   if (i.edit) {
     h += `<span class="tag edit">Edited</span>`;
     if (i.editStale) h += `<span class="tag warn">Sheet text changed</span>`;
