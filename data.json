@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T10:36:27-05:00",
-  "dataAsOf": "Wednesday, December 2, 2026, 10:36 AM ET",
+  "generatedAt": "2026-12-02T18:57:49-05:00",
+  "dataAsOf": "Wednesday, December 2, 2026, 6:57 PM ET",
   "today": "2026-12-02",
   "igPaused": false,
   "posts": [
@@ -2412,31 +2412,6 @@
       "time": "10:00 AM ET"
     },
     {
-      "id": "2026-12-02|IG|Bag & Guard video",
-      "date": "2026-12-02",
-      "platform": "IG",
-      "title": "Bag & Guard video",
-      "format": "Reel",
-      "slotType": "CATCH-UP",
-      "author": "",
-      "postText": "Still refilling a syringe over and over for one dirty lac?\nThere's a faster way, and it's already in your supply room.\n\nWatch Dr. Milos Tomovic turn a saline bag, suture pickups, and a splash guard into one-handed irrigation.\n\nNew on Core EM. Full post at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WoundCare",
-      "media": [
-        {
-          "label": "Video",
-          "href": "https://drive.google.com/file/d/1NABIam1oCC-DovmvNeWOlxV6q9tLCDxj/view"
-        }
-      ],
-      "sheetStatus": "READY",
-      "posted": false,
-      "thumb": "asset:bag-video.jpg",
-      "ratio": "800/1422",
-      "captions": [
-        "Still refilling a syringe over and over for one dirty lac?\nThere's a faster way, and it's already in your supply room.\n\nWatch Dr. Milos Tomovic turn a saline bag, suture pickups, and a splash guard into one-handed irrigation.\n\nNew on Core EM. Full post at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WoundCare",
-        "Wound irrigation is the boring part of a lac repair.\nIt's also the part that prevents infection.\n\nWatch for a faster, cleaner way to irrigate with supplies you already have.\n\nNew on Core EM. Full post at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WoundCare",
-        "Irrigation that's one-handed, high volume, and low splash.\nNo new equipment required.\n\nWatch for the Bag & Guard setup, step by step.\n\nNew on Core EM. Full post at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WoundCare"
-      ]
-    },
-    {
       "id": "2026-12-03|IG|POCUS for PE: Part 1",
       "date": "2026-12-03",
       "platform": "IG",
@@ -2505,8 +2480,8 @@
       ]
     },
     {
-      "id": "2026-12-11|IG|Hemoptysis",
-      "date": "2026-12-11",
+      "id": "2026-12-02|IG|Hemoptysis",
+      "date": "2026-12-02",
       "platform": "IG",
       "title": "Hemoptysis",
       "format": "carousel",
@@ -2539,11 +2514,11 @@
           "file": "media/hemoptysis/card4.jpg"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: catch-up of an item already posted on X, moved from Sun 2026-12-06 to Fri 2026-12-11, an X-free day (Julian t445u).",
+      "sheetStatus": "READY. Post time: tonight (Wed 2026-12-02, Julian is posting this evening). Moved 2026-12-02 from Fri 2026-12-11 10:00 AM ET to tonight so it can go up this evening (Julian). 12/11 left empty; other rows were not pulled forward. Catch-up of an item already posted on X (Julian t445u alignment, then pulled forward tonight).",
       "posted": false,
       "thumb": "asset:hemo-card1.jpg",
       "ratio": "800/999",
-      "time": "10:00 AM ET",
+      "time": "tonight",
       "captions": [
         "Is that blood even coming from the lungs?\nThe easiest step to skip is the very first one.\nAnd a normal chest film doesn't get you off the hook.\n\nSwipe for severity, imaging, and source control from Jude Luke, MD.\n\nNew Core EM review. Full review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Hemoptysis",
         "Coughing up blood is frightening for everyone.\nThe first job is confirming where it's from.\n\nSwipe for severity, imaging, and source control.\n\nNew Core EM review. Full review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Hemoptysis",
