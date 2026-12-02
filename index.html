@@ -313,6 +313,23 @@ details.box>.body{padding:0 0 14px}
 .rcard .btn.primary{width:100%;margin-top:10px;min-height:50px}
 .rcard .acts{margin-top:8px}
 .st-active{color:var(--planned)}.st-done{color:var(--posted)}.st-stopped{color:var(--missed)}.st-other{color:var(--muted)}
+/* Caption picker: 3 options per scheduled post, swipe, select, edit, copy. State lives in pc.captions.v1 by caption id. */
+.capbox{margin:12px 0 0}
+.captrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:0;border-radius:12px;scrollbar-width:none}
+.captrack::-webkit-scrollbar{display:none}
+.capslide{flex:0 0 100%;scroll-snap-align:center;box-sizing:border-box;background:var(--card2);border-radius:12px;padding:12px;min-width:0;border:2px solid transparent}
+.capslide.sel{border-color:var(--accent)}
+.capmeta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0 0 8px}
+.captxt{white-space:pre-wrap;font-size:15px;line-height:1.45;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}
+.capta{width:100%;box-sizing:border-box;min-height:220px;font:inherit;font-size:16px;line-height:1.45;color:var(--text);background:var(--card);border:1.5px solid var(--accent);border-radius:10px;padding:10px;resize:vertical}
+.capnav{display:flex;align-items:center;justify-content:center;gap:10px;margin:8px 0 0}
+.capnav .arrow{min-width:44px;min-height:44px;border-radius:12px;background:var(--card2);font-size:22px;font-weight:700;display:grid;place-items:center}
+.capdots{display:flex;gap:2px;align-items:center}
+.capdots button{width:28px;height:44px;display:grid;place-items:center}
+.capdots button i{display:block;width:8px;height:8px;border-radius:50%;background:var(--line)}
+.capdots button.on i{background:var(--accent);width:10px;height:10px}
+.capcount{font-size:13px;font-weight:600;color:var(--muted);min-width:44px;text-align:center}
+.capbox .acts{margin-top:8px}
 /* Text edits. An edit lives in pc.overrides.v1 under "edit" and wins over the Sheet text everywhere. */
 .tag.edit{color:var(--accent);border:1px solid currentColor;background:transparent}
 .tag.warn{color:var(--resched);border:1px solid currentColor;background:transparent}
@@ -419,6 +436,7 @@ const OPEN_APP = {
 };
 const PLATFORM_NAME = { X: "X", IG: "Instagram" };
 const OV_KEY = "pc.overrides.v1", DATA_KEY = "pc.lastData.v1";
+const CAP_KEY = "pc.captions.v1"; // per caption id: { sel, edits: {idx: text}, at }
 const PB_URL = "playbook.json", PB_KEY = "pc.lastPlaybook.v1";
 const PB_SCHEMA = 1; // highest playbook.json schemaVersion this page knows how to show
 const RP_KEY = "pc.replies.v1"; // phone-only Replied / Skip marks, keyed by reply id
@@ -555,7 +573,8 @@ const S = {
   // Playbook tab state. pbOpen remembers which panels were opened so a refresh keeps them.
   pb: null, pbOffline: false, pbExpired: false, pbBad: false, pbOpen: new Map(),
   // Replies: marks made on this phone, and which reply texts are expanded.
-  replyMarks: store.get(RP_KEY, {}), rOpen: new Set()
+  replyMarks: store.get(RP_KEY, {}), rOpen: new Set(),
+  caps: store.get(CAP_KEY, {}), capView: {}, capEdit: null
 };
 const saveOv = () => store.set(OV_KEY, S.overrides);
 const pid = (p) => p.id || [p.date, p.platform, p.title].join("|");
@@ -673,6 +692,7 @@ function reconcile() {
 
     // Text part: kept until the Sheet shows the same text.
     let edit = o.edit && typeof o.edit.text === "string" ? o.edit : null;
+    if (edit && p && (p.posted || posts.some((q) => q.posted && same(q, p)))) edit = null; // Sheet shows it posted: nothing left to send
     if (edit) {
       if (!p) {
         // Row missing from this data.json. Keep the edit for a while in case it comes back.
@@ -714,10 +734,18 @@ function derive() {
     const id = pid(p), o = S.overrides[id], ss = p.sheetStatus || "";
     const m = ss.match(/(\d{4}-\d{2}-\d{2})/);
     const sheetText = p.postText || "", e = o && o.edit && typeof o.edit.text === "string" ? o.edit : null;
-    const base = { ...p, id, baseId: id, media: p.media || [], local: null, movedTo: null,
+    // Caption picker state: the chosen option (or its edit) is the post text once Julian has picked one.
+    const capId = p.platform + "|" + (p.title || "").trim();
+    const caps = Array.isArray(p.captions) ? p.captions.filter((c) => typeof c === "string" && c.trim()) : [];
+    const cs = S.caps[capId] || null;
+    const capSel = cs && Number.isInteger(cs.sel) && cs.sel >= 0 && cs.sel < caps.length ? cs.sel : -1;
+    let chosen = null;
+    if (capSel >= 0) chosen = cs.edits && typeof cs.edits[capSel] === "string" ? cs.edits[capSel] : caps[capSel];
+    const base = { ...p, id, baseId: id, capId, captions: caps, capSel,
+      capEdited: capSel >= 0 && !!(cs.edits && typeof cs.edits[capSel] === "string"), media: p.media || [], local: null, movedTo: null,
       // postText is what every card, sheet, Copy and Copy-and-open button uses: the edit when there is one.
-      postText: e ? e.text : sheetText, sheetText,
-      edit: e, editStale: !!e && normText(e.base) !== normText(sheetText) };
+      postText: chosen !== null ? chosen : (e ? e.text : sheetText), sheetText,
+      edit: chosen !== null ? null : e, editStale: chosen === null && !!e && normText(e.base) !== normText(sheetText) };
     if (p.posted) { out.push({ ...base, key: id, status: "posted" }); continue; }
     if (/^RESCHEDULED/i.test(ss)) { out.push({ ...base, key: id, status: "rescheduled", movedTo: m ? m[1] : null }); continue; }
     if (o && o.resched) {
@@ -749,22 +777,19 @@ const isOpen = (i) => i.status === "planned" || i.status === "missed";
 function textState(i) {
   return i.textStatus === "awaiting_ok" ? "awaiting_ok" : "drafting";
 }
-function mediaGaps(i) {
-  if (/TO MAKE/i.test(i.sheetStatus || "")) return ["Needs media made"];
-  if (!(i.media && i.media.length)) return ["No media link"];
-  return [];
-}
-function prepGaps(i) {
-  const g = mediaGaps(i);
-  if (!(i.postText || "").trim() && i.date <= addDays(S.today, 1)) {
-    g.push(textState(i) === "awaiting_ok" ? "Draft waiting for your OK" : "No post text yet");
-  }
-  return g;
-}
+/* Production gaps (media, text, captions) are EM Bot's job. They are never shown as alerts or tags here.
+   They are listed for EM Bot in data.json "internalGaps". */
+function prepGaps(i) { return []; }
 function quietText(i) {
-  if ((i.postText || "").trim() || i.date <= addDays(S.today, 1)) return "";
-  return textState(i) === "awaiting_ok" ? "Draft sent for your OK" : "Bot drafting text";
+  if ((i.postText || "").trim()) return "";
+  return i.textStatus === "awaiting_ok" ? "Draft sent for your OK" : "";
 }
+const noTextMsg = (i) => (i.captions && i.captions.length)
+  ? `${i.captions.length} caption options ready. Open the post to pick one.`
+  : (quietText(i) ? quietText(i) + "." : "No post text yet.");
+/* Only things Julian himself must do: an OK only he can give. */
+const needsJulian = (i) => isOpen(i) && (i.textStatus === "awaiting_ok" || String(i.needsJulian || "").trim());
+const needsJulianMsg = (i) => String(i.needsJulian || "").trim() || "Draft waiting for your OK";
 function pendingChanges() {
   const list = [];
   for (const [id, o] of Object.entries(S.overrides)) {
@@ -873,8 +898,10 @@ function tags(i) {
   if (i.local) h += `<span class="tag local">Phone only, not in Sheet yet</span>`;
   if (i.virtual) h += `<span class="tag">Moved from ${fmt(i.origDate, { month: "short", day: "numeric" })}</span>`;
   if (i.status === "rescheduled" && i.movedTo) h += `<span class="tag">Moved to ${fmt(i.movedTo, { month: "short", day: "numeric" })}</span>`;
-  if (isOpen(i)) for (const g of prepGaps(i)) h += `<span class="tag">${g}</span>`;
-  if (isOpen(i) && quietText(i)) h += `<span class="tag quiet">${quietText(i)}</span>`;
+  if (isOpen(i) && i.captions && i.captions.length) {
+    h += `<span class="tag edit">${i.capSel >= 0 ? "Caption " + (i.capSel + 1) + " of " + i.captions.length + (i.capEdited ? ", edited" : "") : i.captions.length + " caption options"}</span>`;
+  }
+  if (isOpen(i) && i.textStatus === "awaiting_ok") h += `<span class="tag">Draft waiting for your OK</span>`;
   if (i.edit) {
     h += `<span class="tag edit">Edited</span>`;
     if (i.editStale) h += `<span class="tag warn">Sheet text changed</span>`;
@@ -897,7 +924,7 @@ function fullCard(i) {
         <div class="ttl"><div class="t1">${esc(i.title)}</div><div class="t2">${formatPill(i)} ${dateLine(i)} ${pill(i.status)}</div></div>
         ${thumb(i)}
       </div>
-      ${hasText ? `<div class="txt clamp">${esc(i.postText)}</div>` : `<div class="txt muted">${quietText(i) ? esc(quietText(i))+"." : "No post text yet."}</div>`}
+      ${hasText ? `<div class="txt clamp">${esc(i.postText)}</div>` : `<div class="txt muted">${esc(noTextMsg(i))}</div>`}
       <div class="txtbar"><button class="more" data-act="sheet" data-key="${esc(i.key)}">${hasText ? "Full post and media" : "Details"}</button>${editBtn(i)}</div>
       ${tags(i)}
       <div class="acts">
@@ -911,7 +938,7 @@ function fullCard(i) {
 }
 function rowHTML(i, extra = "") {
   return `<button class="row" data-act="sheet" data-key="${esc(i.key)}">${thumb(i)}
-    <div class="rt"><div class="r1">${esc(i.title)}</div><div class="r2">${esc(extra || i.postText.trim() || prepGaps(i).join(", ") || quietText(i) || "No post text yet")}</div></div>
+    <div class="rt"><div class="r1">${esc(i.title)}</div><div class="r2">${esc(extra || i.postText.trim() || noTextMsg(i))}</div></div>
     <span class="rchips">${chip(i.platform, i.status, i)}${formatPill(i)}${i.edit ? `<span class="etag">Edited</span>` : ""}</span></button>`;
 }
 
@@ -932,14 +959,14 @@ function renderToday() {
   if (pend.length) h += `<div class="banner">${pend.length} change${pend.length > 1 ? "s" : ""} not in the Sheet yet<button data-act="pending">Review</button></div>`;
 
   const missed = S.items.filter((i) => i.status === "missed");
-  const soon = S.items.filter((i) => isOpen(i) && i.date > t && i.date <= addDays(t, 3) && prepGaps(i).length);
+  const appr = S.items.filter(needsJulian);
   const reps = pendingReplies();
-  if (missed.length || soon.length || reps.length) {
+  if (missed.length || appr.length || reps.length) {
     h += `<h2>Needs attention</h2>`;
     if (reps.length) h += `<div class="note">Replies to answer (${reps.length})</div>` + reps.map(replyCard).join("");
     if (reps.length && missed.length) h += `<div class="note">Missed posts</div>`;
     h += missed.map(fullCard).join("");
-    if (soon.length) h += `<div class="note">Due in the next 3 days, not ready</div>` + soon.map((i) => rowHTML(i, fmtDay(i.date) + ": " + prepGaps(i).join(", "))).join("");
+    if (appr.length) h += `<div class="note">Needs your OK</div>` + appr.map((i) => rowHTML(i, fmtDay(i.date) + ": " + needsJulianMsg(i))).join("");
   }
 
   const todays = (S.byDate.get(t) || []).filter((i) => i.status !== "rescheduled");
@@ -1108,7 +1135,7 @@ function openSheet(html, key = null, kind = null) {
   $("#sheet").scrollTop = 0;
   $("#sheet").classList.add("on"); $("#backdrop").classList.add("on");
 }
-function closeSheet() { $("#sheet").classList.remove("on"); $("#backdrop").classList.remove("on"); sheetKey = null; sheetKind = null; }
+function closeSheet() { $("#sheet").classList.remove("on"); $("#backdrop").classList.remove("on"); sheetKey = null; sheetKind = null; S.capEdit = null; }
 /* Redraw an open sheet after an edit, keeping its scroll position. */
 function refreshSheet() {
   if (!$("#sheet").classList.contains("on")) return;
@@ -1133,9 +1160,10 @@ function postSheet(i) {
     <div class="t2">${chip(i.platform, i.status, i)} ${formatPill(i)} ${esc(PLATFORM_NAME[i.platform] || i.platform)} · ${fmtDay(i.date)}${i.time ? " · " + esc(i.time) : ""} ${pill(i.status)}</div>
     <div class="note">Sheet: ${esc(i.sheetStatus || "no status")}${i.author ? " · " + esc(i.author) : ""}${i.slotType ? " · " + esc(i.slotType) : ""}</div>
     ${tags(i)}
-    <div class="txthead"><div class="sub-h">${i.edit ? "Post text (your edit)" : "Post text"}</div>${editBtn(i, "linkbtn")}</div>
-    ${hasText ? `<div class="txt">${esc(i.postText)}</div>` : `<div class="txt muted">${quietText(i) ? esc(quietText(i))+"." : "No post text yet."}</div>`}
+    <div class="txthead"><div class="sub-h">${i.edit ? "Post text (your edit)" : i.capSel >= 0 ? "Post text (caption " + (i.capSel + 1) + (i.capEdited ? ", edited" : "") + ")" : "Post text"}</div>${editBtn(i, "linkbtn")}</div>
+    ${hasText ? `<div class="txt">${esc(i.postText)}</div>` : `<div class="txt muted">${esc(noTextMsg(i))}</div>`}
     ${i.edit ? editBox(i) : ""}
+    ${open ? capPicker(i) : ""}
     <div class="acts">
       <button class="btn primary" data-act="open" data-key="${esc(i.key)}" ${hasText ? "" : "disabled"}>${ICON.open} Copy, open ${esc(PLATFORM_NAME[i.platform] || i.platform)}</button>
       <button class="btn" data-act="copy" data-key="${esc(i.key)}" ${hasText ? "" : "disabled"}>${ICON.copy} Copy text</button>
@@ -1152,7 +1180,100 @@ function postSheet(i) {
       + rest.map((m) => `<a href="${esc(m.href)}" target="_blank" rel="noopener">${esc(m.label)}</a>`).join("") + `</div>`;
   }
   openSheet(h, i.key, "post");
+  capRestore(i);
   if (files.length) prepareFiles(i, files);
+}
+
+/* ---------- Caption picker ---------- */
+const capTrack = () => document.querySelector("#sheet .captrack");
+const capIdx = (tr) => tr && tr.clientWidth ? Math.max(0, Math.min(tr.children.length - 1, Math.round(tr.scrollLeft / tr.clientWidth))) : 0;
+function capText(i, n) {
+  const cs = S.caps[i.capId], ed = cs && cs.edits && cs.edits[n];
+  return typeof ed === "string" ? ed : i.captions[n];
+}
+function capPicker(i) {
+  const caps = i.captions || [];
+  if (!caps.length) return "";
+  const cs = S.caps[i.capId] || {}, edits = cs.edits || {}, k = esc(i.key);
+  const view = S.capView[i.capId] != null ? S.capView[i.capId] : (i.capSel >= 0 ? i.capSel : 0);
+  const editing = S.capEdit && S.capEdit.cid === i.capId ? S.capEdit.idx : -1;
+  const slides = caps.map((c, n) => {
+    const edited = typeof edits[n] === "string";
+    const body = n === editing
+      ? `<textarea class="capta" data-cap-ta="${n}" spellcheck="true">${esc(S.capEdit.text)}</textarea>`
+      : `<div class="captxt">${esc(edited ? edits[n] : c)}</div>`;
+    return `<div class="capslide${n === i.capSel ? " sel" : ""}" data-idx="${n}"><div class="capmeta"><span>Option ${n + 1} of ${caps.length}</span>${n === i.capSel ? '<span class="etag">Selected</span>' : ""}${edited ? '<span class="etag">Edited</span>' : ""}</div>${body}</div>`;
+  }).join("");
+  const dots = caps.map((c, n) => `<button type="button" data-act="capdot" data-key="${k}" data-idx="${n}" aria-label="Option ${n + 1}"${n === view ? ' class="on"' : ""}><i></i></button>`).join("");
+  const isEd = editing >= 0, curEdited = typeof edits[view] === "string";
+  return `<div class="capbox" data-cid="${esc(i.capId)}">
+    <div class="txthead"><div class="sub-h">Captions (swipe for ${caps.length} options)</div></div>
+    <div class="captrack">${slides}</div>
+    <div class="capnav"><button type="button" class="arrow" data-act="capprev" data-key="${k}" aria-label="Previous option">&lsaquo;</button>
+      <div class="capdots">${dots}</div><span class="capcount">${view + 1}/${caps.length}</span>
+      <button type="button" class="arrow" data-act="capnext" data-key="${k}" aria-label="Next option">&rsaquo;</button></div>
+    ${isEd
+      ? `<div class="acts"><button class="btn primary" data-act="capsave" data-key="${k}">Save edit</button><button class="btn" data-act="capcancel" data-key="${k}">Cancel</button></div>`
+      : `<div class="acts"><button class="btn primary" id="capselbtn" data-act="capsel" data-key="${k}">${view === i.capSel ? "Selected" : "Select this one"}</button>
+          <button class="btn" data-act="capedit" data-key="${k}">Edit</button>
+          <button class="btn" data-act="capcopy" data-key="${k}">${ICON.copy} Copy</button></div>
+        ${curEdited ? `<div class="acts"><button class="btn" data-act="capreset" data-key="${k}">Reset this option to original</button></div>` : ""}`}
+    <div class="note">Your pick and edits stay on this phone. Copy, open uses the selected option.</div>
+  </div>`;
+}
+function capRestore(i) {
+  const tr = capTrack();
+  if (!tr || !i.captions || !i.captions.length) return;
+  const v = S.capView[i.capId] != null ? S.capView[i.capId] : (i.capSel >= 0 ? i.capSel : 0);
+  tr.style.scrollBehavior = "auto";
+  tr.scrollLeft = v * tr.clientWidth;
+  setTimeout(() => { if (tr.isConnected) tr.scrollLeft = v * tr.clientWidth; }, 30);
+}
+function capSync(tr) {
+  const box = tr.closest(".capbox"), i = S.byKey.get(sheetKey);
+  if (!box || !i) return;
+  const v = capIdx(tr);
+  S.capView[i.capId] = v;
+  box.querySelectorAll(".capdots button").forEach((b, n) => b.classList.toggle("on", n === v));
+  const c = box.querySelector(".capcount"); if (c) c.textContent = (v + 1) + "/" + i.captions.length;
+  const sb = box.querySelector("#capselbtn"); if (sb) sb.textContent = v === i.capSel ? "Selected" : "Select this one";
+}
+function capGo(n) {
+  const tr = capTrack(); if (!tr) return;
+  const max = tr.children.length - 1; n = Math.max(0, Math.min(max, n));
+  tr.style.scrollBehavior = "smooth";
+  tr.scrollTo({ left: n * tr.clientWidth, behavior: "smooth" });
+  S.capView[sheetKey && S.byKey.get(sheetKey) ? S.byKey.get(sheetKey).capId : ""] = n;
+}
+function setCap(i, fn, view) {
+  const c = S.caps[i.capId] || { sel: -1, edits: {} };
+  if (!c.edits) c.edits = {};
+  fn(c);
+  c.at = new Date().toISOString();
+  if (!(c.sel >= 0) && !Object.keys(c.edits).length) delete S.caps[i.capId]; else S.caps[i.capId] = c;
+  store.set(CAP_KEY, S.caps);
+  if (view != null) S.capView[i.capId] = view;
+  derive(); render(); refreshSheet();
+}
+async function capAction(act, i) {
+  const tr = capTrack(), n = tr ? capIdx(tr) : 0;
+  switch (act) {
+    case "capprev": capGo(n - 1); break;
+    case "capnext": capGo(n + 1); break;
+    case "capsel": setCap(i, (c) => { c.sel = n; }, n); toast("Selected option " + (n + 1) + " of " + i.captions.length); break;
+    case "capedit": S.capEdit = { cid: i.capId, idx: n, text: capText(i, n) }; S.capView[i.capId] = n; refreshSheet(); break;
+    case "capcancel": S.capEdit = null; refreshSheet(); break;
+    case "capsave": {
+      const ta = document.querySelector("#sheet .capta"), txt = cleanText(ta ? ta.value : (S.capEdit ? S.capEdit.text : "")), idx = S.capEdit ? S.capEdit.idx : n;
+      S.capEdit = null;
+      setCap(i, (c) => { if (normText(txt) === normText(i.captions[idx])) delete c.edits[idx]; else c.edits[idx] = txt; c.sel = idx; }, idx);
+      toast("Edit saved and selected");
+      break;
+    }
+    case "capreset": setCap(i, (c) => { delete c.edits[n]; }, n); toast("Back to original"); break;
+    case "capcopy": if (await copyText(capText(i, n))) toast("Copied option " + (n + 1) + " with line breaks"); else toast("Could not copy"); break;
+    case "capdot": break;
+  }
 }
 
 /* The edit panel inside the post sheet: status, original text, send and revert. */
@@ -1224,6 +1345,7 @@ function keySheet() {
     <div class="keyrow">${chip("X", "planned", { format: "carousel" })}${formatPill({ format: "carousel" })}<div><b>Cards</b><div class="note">A carousel, infographic, or card set. On the month grid, a stacked-cards mark sits next to the platform letters.</div></div></div>
     <div class="note"><b>Today:</b> swipe a card right to mark it posted, left to reschedule. Buttons do the same.</div>
     <div class="note"><b>Calendar:</b> the month grid sits above a swipeable week. This week is highlighted, and the day you are on has an accent outline. Swiping into another month updates the grid. Tap a day on the month to jump to that week. Tap a post for full text and media.</div>
+    <div class="note"><b>Captions:</b> open a scheduled post to swipe through 3 caption options (arrows work too). Tap Select to choose one, Edit to change it, Copy to copy it. Your pick and edits are saved on this phone and Copy, open uses them.</div>
     <div class="note"><b>Phone only:</b> changes you make here are kept on this phone until the Sheet shows the same thing. The Sheet stays the source of truth.</div>
     <div class="note"><b>Edit text:</b> tap Edit on a card or in a post. Copy buttons then use your text. Send edit to EM Bot copies a block to paste in your chat with EM Bot. The edit clears itself once the Sheet shows the same text, and you are warned if the Sheet text changes first.</div>
     <div class="note">${esc(S.stampText)}</div>`);
@@ -2036,6 +2158,8 @@ document.addEventListener("click", async (ev) => {
       el.textContent = S.rOpen.has(id) ? "Less" : "More";
       break;
     }
+    case "capprev": case "capnext": case "capsel": case "capedit": case "capcancel": case "capsave": case "capreset": case "capcopy": if (i) await capAction(act, i); break;
+    case "capdot": capGo(Number(el.dataset.idx)); break;
     case "edit": if (i) openEditor(i); break;
     case "edcancel": edCancel(); break;
     case "edsave": edSave(); break;
@@ -2054,6 +2178,12 @@ document.addEventListener("click", async (ev) => {
   }
 });
 $("#backdrop").addEventListener("click", closeSheet);
+document.addEventListener("scroll", (e) => { const tr = e.target; if (tr && tr.classList && tr.classList.contains("captrack")) capSync(tr); }, true);
+document.addEventListener("input", (e) => { if (e.target && e.target.matches && e.target.matches("[data-cap-ta]") && S.capEdit) S.capEdit.text = e.target.value; });
+document.addEventListener("keydown", (e) => {
+  if (!$("#sheet").classList.contains("on") || !capTrack() || (e.target && e.target.matches && e.target.matches("textarea,input"))) return;
+  if (e.key === "ArrowLeft") capGo(capIdx(capTrack()) - 1); else if (e.key === "ArrowRight") capGo(capIdx(capTrack()) + 1);
+});
 $("#theme-toggle").addEventListener("click", toggleLightDark);
 $("#refresh").addEventListener("click", load);
 $("#help").addEventListener("click", keySheet);
