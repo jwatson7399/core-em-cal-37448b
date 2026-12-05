@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T07:34:49-05:00",
-  "dataAsOf": "Friday, December 4, 2026, 8:40 AM ET",
+  "generatedAt": "2026-12-05T08:34:01-05:00",
+  "dataAsOf": "Saturday, December 5, 2026, 8:45 AM ET",
   "today": "2026-12-05",
   "igPaused": false,
   "posts": [
@@ -1449,16 +1449,11 @@
           "href": "https://drive.google.com/file/d/1tlCq7VydwAtU_hB3utVDTbcdXO4HBDfL/view"
         }
       ],
-      "sheetStatus": "SCHEDULED. Media approved by Julian 2026-12-02 (t442u). Media on Drive 2026-12-02. Not posted.",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-04 9:06 PM ET https://x.com/Core_EM/status/2129019444638695549 (found by read-only check 2026-12-05; live text differs from Sheet option 1)",
+      "posted": true,
       "thumb": "",
       "ratio": "",
-      "time": "8:00 AM ET",
-      "captions": [
-        "Fewer early deaths is not the same as better recovery. PATCH-Trauma draws that line at 6 months.\n\n4 cards on prehospital TXA in severe trauma: the trial, a wash on function, fewer early deaths, and what to do with it. By Michael Mojica, MD & Soley Olafsson, MD.\nhttps://coreem.net/journal-reviews/prehospital-txa-for-severe-trauma-patch-trauma/\n#FOAMed #EmergencyMedicine",
-        "CRASH-2 asked if TXA saves lives. PATCH asked what those lives look like at 6 months.\n\nThe favorable-outcome rate was 53.7% vs 53.5%. Early deaths were fewer. Survival is not the same as recovery. By Michael Mojica, MD & Soley Olafsson, MD.\nhttps://coreem.net/journal-reviews/prehospital-txa-for-severe-trauma-patch-trauma/\n#FOAMed #EmergencyMedicine",
-        "Prehospital TXA did not improve 6-month recovery in a modern trauma system. It may still have changed who was alive to be counted.\n\n4 cards: the trial, the primary outcome, the early-mortality signal, and the practice take. By Michael Mojica, MD & Soley Olafsson, MD.\nhttps://coreem.net/journal-reviews/prehospital-txa-for-severe-trauma-patch-trauma/\n#FOAMed #EmergencyMedicine"
-      ]
+      "time": "8:00 AM ET"
     },
     {
       "id": "2027-01-26|X|Classic EM: Ondansetron for Ketamine-Associated Vomiting in Kids?",
