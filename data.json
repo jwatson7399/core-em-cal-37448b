@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T08:34:01-05:00",
-  "dataAsOf": "Saturday, December 5, 2026, 8:45 AM ET",
+  "generatedAt": "2026-12-05T08:37:04-05:00",
+  "dataAsOf": "Saturday, December 5, 2026, 8:37 AM ET",
   "today": "2026-12-05",
   "igPaused": false,
   "posts": [
@@ -3207,16 +3207,11 @@
           "href": "https://drive.google.com/file/d/1tlCq7VydwAtU_hB3utVDTbcdXO4HBDfL/view"
         }
       ],
-      "sheetStatus": "SCHEDULED. Media approved by Julian 2026-12-02 (t442u). Not posted. Post time: 10:00 AM ET. Same 4 cards as the X post (Fri 2026-12-04 8:00 AM ET). Moved 2026-12-03 from Sat 2026-12-05 to Fri 2026-12-04 (Julian t448u swap with Ep 214 Acute PE). Earlier: moved 2026-12-02 from Sat 2027-01-23 to Sat 2027-01-02, then aligned 2026-12-02 to Sat 2026-12-05 to match X (Julian t445u). Caption = IG version of option 1.",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-04 ~8:58 PM ET https://www.instagram.com/p/DgjJxZKDYoS/",
+      "posted": true,
       "thumb": "",
       "ratio": "",
-      "time": "10:00 AM ET",
-      "captions": [
-        "Fewer early deaths is not the same as better recovery.\nPATCH-Trauma draws that line at 6 months.\n\nSwipe for the trial, a wash on function, fewer early deaths, and what to do with it.\n\nBy Michael Mojica, MD and Soley Olafsson, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Trauma #TXA",
-        "CRASH-2 asked if TXA saves lives.\nPATCH asked what those lives look like at 6 months.\n\nThe favorable-outcome rate was 53.7% vs 53.5%. Early deaths were fewer. Survival is not the same as recovery.\n\nBy Michael Mojica, MD and Soley Olafsson, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Trauma #TXA",
-        "Prehospital TXA did not improve 6-month recovery in a modern trauma system.\nIt may still have changed who was alive to be counted.\n\nSwipe for the trial, the primary outcome, the early-mortality signal, and the practice take.\n\nBy Michael Mojica, MD and Soley Olafsson, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Trauma #TXA"
-      ]
+      "time": "10:00 AM ET"
     },
     {
       "id": "2027-01-28|IG|Ep 210 Capacity Assessment",
