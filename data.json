@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T08:37:04-05:00",
-  "dataAsOf": "Saturday, December 5, 2026, 8:37 AM ET",
-  "today": "2026-12-05",
+  "generatedAt": "2026-12-06T08:35:27-05:00",
+  "dataAsOf": "Sunday, December 6, 2026, 8:35 AM ET",
+  "today": "2026-12-06",
   "igPaused": false,
   "posts": [
     {
@@ -69,8 +69,8 @@
       ]
     },
     {
-      "id": "2026-12-05|X|Ep 214 Acute Pulmonary Embolism",
-      "date": "2026-12-05",
+      "id": "2026-12-07|X|Ep 214 Acute Pulmonary Embolism",
+      "date": "2026-12-07",
       "platform": "X",
       "title": "Ep 214 Acute Pulmonary Embolism",
       "format": "video",
@@ -95,8 +95,8 @@
       ]
     },
     {
-      "id": "2026-12-07|X|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
-      "date": "2026-12-07",
+      "id": "2026-12-09|X|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
+      "date": "2026-12-09",
       "platform": "X",
       "title": "Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
       "format": "video",
@@ -2454,8 +2454,8 @@
       ]
     },
     {
-      "id": "2026-12-09|IG|Ep 226 Superwarfarin video",
-      "date": "2026-12-09",
+      "id": "2026-12-11|IG|Ep 226 Superwarfarin video",
+      "date": "2026-12-11",
       "platform": "IG",
       "title": "Ep 226 Superwarfarin video",
       "format": "Reel",
@@ -2463,7 +2463,7 @@
       "author": "",
       "postText": "The patient looks well. The INR is staggering.\nDo you wait for the confirmatory test? You shouldn't.\n\nWatch for how to catch superwarfarin before the bleeding is obvious, and why the treatment lasts months, not days.\n\nCore EM Ep 226 with Mac Josh Reandelar, DO and Avir Mitra, MD\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Toxicology",
       "media": [],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: catch-up of an item already posted on X, moved from Sat 2026-12-05 to Wed 2026-12-09, an X-free day (Julian t445u).",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-06 to match X: catch-up of an item already posted on X, moved from Wed 2026-12-09 to Fri 2026-12-11, an X-free day (Ep 26 X took 12/09). Aligned 2026-12-02 to match X: catch-up of an item already posted on X, moved from Sat 2026-12-05 to Wed 2026-12-09, an X-free day (Julian t445u).",
       "posted": false,
       "thumb": "",
       "ratio": "",
@@ -4063,8 +4063,8 @@
       ]
     },
     {
-      "id": "2026-12-07|IG|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
-      "date": "2026-12-07",
+      "id": "2026-12-09|IG|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
+      "date": "2026-12-09",
       "platform": "IG",
       "title": "Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
       "format": "Reel",
@@ -4072,7 +4072,7 @@
       "author": "",
       "postText": "",
       "media": [],
-      "sheetStatus": "TO WRITE. Post time: 10:00 AM ET. Swapped 2026-11-27 with Ep 212 Angioedema 3-min reel, which moved to Mon 2026-12-07 10:00 AM ET (Julian t353u). Aligned 2026-12-02 to match X: moved from Sat 2026-12-19 to Mon 2026-12-07, the date of its X post, so both platforms get it the same day (Julian t445u).",
+      "sheetStatus": "TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-06 to match X: moved from Mon 2026-12-07 to Wed 2026-12-09 (Ep 26 X shifted for Ep 214 auto-reschedule). Swapped 2026-11-27 with Ep 212 Angioedema 3-min reel, which moved to Mon 2026-12-07 10:00 AM ET (Julian t353u). Aligned 2026-12-02 to match X: moved from Sat 2026-12-19 to Mon 2026-12-07, the date of its X post, so both platforms get it the same day (Julian t445u).",
       "posted": false,
       "thumb": "",
       "ratio": "",
@@ -4110,8 +4110,8 @@
       ]
     },
     {
-      "id": "2026-12-05|IG|Ep 214 Acute Pulmonary Embolism",
-      "date": "2026-12-05",
+      "id": "2026-12-07|IG|Ep 214 Acute Pulmonary Embolism",
+      "date": "2026-12-07",
       "platform": "IG",
       "title": "Ep 214 Acute Pulmonary Embolism",
       "format": "Reel",
@@ -4124,7 +4124,7 @@
           "href": "https://drive.google.com/file/d/1yuBEKKVZ-LHCxNTI3uBkAu2pNuArfNH7/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. 2026-12-03: media swapped to the 4:5 remake (1080x1350, 350.97 s, https://drive.google.com/file/d/1yuBEKKVZ-LHCxNTI3uBkAu2pNuArfNH7/view), same audio and cues as the 9:16 cut. Moved 2026-12-03 from Fri 2026-12-04 to Sat 2026-12-05 (Julian t448u swap with PATCH-Trauma). Caption option 1 written to be distinct from PE Part 1 (which posted 12/3). Earlier: moved 2026-11-30 from Thu 2026-12-03 to Sun 2026-12-27 (t418u), then aligned 2026-12-02 to Fri 2026-12-04 to match X (t445u).",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-06 to match X: moved from Sat 2026-12-05 to Mon 2026-12-07 (auto-reschedule, rule t243u). 2026-12-03: media swapped to the 4:5 remake (1080x1350, 350.97 s, https://drive.google.com/file/d/1yuBEKKVZ-LHCxNTI3uBkAu2pNuArfNH7/view), same audio and cues as the 9:16 cut. Moved 2026-12-03 from Fri 2026-12-04 to Sat 2026-12-05 (Julian t448u swap with PATCH-Trauma). Caption option 1 written to be distinct from PE Part 1 (which posted 12/3). Earlier: moved 2026-11-30 from Thu 2026-12-03 to Sun 2026-12-27 (t418u), then aligned 2026-12-02 to Fri 2026-12-04 to match X (t445u).",
       "posted": false,
       "thumb": "asset:ep214-ig.jpg",
       "ratio": "800/1422",
@@ -4636,8 +4636,8 @@
       ]
     },
     {
-      "id": "2026-12-07|X|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
-      "date": "2026-12-07",
+      "id": "2026-12-09|X|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
+      "date": "2026-12-09",
       "platform": "X",
       "title": "Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
       "gaps": [
@@ -5496,8 +5496,8 @@
       ]
     },
     {
-      "id": "2026-12-09|IG|Ep 226 Superwarfarin video",
-      "date": "2026-12-09",
+      "id": "2026-12-11|IG|Ep 226 Superwarfarin video",
+      "date": "2026-12-11",
       "platform": "IG",
       "title": "Ep 226 Superwarfarin video",
       "gaps": [
@@ -6143,8 +6143,8 @@
       ]
     },
     {
-      "id": "2026-12-07|IG|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
-      "date": "2026-12-07",
+      "id": "2026-12-09|IG|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
+      "date": "2026-12-09",
       "platform": "IG",
       "title": "Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
       "gaps": [
