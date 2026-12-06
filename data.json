@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T08:35:27-05:00",
-  "dataAsOf": "Sunday, December 6, 2026, 8:35 AM ET",
+  "generatedAt": "2026-12-06T11:35:42-05:00",
+  "dataAsOf": "Sunday, December 6, 2026, 11:35 AM ET",
   "today": "2026-12-06",
   "igPaused": false,
   "posts": [
@@ -2442,16 +2442,11 @@
           "href": "https://drive.google.com/file/d/1TXXD19IgmB4ujM8oYd4PJU0fnGPNb56U/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Media attached 2026-12-03: the posted X recap (720x1280, 58.7 s, https://x.com/Core_EM/status/2103484800594256295), remuxed to .mov, no re-encode. Drive: https://drive.google.com/file/d/1TXXD19IgmB4ujM8oYd4PJU0fnGPNb56U/view. Aligned 2026-12-02 to match X: catch-up of an item already posted on X, moved from Fri 2026-12-04 to Sun 2026-12-06, an X-free day (Julian t445u).",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-06 10:00 AM ET. Julian confirmed the @core.em catch-up went up today. No IG URL captured.",
+      "posted": true,
       "thumb": "",
       "ratio": "",
-      "time": "10:00 AM ET",
-      "captions": [
-        "Stool cultures are positive in only 2 to 6% of unselected patients.\nSo what is the ED actually for in diarrhea?\nNot naming the bug. Catching the mimic.\n\nWatch for who really needs testing, who should get no antibiotics, and the produce parasite azithro won't touch.\n\nCore EM Ep 227 with Neya Vishwanath, MD and Brian Gilberti, MD\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Gastroenterology",
-        "Diarrhea is common, messy, and usually self-limited.\nThe ED's job is to find the exception.\n\nWatch for who really needs testing, who should skip antibiotics, and the parasite azithro won't touch.\n\nCore EM Ep 227 with Neya Vishwanath, MD and Brian Gilberti, MD\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Gastroenterology",
-        "Most diarrhea doesn't need a stool test.\nSome of it needs a very different diagnosis.\n\nWatch for the mimics and the testing that actually changes management.\n\nCore EM Ep 227 with Neya Vishwanath, MD and Brian Gilberti, MD\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Gastroenterology"
-      ]
+      "time": "10:00 AM ET"
     },
     {
       "id": "2026-12-11|IG|Ep 226 Superwarfarin video",
