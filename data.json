@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T08:33:18-05:00",
-  "dataAsOf": "Monday, December 7, 2026, 8:40 AM ET",
+  "generatedAt": "2026-12-07T14:06:33-05:00",
+  "dataAsOf": "Monday, December 7, 2026, 2:06 PM ET",
   "today": "2026-12-07",
   "igPaused": false,
   "posts": [
@@ -83,16 +83,11 @@
           "href": "https://drive.google.com/file/d/1yuBEKKVZ-LHCxNTI3uBkAu2pNuArfNH7/view"
         }
       ],
-      "sheetStatus": "READY. 4:5 remake (1080x1350) on Drive.",
-      "posted": false,
+      "sheetStatus": "POSTED",
+      "posted": true,
       "thumb": "asset:ep214-x.jpg",
       "ratio": "800/1422",
-      "time": "8:00 AM ET",
-      "captions": [
-        "Pneumonia. ACS. Dissection. Heart failure.\nPE can impersonate all of them.\n\nWhen it is PE, the usual shock playbook can backfire. Watch for why fluids, intubation, and the wrong pressor can make a sick PE sicker.\n\n#TBT Core EM Ep 214 (2025) with Dr. Vivian Chiu and host Brian Gilberti\nhttps://coreem.net/podcast/episode-214-acute-pulmonary-embolism/\n#FOAMed",
-        "The usual shock reflexes can make a big PE worse.\nFluids, a tube, and the wrong pressor all have a cost.\n\nWatch for the resuscitation moves that help, and the ones that backfire.\n\n#TBT Core EM Ep 214 (2025) with Dr. Vivian Chiu and host Brian Gilberti\nhttps://coreem.net/podcast/episode-214-acute-pulmonary-embolism/\n#FOAMed",
-        "A PE on the scan is only half the problem.\nWhat you do in the next few minutes is the rest.\n\nWatch for risk stratification and why this resuscitation is different.\n\n#TBT Core EM Ep 214 (2025) with Dr. Vivian Chiu and host Brian Gilberti\nhttps://coreem.net/podcast/episode-214-acute-pulmonary-embolism/\n#FOAMed"
-      ]
+      "time": "8:00 AM ET"
     },
     {
       "id": "2026-12-09|X|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
@@ -4119,16 +4114,11 @@
           "href": "https://drive.google.com/file/d/1yuBEKKVZ-LHCxNTI3uBkAu2pNuArfNH7/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-06 to match X: moved from Sat 2026-12-05 to Mon 2026-12-07 (auto-reschedule, rule t243u). 2026-12-03: media swapped to the 4:5 remake (1080x1350, 350.97 s, https://drive.google.com/file/d/1yuBEKKVZ-LHCxNTI3uBkAu2pNuArfNH7/view), same audio and cues as the 9:16 cut. Moved 2026-12-03 from Fri 2026-12-04 to Sat 2026-12-05 (Julian t448u swap with PATCH-Trauma). Caption option 1 written to be distinct from PE Part 1 (which posted 12/3). Earlier: moved 2026-11-30 from Thu 2026-12-03 to Sun 2026-12-27 (t418u), then aligned 2026-12-02 to Fri 2026-12-04 to match X (t445u).",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-07. Julian confirmed both the X slot and the IG mirror went up today. X: https://x.com/Core_EM/status/2129955797211775092 (10:06 AM ET). No IG URL captured.",
+      "posted": true,
       "thumb": "asset:ep214-ig.jpg",
       "ratio": "800/1422",
-      "time": "10:00 AM ET",
-      "captions": [
-        "Pneumonia. ACS. Dissection. Heart failure.\nPE can impersonate all of them.\n\nWhen it is PE, the usual shock playbook can backfire. Watch for why fluids, intubation, and the wrong pressor can make a sick PE sicker.\n\n#TBT Core EM Ep 214 (2025) with Dr. Vivian Chiu and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PulmonaryEmbolism",
-        "The usual shock reflexes can make a big PE worse.\nFluids, a tube, and the wrong pressor all have a cost.\n\nWatch for the resuscitation moves that help, and the ones that backfire.\n\n#TBT Core EM Ep 214 (2025) with Dr. Vivian Chiu and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PulmonaryEmbolism",
-        "A PE on the scan is only half the problem.\nWhat you do in the next few minutes is the rest.\n\nWatch for risk stratification and why this resuscitation is different.\n\n#TBT Core EM Ep 214 (2025) with Dr. Vivian Chiu and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PulmonaryEmbolism"
-      ]
+      "time": "10:00 AM ET"
     },
     {
       "id": "2026-12-10|IG|POCUS for PE: Part 2",
