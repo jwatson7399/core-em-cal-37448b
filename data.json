@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T14:06:33-05:00",
+  "generatedAt": "2026-12-08T07:37:25-05:00",
   "dataAsOf": "Monday, December 7, 2026, 2:06 PM ET",
-  "today": "2026-12-07",
+  "today": "2026-12-08",
   "igPaused": false,
   "posts": [
     {
@@ -1200,7 +1200,7 @@
       "format": "carousel",
       "slotType": "X",
       "author": "Francesca Silvestri, MD",
-      "postText": "",
+      "postText": "Abnormal uterine bleeding is common.\nThe unstable patient is the one you plan for.\n\nSwipe for stabilization, the workup, and what can wait for outpatient care.\n\nBy Francesca Silvestri, MD\nhttps://coreem.net/core/abnormal-uterine-bleeding/\n#FOAMed #EmergencyMedicine",
       "media": [],
       "sheetStatus": "TO MAKE",
       "posted": false,
@@ -2699,7 +2699,7 @@
       "format": "carousel",
       "slotType": "MIRROR X",
       "author": "",
-      "postText": "",
+      "postText": "Abnormal uterine bleeding is common.\nThe unstable patient is the one you plan for.\n\nSwipe for stabilization, the workup, and what can wait for outpatient care.\n\nBy Francesca Silvestri, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WomensHealth",
       "media": [],
       "sheetStatus": "TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Sun 2026-12-13 to Tue 2026-12-08, the date of its X post, so both platforms get it the same day (Julian t445u).",
       "posted": false,
@@ -5056,8 +5056,7 @@
       "platform": "X",
       "title": "Abnormal Uterine Bleeding",
       "gaps": [
-        "needs media made",
-        "no post text"
+        "needs media made"
       ]
     },
     {
@@ -5514,8 +5513,7 @@
       "platform": "IG",
       "title": "Abnormal Uterine Bleeding",
       "gaps": [
-        "no media link",
-        "no post text"
+        "no media link"
       ]
     },
     {
