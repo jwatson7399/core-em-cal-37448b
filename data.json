@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T08:40:24-05:00",
-  "dataAsOf": "Tuesday, December 8, 2026, 8:39 AM ET",
+  "generatedAt": "2026-12-08T11:59:16-05:00",
+  "dataAsOf": "Tuesday, December 8, 2026, 11:58 AM ET",
   "today": "2026-12-08",
   "igPaused": false,
   "posts": [
@@ -1201,11 +1201,32 @@
       "slotType": "X",
       "author": "Francesca Silvestri, MD",
       "postText": "Abnormal uterine bleeding is common.\nThe unstable patient is the one you plan for.\n\nSwipe for stabilization, the workup, and what can wait for outpatient care.\n\nBy Francesca Silvestri, MD\nhttps://coreem.net/core/abnormal-uterine-bleeding/\n#FOAMed #EmergencyMedicine",
-      "media": [],
-      "sheetStatus": "TO MAKE",
+      "media": [
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/11DiY19tliu0-o-Y4xWMyOW3SuHyOERuK/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1gUacIi0TMCqQgSB116SiB6I1gU9gXYFj/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1CtImhvzBTQYjCq0pUwnC3eOw-DK5Vhzs/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1LVoaVoP-DHUcV0zrAAw_EMSmBZGYLXS-/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1VQyLXimxNu6FMWCHqTTJlgdtxnMxdx1H/view"
+        }
+      ],
+      "sheetStatus": "READY",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:aub-card1.jpg",
+      "ratio": "1120/1400",
       "time": "8:00 AM ET",
       "captions": [
         "Abnormal uterine bleeding is common.\nThe unstable patient is the one you plan for.\n\nSwipe for stabilization, the workup, and what can wait for outpatient care.\n\nBy Francesca Silvestri, MD\nhttps://coreem.net/core/abnormal-uterine-bleeding/\n#FOAMed #EmergencyMedicine",
@@ -2700,11 +2721,32 @@
       "slotType": "MIRROR X",
       "author": "",
       "postText": "Abnormal uterine bleeding is common.\nThe unstable patient is the one you plan for.\n\nSwipe for stabilization, the workup, and what can wait for outpatient care.\n\nBy Francesca Silvestri, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WomensHealth",
-      "media": [],
-      "sheetStatus": "TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Sun 2026-12-13 to Tue 2026-12-08, the date of its X post, so both platforms get it the same day (Julian t445u).",
+      "media": [
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/11DiY19tliu0-o-Y4xWMyOW3SuHyOERuK/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1gUacIi0TMCqQgSB116SiB6I1gU9gXYFj/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1CtImhvzBTQYjCq0pUwnC3eOw-DK5Vhzs/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1LVoaVoP-DHUcV0zrAAw_EMSmBZGYLXS-/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1VQyLXimxNu6FMWCHqTTJlgdtxnMxdx1H/view"
+        }
+      ],
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Sun 2026-12-13 to Tue 2026-12-08, the date of its X post, so both platforms get it the same day (Julian t445u). 2026-12-08: 4-card set finished and passed the Claude audit (PASS on all 4): https://claude.ai/chat/bb5f187c-8cd8-4e67-9ba4-084cf7156bbd. ChatGPT chat: https://chatgpt.com/c/6b1827a1-5f54-83e9-ac6d-d39d6931a3d8. Media READY. Drive folder Core EM Infographics / AUB: https://drive.google.com/drive/folders/1qmsO_irW1cQkYJmjUdQyy8ApELeCUUqG, owner-only sharing. Still scheduled Tue 2026-12-08, unposted; not moved (Julian has not decided on timing).",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:aub-card1.jpg",
+      "ratio": "1120/1400",
       "time": "10:00 AM ET",
       "captions": [
         "Abnormal uterine bleeding is common.\nThe unstable patient is the one you plan for.\n\nSwipe for stabilization, the workup, and what can wait for outpatient care.\n\nBy Francesca Silvestri, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WomensHealth",
@@ -5051,15 +5093,6 @@
       ]
     },
     {
-      "id": "2026-12-08|X|Abnormal Uterine Bleeding",
-      "date": "2026-12-08",
-      "platform": "X",
-      "title": "Abnormal Uterine Bleeding",
-      "gaps": [
-        "needs media made"
-      ]
-    },
-    {
       "id": "2026-12-12|X|Anterior Jaw Dislocations",
       "date": "2026-12-12",
       "platform": "X",
@@ -5505,15 +5538,6 @@
       "gaps": [
         "no media link",
         "no post text"
-      ]
-    },
-    {
-      "id": "2026-12-08|IG|Abnormal Uterine Bleeding",
-      "date": "2026-12-08",
-      "platform": "IG",
-      "title": "Abnormal Uterine Bleeding",
-      "gaps": [
-        "no media link"
       ]
     },
     {
