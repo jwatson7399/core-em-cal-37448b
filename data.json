@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T11:59:16-05:00",
+  "generatedAt": "2026-12-08T15:40:40-05:00",
   "dataAsOf": "Tuesday, December 8, 2026, 11:58 AM ET",
   "today": "2026-12-08",
   "igPaused": false,
@@ -97,17 +97,22 @@
       "format": "video",
       "slotType": "X",
       "author": "",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "TO MAKE",
+      "postText": "Never tell a family he'll die tonight.\nGive a range: minutes to hours, hours to days, days to weeks.\n\nWatch for what to say at the bedside when someone is actually dying.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nhttps://coreem.net/podcast/episode-26-0/\n#FOAMed",
+      "media": [
+        {
+          "label": "Video",
+          "href": "https://drive.google.com/file/d/1hRWYxC-Om3Ber0ZwBgtp2BdwE2fLtmgf/view"
+        }
+      ],
+      "sheetStatus": "READY",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:ep26-x.jpg",
+      "ratio": "800/1000",
       "time": "8:00 AM ET",
       "captions": [
-        "We train for every resuscitation.\nAlmost nobody trains us for the death that follows.\n\nWatch for how to care for the dying patient in the ED with skill, not just good intentions.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nhttps://coreem.net/podcast/episode-26-0/\n#FOAMed",
-        "The ED is built to keep people alive.\nSometimes the best care is helping someone die well.\n\nWatch for a Grand Rounds talk on doing that part of the job well.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nhttps://coreem.net/podcast/episode-26-0/\n#FOAMed",
-        "Some of the most important conversations in the ED\nhappen after the crash cart is pushed away.\n\nWatch for palliative care at the bedside, from the people who do it best.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nhttps://coreem.net/podcast/episode-26-0/\n#FOAMed"
+        "Never tell a family he'll die tonight.\nGive a range: minutes to hours, hours to days, days to weeks.\n\nWatch for what to say at the bedside when someone is actually dying.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nhttps://coreem.net/podcast/episode-26-0/\n#FOAMed",
+        "Metastatic cancer. Sudden shortness of breath.\nSick is not the same as dying. Sometimes it's a PE.\n\nWatch for how to tell who is actually dying, and what to do for the ones who are.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nhttps://coreem.net/podcast/episode-26-0/\n#FOAMed",
+        "The death rattle is loud. It usually bothers the family more than the patient.\nSay so, and put the Yankauer down.\n\nWatch for what to say and what to skip when someone is dying in your ED.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nhttps://coreem.net/podcast/episode-26-0/\n#FOAMed"
       ]
     },
     {
@@ -4102,17 +4107,22 @@
       "format": "Reel",
       "slotType": "MIRROR X",
       "author": "",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-06 to match X: moved from Mon 2026-12-07 to Wed 2026-12-09 (Ep 26 X shifted for Ep 214 auto-reschedule). Swapped 2026-11-27 with Ep 212 Angioedema 3-min reel, which moved to Mon 2026-12-07 10:00 AM ET (Julian t353u). Aligned 2026-12-02 to match X: moved from Sat 2026-12-19 to Mon 2026-12-07, the date of its X post, so both platforms get it the same day (Julian t445u).",
+      "postText": "Never tell a family he'll die tonight.\nGive a range: minutes to hours, hours to days, days to weeks.\n\nWatch for what to say at the bedside when someone is actually dying.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PalliativeCare",
+      "media": [
+        {
+          "label": "IG Reel",
+          "href": "https://drive.google.com/file/d/1hRWYxC-Om3Ber0ZwBgtp2BdwE2fLtmgf/view"
+        }
+      ],
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Full X 4:5 video (1080x1350, 284.9 s), same file as X. Built 2026-12-08, Content Log row 67. Aligned 2026-12-06 to match X: moved from Mon 2026-12-07 to Wed 2026-12-09 (Ep 26 X shifted for Ep 214 auto-reschedule). Swapped 2026-11-27 with Ep 212 Angioedema 3-min reel, which moved to Mon 2026-12-07 10:00 AM ET (Julian t353u). Aligned 2026-12-02 to match X: moved from Sat 2026-12-19 to Mon 2026-12-07, the date of its X post, so both platforms get it the same day (Julian t445u).",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:ep26-ig.jpg",
+      "ratio": "800/1000",
       "time": "10:00 AM ET",
       "captions": [
-        "We train for every resuscitation.\nAlmost nobody trains us for the death that follows.\n\nWatch for how to care for the dying patient in the ED with skill, not just good intentions.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PalliativeCare",
-        "The ED is built to keep people alive.\nSometimes the best care is helping someone die well.\n\nWatch for a Grand Rounds talk on doing that part of the job well.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PalliativeCare",
-        "Some of the most important conversations in the ED\nhappen after the crash cart is pushed away.\n\nWatch for palliative care at the bedside, from the people who do it best.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PalliativeCare"
+        "Never tell a family he'll die tonight.\nGive a range: minutes to hours, hours to days, days to weeks.\n\nWatch for what to say at the bedside when someone is actually dying.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PalliativeCare",
+        "Metastatic cancer. Sudden shortness of breath.\nSick is not the same as dying. Sometimes it's a PE.\n\nWatch for how to tell who is actually dying, and what to do for the ones who are.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PalliativeCare",
+        "The death rattle is loud. It usually bothers the family more than the patient.\nSay so, and put the Yankauer down.\n\nWatch for what to say and what to skip when someone is dying in your ED.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PalliativeCare"
       ]
     },
     {
@@ -4657,16 +4667,6 @@
       "date": "2027-05-10",
       "platform": "X",
       "title": "Ep 149 Simplified Approach to Peds Trauma",
-      "gaps": [
-        "needs media made",
-        "no post text"
-      ]
-    },
-    {
-      "id": "2026-12-09|X|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
-      "date": "2026-12-09",
-      "platform": "X",
-      "title": "Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
       "gaps": [
         "needs media made",
         "no post text"
@@ -6144,16 +6144,6 @@
       "date": "2027-05-06",
       "platform": "IG",
       "title": "Ep 190 Electrical Storm",
-      "gaps": [
-        "no media link",
-        "no post text"
-      ]
-    },
-    {
-      "id": "2026-12-09|IG|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
-      "date": "2026-12-09",
-      "platform": "IG",
-      "title": "Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
       "gaps": [
         "no media link",
         "no post text"
