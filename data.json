@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T00:03:21-05:00",
-  "dataAsOf": "Wednesday, December 9, 2026, 12:03 AM ET",
+  "generatedAt": "2026-12-09T08:38:10-05:00",
+  "dataAsOf": "Wednesday, December 9, 2026, 8:34 AM ET",
   "today": "2026-12-09",
   "igPaused": false,
   "posts": [
@@ -1076,8 +1076,8 @@
       ],
       "sheetStatus": "SCHEDULED. Media approved by Julian 2026-12-02 (t443u).",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:pocus-pe-part2.jpg",
+      "ratio": "800/1000",
       "time": "8:00 AM ET",
       "captions": [
         "Right heart strain is not a PE exclusive.\nCOPD and chronic pulmonary hypertension can wear the same look.\n\nPart 2: bedside adjuncts, and the clues that the strain is chronic.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
@@ -1228,7 +1228,7 @@
           "href": "https://drive.google.com/file/d/1VQyLXimxNu6FMWCHqTTJlgdtxnMxdx1H/view"
         }
       ],
-      "sheetStatus": "READY 2026-12-09: card 1 is now the PALM-COEIN classification card (Claude-audited 12/8). The last audit's only required fix, faint ghost smudges, was cleaned by pixel fill. New card 1 Drive id 1DcAhIkf4MAG4QKhVMh5KX01p3qzBK0cL (old id 1gUacIi0TMCqQgSB116SiB6I1gU9gXYFj trashed). Preview PDF regenerated, new id 1yv7dUC_oCnNT7JaOz6RIXF3oCP04WPmA (old id 11DiY19tliu0-o-Y4xWMyOW3SuHyOERuK trashed).",
+      "sheetStatus": "READY",
       "posted": false,
       "thumb": "asset:aub-card1.jpg",
       "ratio": "1120/1400",
@@ -4114,7 +4114,7 @@
           "href": "https://drive.google.com/file/d/1hRWYxC-Om3Ber0ZwBgtp2BdwE2fLtmgf/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Full X 4:5 video (1080x1350, 284.9 s), same file as X. Built 2026-12-08, Content Log row 67. Aligned 2026-12-06 to match X: moved from Mon 2026-12-07 to Wed 2026-12-09 (Ep 26 X shifted for Ep 214 auto-reschedule). Swapped 2026-11-27 with Ep 212 Angioedema 3-min reel, which moved to Mon 2026-12-07 10:00 AM ET (Julian t353u). Aligned 2026-12-02 to match X: moved from Sat 2026-12-19 to Mon 2026-12-07, the date of its X post, so both platforms get it the same day (Julian t445u).",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Full X 4:5 video (1080x1350, 284.9 s), same file as X per the Instagram gets the full X videos rule. Built 2026-12-08, Content Log row 67. Aligned 2026-12-06 to match X: moved from Mon 2026-12-07 to Wed 2026-12-09 (Ep 26 X shifted for Ep 214 auto-reschedule). Swapped 2026-11-27 with Ep 212 Angioedema 3-min reel, which moved to Mon 2026-12-07 10:00 AM ET (Julian t353u). Aligned 2026-12-02 to match X: moved from Sat 2026-12-19 to Mon 2026-12-07, the date of its X post, so both platforms get it the same day (Julian t445u).",
       "posted": false,
       "thumb": "asset:ep26-ig.jpg",
       "ratio": "800/1000",
@@ -4189,8 +4189,8 @@
       ],
       "sheetStatus": "SCHEDULED. Media approved by Julian 2026-12-02 (t443u). Post time: 10:00 AM ET. Next sensible free IG morning after the X post on Thu 2026-12-10; 12/25 (Christmas) and 1/1 (New Year's) left empty, matching the existing calendar gap practice. READY IG posts were not bumped. Julian posts it himself. Aligned 2026-12-02 to match X: moved from Sun 2027-01-03 to Thu 2026-12-10, the date of its X post, so both platforms get it the same day (Julian t445u).",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:pocus-pe-part2.jpg",
+      "ratio": "800/1000",
       "time": "10:00 AM ET",
       "captions": [
         "Right heart strain is not a PE exclusive.\nCOPD and chronic pulmonary hypertension can wear the same look.\n\nPart 2: adjuncts you can add at the bedside, and the clues that the strain is chronic.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism #POCUS",
