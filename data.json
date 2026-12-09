@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T18:44:20-05:00",
-  "dataAsOf": "Tuesday, December 8, 2026, 11:58 AM ET",
-  "today": "2026-12-08",
+  "generatedAt": "2026-12-09T00:03:21-05:00",
+  "dataAsOf": "Wednesday, December 9, 2026, 12:03 AM ET",
+  "today": "2026-12-09",
   "igPaused": false,
   "posts": [
     {
@@ -1209,11 +1209,11 @@
       "media": [
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/11DiY19tliu0-o-Y4xWMyOW3SuHyOERuK/view"
+          "href": "https://drive.google.com/file/d/1yv7dUC_oCnNT7JaOz6RIXF3oCP04WPmA/view"
         },
         {
           "label": "Card 1",
-          "href": "https://drive.google.com/file/d/1gUacIi0TMCqQgSB116SiB6I1gU9gXYFj/view"
+          "href": "https://drive.google.com/file/d/1DcAhIkf4MAG4QKhVMh5KX01p3qzBK0cL/view"
         },
         {
           "label": "Card 2",
@@ -1228,7 +1228,7 @@
           "href": "https://drive.google.com/file/d/1VQyLXimxNu6FMWCHqTTJlgdtxnMxdx1H/view"
         }
       ],
-      "sheetStatus": "READY",
+      "sheetStatus": "READY 2026-12-09: card 1 is now the PALM-COEIN classification card (Claude-audited 12/8). The last audit's only required fix, faint ghost smudges, was cleaned by pixel fill. New card 1 Drive id 1DcAhIkf4MAG4QKhVMh5KX01p3qzBK0cL (old id 1gUacIi0TMCqQgSB116SiB6I1gU9gXYFj trashed). Preview PDF regenerated, new id 1yv7dUC_oCnNT7JaOz6RIXF3oCP04WPmA (old id 11DiY19tliu0-o-Y4xWMyOW3SuHyOERuK trashed).",
       "posted": false,
       "thumb": "asset:aub-card1.jpg",
       "ratio": "1120/1400",
@@ -2729,11 +2729,11 @@
       "media": [
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/11DiY19tliu0-o-Y4xWMyOW3SuHyOERuK/view"
+          "href": "https://drive.google.com/file/d/1yv7dUC_oCnNT7JaOz6RIXF3oCP04WPmA/view"
         },
         {
           "label": "Card 1",
-          "href": "https://drive.google.com/file/d/1gUacIi0TMCqQgSB116SiB6I1gU9gXYFj/view"
+          "href": "https://drive.google.com/file/d/1DcAhIkf4MAG4QKhVMh5KX01p3qzBK0cL/view"
         },
         {
           "label": "Card 2",
@@ -2748,7 +2748,7 @@
           "href": "https://drive.google.com/file/d/1VQyLXimxNu6FMWCHqTTJlgdtxnMxdx1H/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Sun 2026-12-13 to Tue 2026-12-08, the date of its X post, so both platforms get it the same day (Julian t445u). 2026-12-08: 4-card set finished and passed the Claude audit (PASS on all 4): https://claude.ai/chat/bb5f187c-8cd8-4e67-9ba4-084cf7156bbd. ChatGPT chat: https://chatgpt.com/c/6b1827a1-5f54-83e9-ac6d-d39d6931a3d8. Media READY. Drive folder Core EM Infographics / AUB: https://drive.google.com/drive/folders/1qmsO_irW1cQkYJmjUdQyy8ApELeCUUqG, owner-only sharing. Still scheduled Tue 2026-12-08, unposted; not moved (Julian has not decided on timing).",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Sun 2026-12-13 to Tue 2026-12-08, the date of its X post, so both platforms get it the same day (Julian t445u). 2026-12-08: 4-card set finished and passed the Claude audit (PASS on all 4): https://claude.ai/chat/bb5f187c-8cd8-4e67-9ba4-084cf7156bbd. ChatGPT chat: https://chatgpt.com/c/6b1827a1-5f54-83e9-ac6d-d39d6931a3d8. Media READY. Drive folder Core EM Infographics / AUB: https://drive.google.com/drive/folders/1qmsO_irW1cQkYJmjUdQyy8ApELeCUUqG, owner-only sharing. Still scheduled Tue 2026-12-08, unposted; not moved (Julian has not decided on timing). 2026-12-09: card 1 is now the PALM-COEIN classification card (Claude-audited 12/8). The last audit's only required fix, faint ghost smudges, was cleaned by pixel fill. New card 1 Drive id 1DcAhIkf4MAG4QKhVMh5KX01p3qzBK0cL (old id 1gUacIi0TMCqQgSB116SiB6I1gU9gXYFj trashed). Preview PDF regenerated, new id 1yv7dUC_oCnNT7JaOz6RIXF3oCP04WPmA (old id 11DiY19tliu0-o-Y4xWMyOW3SuHyOERuK trashed).",
       "posted": false,
       "thumb": "asset:aub-card1.jpg",
       "ratio": "1120/1400",
