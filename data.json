@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T08:38:27-05:00",
-  "dataAsOf": "Wednesday, December 9, 2026, 8:34 AM ET",
+  "generatedAt": "2026-12-09T16:24:39-05:00",
+  "dataAsOf": "Wednesday, December 9, 2026, 4:24 PM ET",
   "today": "2026-12-09",
   "igPaused": false,
   "posts": [
@@ -1198,8 +1198,8 @@
       "time": "8:00 AM ET"
     },
     {
-      "id": "2026-12-08|X|Abnormal Uterine Bleeding",
-      "date": "2026-12-08",
+      "id": "2026-12-09|X|Abnormal Uterine Bleeding",
+      "date": "2026-12-09",
       "platform": "X",
       "title": "Abnormal Uterine Bleeding",
       "format": "carousel",
@@ -1228,16 +1228,11 @@
           "href": "https://drive.google.com/file/d/1VQyLXimxNu6FMWCHqTTJlgdtxnMxdx1H/view"
         }
       ],
-      "sheetStatus": "READY",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-09. Julian posted 12/9; moved from 12/8.",
+      "posted": true,
       "thumb": "asset:aub-card1.jpg",
       "ratio": "1120/1400",
-      "time": "8:00 AM ET",
-      "captions": [
-        "Abnormal uterine bleeding is common.\nThe unstable patient is the one you plan for.\n\nSwipe for stabilization, the workup, and what can wait for outpatient care.\n\nBy Francesca Silvestri, MD\nhttps://coreem.net/core/abnormal-uterine-bleeding/\n#FOAMed #EmergencyMedicine",
-        "Heavy bleeding is a symptom.\nThe cause, and the hemoglobin, set the pace.\n\nSwipe for an ED approach to abnormal uterine bleeding.\n\nBy Francesca Silvestri, MD\nhttps://coreem.net/core/abnormal-uterine-bleeding/\n#FOAMed #EmergencyMedicine",
-        "Not every bleed needs a gynecologist tonight.\nSome absolutely do.\n\nSwipe for how to sort abnormal uterine bleeding in the ED.\n\nBy Francesca Silvestri, MD\nhttps://coreem.net/core/abnormal-uterine-bleeding/\n#FOAMed #EmergencyMedicine"
-      ]
+      "time": "8:00 AM ET"
     },
     {
       "id": "2026-12-12|X|Anterior Jaw Dislocations",
@@ -2718,8 +2713,8 @@
       ]
     },
     {
-      "id": "2026-12-08|IG|Abnormal Uterine Bleeding",
-      "date": "2026-12-08",
+      "id": "2026-12-09|IG|Abnormal Uterine Bleeding",
+      "date": "2026-12-09",
       "platform": "IG",
       "title": "Abnormal Uterine Bleeding",
       "format": "carousel",
@@ -2748,16 +2743,11 @@
           "href": "https://drive.google.com/file/d/1VQyLXimxNu6FMWCHqTTJlgdtxnMxdx1H/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Sun 2026-12-13 to Tue 2026-12-08, the date of its X post, so both platforms get it the same day (Julian t445u). 2026-12-08: 4-card set finished and passed the Claude audit (PASS on all 4): https://claude.ai/chat/bb5f187c-8cd8-4e67-9ba4-084cf7156bbd. ChatGPT chat: https://chatgpt.com/c/6b1827a1-5f54-83e9-ac6d-d39d6931a3d8. Media READY. Drive folder Core EM Infographics / AUB: https://drive.google.com/drive/folders/1qmsO_irW1cQkYJmjUdQyy8ApELeCUUqG, owner-only sharing. Still scheduled Tue 2026-12-08, unposted; not moved (Julian has not decided on timing). 2026-12-09: card 1 is now the PALM-COEIN classification card (Claude-audited 12/8). The last audit's only required fix, faint ghost smudges, was cleaned by pixel fill. New card 1 Drive id 1DcAhIkf4MAG4QKhVMh5KX01p3qzBK0cL (old id 1gUacIi0TMCqQgSB116SiB6I1gU9gXYFj trashed). Preview PDF regenerated, new id 1yv7dUC_oCnNT7JaOz6RIXF3oCP04WPmA (old id 11DiY19tliu0-o-Y4xWMyOW3SuHyOERuK trashed).",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-09. Julian posted 12/9; moved from 12/8. Per Julian (not verified, no IG URL captured). Earlier: post time 10:00 AM ET; aligned 2026-12-02 to match X (Julian t445u). 2026-12-08: 4-card set passed the Claude audit (PASS on all 4): https://claude.ai/chat/bb5f187c-8cd8-4e67-9ba4-084cf7156bbd. ChatGPT chat: https://chatgpt.com/c/6b1827a1-5f54-83e9-ac6d-d39d6931a3d8. Drive folder Core EM Infographics / AUB: https://drive.google.com/drive/folders/1qmsO_irW1cQkYJmjUdQyy8ApELeCUUqG. 2026-12-09: card 1 is now the PALM-COEIN classification card (Claude-audited 12/8); new card 1 Drive id 1DcAhIkf4MAG4QKhVMh5KX01p3qzBK0cL; preview PDF id 1yv7dUC_oCnNT7JaOz6RIXF3oCP04WPmA.",
+      "posted": true,
       "thumb": "asset:aub-card1.jpg",
       "ratio": "1120/1400",
-      "time": "10:00 AM ET",
-      "captions": [
-        "Abnormal uterine bleeding is common.\nThe unstable patient is the one you plan for.\n\nSwipe for stabilization, the workup, and what can wait for outpatient care.\n\nBy Francesca Silvestri, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WomensHealth",
-        "Heavy bleeding is a symptom.\nThe cause, and the hemoglobin, set the pace.\n\nSwipe for an ED approach to abnormal uterine bleeding.\n\nBy Francesca Silvestri, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WomensHealth",
-        "Not every bleed needs a gynecologist tonight.\nSome absolutely do.\n\nSwipe for how to sort abnormal uterine bleeding in the ED.\n\nBy Francesca Silvestri, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WomensHealth"
-      ]
+      "time": "10:00 AM ET"
     },
     {
       "id": "2026-12-17|IG|Ep 213 Pneumothorax",
