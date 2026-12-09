@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T18:27:32-05:00",
-  "dataAsOf": "Wednesday, December 9, 2026, 6:50 PM ET",
+  "generatedAt": "2026-12-09T18:40:17-05:00",
+  "dataAsOf": "Wednesday, December 9, 2026, 6:45 PM ET",
   "today": "2026-12-09",
   "igPaused": false,
   "posts": [
@@ -2473,11 +2473,16 @@
       "slotType": "CATCH-UP",
       "author": "",
       "postText": "The patient looks well. The INR is staggering.\nDo you wait for the confirmatory test? You shouldn't.\n\nWatch for how to catch superwarfarin before the bleeding is obvious, and why the treatment lasts months, not days.\n\nCore EM Ep 226 with Mac Josh Reandelar, DO and Avir Mitra, MD\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Toxicology",
-      "media": [],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-06 to match X: catch-up of an item already posted on X, moved from Wed 2026-12-09 to Fri 2026-12-11, an X-free day (Ep 26 X took 12/09). Aligned 2026-12-02 to match X: catch-up of an item already posted on X, moved from Sat 2026-12-05 to Wed 2026-12-09, an X-free day (Julian t445u).",
+      "media": [
+        {
+          "label": "Video",
+          "href": "https://drive.google.com/file/d/1_9ZhsxlrlwQQW8UmenNnbkBW-Rjd1adn/view"
+        }
+      ],
+      "sheetStatus": "READY. Post time: 10:00 AM ET. X-posted video (10/3) linked 12/9 for IG catch-up; native 9:16, 57.7 s. Aligned 2026-12-06 to match X: catch-up of an item already posted on X, moved from Wed 2026-12-09 to Fri 2026-12-11, an X-free day (Ep 26 X took 12/09). Aligned 2026-12-02 to match X: catch-up of an item already posted on X, moved from Sat 2026-12-05 to Wed 2026-12-09, an X-free day (Julian t445u).",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:superwarfarin-video-ig.jpg",
+      "ratio": "800/1422",
       "time": "10:00 AM ET",
       "captions": [
         "The patient looks well. The INR is staggering.\nDo you wait for the confirmatory test? You shouldn't.\n\nWatch for how to catch superwarfarin before the bleeding is obvious, and why the treatment lasts months, not days.\n\nCore EM Ep 226 with Mac Josh Reandelar, DO and Avir Mitra, MD\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Toxicology",
@@ -5684,15 +5689,6 @@
       "gaps": [
         "needs media made",
         "no post text"
-      ]
-    },
-    {
-      "id": "2026-12-11|IG|Ep 226 Superwarfarin video",
-      "date": "2026-12-11",
-      "platform": "IG",
-      "title": "Ep 226 Superwarfarin video",
-      "gaps": [
-        "no media link"
       ]
     },
     {
