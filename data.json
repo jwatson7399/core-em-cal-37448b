@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T18:40:17-05:00",
-  "dataAsOf": "Wednesday, December 9, 2026, 6:45 PM ET",
+  "generatedAt": "2026-12-09T20:15:08-05:00",
+  "dataAsOf": "Wednesday, December 9, 2026, 8:25 PM ET",
   "today": "2026-12-09",
   "igPaused": false,
   "posts": [
@@ -1241,18 +1241,43 @@
       "title": "Anterior Jaw Dislocations",
       "format": "carousel",
       "slotType": "X",
-      "author": "Jonathan Kobles, MD",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "TO MAKE",
+      "author": "Jonathan Kobles, MD & Matthew Generoso, MD",
+      "postText": "A 5 mL syringe can fix a dislocated jaw, and nobody's fingers go in the mouth.\nIn Gorchynski's series, 30 of 31 reduced with it.\n\nSwipe for how it works, who it fits, and backups.\n\nBy Jonathan Kobles, MD & Matthew Generoso, MD\nhttps://coreem.net/core/anterior-jaw-dislocations/\n#FOAMed #EmergencyMedicine",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/1sTckRk5vEJdynx9QN3cGnTdMFfICACsH"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1pK5NJb8s5mbyXdXuc9lWpNY7yOLR2rpB/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1T82gKbeREcn7LS7kwqb-YR79CGw7R-vZ/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1j1LYihfbiPJqgwEPtxA3Bu6miA9ZPQjV/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/12tpt1uoph9Itd3kQTS71eTpoyMFuVaAv/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1krwCC71NHem2RrBQql0WBAZ6t0vAGJgk/view"
+        }
+      ],
+      "sheetStatus": "READY. Post time: 8:00 AM ET (moved 2026-11-28 from 7:30 PM; Julian: post early, not evening). Moved for 4-week timing test (2026-11-26), was Sat 2026-12-12, no set time. Practical procedure; high ED yield. Content Log row 70. 2026-12-09: 4-card set finished (1120x1400 masters) and passed the Claude audit, PASS on all 4. Claude audit: https://claude.ai/chat/4446cc3d-3be8-4352-9d63-83357e8115cf. ChatGPT chat: https://chatgpt.com/c/6b19e887-4b4c-83ea-ba3c-dc1f395594c2. Drive folder Core EM Infographics / Anterior Jaw Dislocations: https://drive.google.com/drive/folders/1mizKslbNlN9xTOTmdikZVxwDnCBpL89N. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only); Julian's first live test of the X AI-flag workaround: https://drive.google.com/drive/folders/1sTckRk5vEJdynx9QN3cGnTdMFfICACsH. Julian posts himself.",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:jaw-card1.jpg",
+      "ratio": "1120/1400",
       "time": "8:00 AM ET",
       "captions": [
-        "A jaw stuck open is dramatic.\nThe fix can be surprisingly quick.\n\nSwipe for reduction techniques for anterior jaw dislocation.\n\nBy Jonathan Kobles, MD\nhttps://coreem.net/core/anterior-jaw-dislocations/\n#FOAMed #EmergencyMedicine",
-        "The patient can't close their mouth.\nYou can fix that.\n\nSwipe for how to reduce an anterior jaw dislocation.\n\nBy Jonathan Kobles, MD\nhttps://coreem.net/core/anterior-jaw-dislocations/\n#FOAMed #EmergencyMedicine",
-        "Anterior jaw dislocations are uncommon.\nThe reduction is worth knowing cold.\n\nSwipe for the anatomy and the technique.\n\nBy Jonathan Kobles, MD\nhttps://coreem.net/core/anterior-jaw-dislocations/\n#FOAMed #EmergencyMedicine"
+        "A 5 mL syringe can fix a dislocated jaw, and nobody's fingers go in the mouth.\nIn Gorchynski's series, 30 of 31 reduced with it.\n\nSwipe for how it works, who it fits, and backups.\n\nBy Jonathan Kobles, MD & Matthew Generoso, MD\nhttps://coreem.net/core/anterior-jaw-dislocations/\n#FOAMed #EmergencyMedicine",
+        "The fix for a stuck jaw might be in your supply drawer.\nThe syringe technique lets the patient do the reduction.\n\nSwipe for the steps, who qualifies, and what to try if it fails.\n\nBy Jonathan Kobles, MD & Matthew Generoso, MD\nhttps://coreem.net/core/anterior-jaw-dislocations/\n#FOAMed #EmergencyMedicine",
+        "Putting your thumbs on someone's molars is a great way to get bitten.\nThe syringe technique never asks you to.\n\nSwipe for the steps and the alternatives.\n\nBy Jonathan Kobles, MD & Matthew Generoso, MD\nhttps://coreem.net/core/anterior-jaw-dislocations/\n#FOAMed #EmergencyMedicine"
       ]
     },
     {
@@ -2808,17 +2833,42 @@
       "format": "carousel",
       "slotType": "MIRROR X",
       "author": "",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Wed 2026-12-16 to Sat 2026-12-12, the date of its X post, so both platforms get it the same day (Julian t445u).",
+      "postText": "A 5 mL syringe can fix a dislocated jaw, and nobody's fingers go in the mouth.\nIn Gorchynski's series, 30 of 31 reduced with it.\n\nSwipe for how it works, who it fits, and backups.\n\nBy Jonathan Kobles, MD & Matthew Generoso, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Procedures",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/1sTckRk5vEJdynx9QN3cGnTdMFfICACsH"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1pK5NJb8s5mbyXdXuc9lWpNY7yOLR2rpB/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1T82gKbeREcn7LS7kwqb-YR79CGw7R-vZ/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1j1LYihfbiPJqgwEPtxA3Bu6miA9ZPQjV/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/12tpt1uoph9Itd3kQTS71eTpoyMFuVaAv/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1krwCC71NHem2RrBQql0WBAZ6t0vAGJgk/view"
+        }
+      ],
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 70. Aligned 2026-12-02 to match X: moved from Wed 2026-12-16 to Sat 2026-12-12, the date of its X post, so both platforms get it the same day (Julian t445u). 2026-12-09: 4-card set finished (1120x1400 masters) and passed the Claude audit, PASS on all 4. Claude audit: https://claude.ai/chat/4446cc3d-3be8-4352-9d63-83357e8115cf. ChatGPT chat: https://chatgpt.com/c/6b19e887-4b4c-83ea-ba3c-dc1f395594c2. Drive folder Core EM Infographics / Anterior Jaw Dislocations: https://drive.google.com/drive/folders/1mizKslbNlN9xTOTmdikZVxwDnCBpL89N. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only); Julian's first live test of the X AI-flag workaround: https://drive.google.com/drive/folders/1sTckRk5vEJdynx9QN3cGnTdMFfICACsH. Julian posts himself.",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:jaw-card1.jpg",
+      "ratio": "1120/1400",
       "time": "10:00 AM ET",
       "captions": [
-        "A jaw stuck open is dramatic.\nThe fix can be surprisingly quick.\n\nSwipe for reduction techniques for anterior jaw dislocation.\n\nBy Jonathan Kobles, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Procedures",
-        "The patient can't close their mouth.\nYou can fix that.\n\nSwipe for how to reduce an anterior jaw dislocation.\n\nBy Jonathan Kobles, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Procedures",
-        "Anterior jaw dislocations are uncommon.\nThe reduction is worth knowing cold.\n\nSwipe for the anatomy and the technique.\n\nBy Jonathan Kobles, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Procedures"
+        "A 5 mL syringe can fix a dislocated jaw, and nobody's fingers go in the mouth.\nIn Gorchynski's series, 30 of 31 reduced with it.\n\nSwipe for how it works, who it fits, and backups.\n\nBy Jonathan Kobles, MD & Matthew Generoso, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Procedures",
+        "The fix for a stuck jaw might be in your supply drawer.\nThe syringe technique lets the patient do the reduction.\n\nSwipe for the steps, who qualifies, and what to try if it fails.\n\nBy Jonathan Kobles, MD & Matthew Generoso, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Procedures",
+        "Putting your thumbs on someone's molars is a great way to get bitten.\nThe syringe technique never asks you to.\n\nSwipe for the steps and the alternatives.\n\nBy Jonathan Kobles, MD & Matthew Generoso, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Procedures"
       ]
     },
     {
@@ -5272,16 +5322,6 @@
       ]
     },
     {
-      "id": "2026-12-12|X|Anterior Jaw Dislocations",
-      "date": "2026-12-12",
-      "platform": "X",
-      "title": "Anterior Jaw Dislocations",
-      "gaps": [
-        "needs media made",
-        "no post text"
-      ]
-    },
-    {
       "id": "2026-12-15|X|Pediatric Asthma",
       "date": "2026-12-15",
       "platform": "X",
@@ -5724,16 +5764,6 @@
       "date": "2026-12-15",
       "platform": "IG",
       "title": "Pediatric Asthma",
-      "gaps": [
-        "no media link",
-        "no post text"
-      ]
-    },
-    {
-      "id": "2026-12-12|IG|Anterior Jaw Dislocations",
-      "date": "2026-12-12",
-      "platform": "IG",
-      "title": "Anterior Jaw Dislocations",
       "gaps": [
         "no media link",
         "no post text"
