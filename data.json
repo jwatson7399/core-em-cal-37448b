@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T20:15:08-05:00",
-  "dataAsOf": "Wednesday, December 9, 2026, 8:25 PM ET",
-  "today": "2026-12-09",
+  "generatedAt": "2026-12-10T08:36:38-05:00",
+  "dataAsOf": "Thursday, December 10, 2026, 8:50 AM ET",
+  "today": "2026-12-10",
   "igPaused": false,
   "posts": [
     {
@@ -90,8 +90,8 @@
       "time": "8:00 AM ET"
     },
     {
-      "id": "2026-12-09|X|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
-      "date": "2026-12-09",
+      "id": "2026-12-11|X|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
+      "date": "2026-12-11",
       "platform": "X",
       "title": "Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
       "format": "video",
@@ -1067,7 +1067,7 @@
       "format": "video",
       "slotType": "X",
       "author": "",
-      "postText": "Right heart strain is not a PE exclusive.\nCOPD and chronic pulmonary hypertension can wear the same look.\n\nPart 2: bedside adjuncts, and the clues that the strain is chronic.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
+      "postText": "Right heart strain is not a PE exclusive.\nCOPD and chronic pulmonary hypertension can wear the same look.\n\nPart 2: adjuncts you can add at the bedside, and the clues that the strain is chronic.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
       "media": [
         {
           "label": "Video",
@@ -1080,9 +1080,9 @@
       "ratio": "800/1000",
       "time": "8:00 AM ET",
       "captions": [
+        "Right heart strain is not a PE exclusive.\nCOPD and chronic pulmonary hypertension can wear the same look.\n\nPart 2: adjuncts you can add at the bedside, and the clues that the strain is chronic.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
         "Right heart strain is not a PE exclusive.\nCOPD and chronic pulmonary hypertension can wear the same look.\n\nPart 2: bedside adjuncts, and the clues that the strain is chronic.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
-        "Sometimes you can see the clot itself.\nMore often, the advanced signs back up what you already suspected.\n\nPart 2 of POCUS for PE: clot in transit, TR and pressures, PA flow, mimics.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
-        "The big four get you most of the way.\nPart 2: the adjuncts, and the mimics that fool you.\n\nClot in transit, the 60/60 sign, and chronic-strain clues, after the Part 1 bedside core.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine"
+        "Sometimes you can see the clot itself.\nMore often, the advanced signs back up what you already suspected.\n\nPart 2 of POCUS for PE: clot in transit, TR and pressures, PA flow, mimics.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine"
       ]
     },
     {
@@ -1228,7 +1228,7 @@
           "href": "https://drive.google.com/file/d/1VQyLXimxNu6FMWCHqTTJlgdtxnMxdx1H/view"
         }
       ],
-      "sheetStatus": "POSTED 2026-12-09. Julian posted 12/9; moved from 12/8.",
+      "sheetStatus": "POSTED 2026-12-09",
       "posted": true,
       "thumb": "asset:aub-card1.jpg",
       "ratio": "1120/1400",
@@ -1241,7 +1241,7 @@
       "title": "Anterior Jaw Dislocations",
       "format": "carousel",
       "slotType": "X",
-      "author": "Jonathan Kobles, MD & Matthew Generoso, MD",
+      "author": "Jonathan Kobles, MD",
       "postText": "A 5 mL syringe can fix a dislocated jaw, and nobody's fingers go in the mouth.\nIn Gorchynski's series, 30 of 31 reduced with it.\n\nSwipe for how it works, who it fits, and backups.\n\nBy Jonathan Kobles, MD & Matthew Generoso, MD\nhttps://coreem.net/core/anterior-jaw-dislocations/\n#FOAMed #EmergencyMedicine",
       "media": [
         {
@@ -1269,7 +1269,7 @@
           "href": "https://drive.google.com/file/d/1krwCC71NHem2RrBQql0WBAZ6t0vAGJgk/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 8:00 AM ET (moved 2026-11-28 from 7:30 PM; Julian: post early, not evening). Moved for 4-week timing test (2026-11-26), was Sat 2026-12-12, no set time. Practical procedure; high ED yield. Content Log row 70. 2026-12-09: 4-card set finished (1120x1400 masters) and passed the Claude audit, PASS on all 4. Claude audit: https://claude.ai/chat/4446cc3d-3be8-4352-9d63-83357e8115cf. ChatGPT chat: https://chatgpt.com/c/6b19e887-4b4c-83ea-ba3c-dc1f395594c2. Drive folder Core EM Infographics / Anterior Jaw Dislocations: https://drive.google.com/drive/folders/1mizKslbNlN9xTOTmdikZVxwDnCBpL89N. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only); Julian's first live test of the X AI-flag workaround: https://drive.google.com/drive/folders/1sTckRk5vEJdynx9QN3cGnTdMFfICACsH. Julian posts himself.",
+      "sheetStatus": "READY",
       "posted": false,
       "thumb": "asset:jaw-card1.jpg",
       "ratio": "1120/1400",
@@ -2199,6 +2199,98 @@
       ]
     },
     {
+      "id": "2026-12-23|X|The SQuID Protocol: Subcutaneous Insulin in DKA",
+      "date": "2026-12-23",
+      "platform": "X",
+      "title": "The SQuID Protocol: Subcutaneous Insulin in DKA",
+      "format": "carousel",
+      "slotType": "X",
+      "author": "Naillid Felipe, MD",
+      "postText": "Your ICU is full and your DKA patient is not that sick.\nIn selected mild to moderate DKA, subcutaneous insulin shortened ED stays with similar safety.\n\nSwipe for eligibility, the protocol, and the caveats.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/1WcvYcDn2rlQc9Db5NmPYGsFltx444QlC"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1aKNDip5JWQlyPXTXOEjzpJMzgokG23_7/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1vqt0S_RbD6LIXSlgriMd_pOTNWkIc19C/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1NzBU0M_8SI1Xcwvl1pkCbs2VqAMjtSsb/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/15bhTbbZR_PemrFCpSVSRW3r2QqLBGLjZ/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1sEt7e2IlH_Ob7FUscNSZxtn1bzcgyiuW/view"
+        }
+      ],
+      "sheetStatus": "READY",
+      "posted": false,
+      "thumb": "asset:squid-card1.jpg",
+      "ratio": "1120/1400",
+      "time": "8:00 AM ET",
+      "captions": [
+        "Your ICU is full and your DKA patient is not that sick.\nIn selected mild to moderate DKA, subcutaneous insulin shortened ED stays with similar safety.\n\nSwipe for eligibility, the protocol, and the caveats.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
+        "The insulin drip is the DKA default.\nThis protocol asked whether every mild case needs one.\n\nSwipe for the criteria, the glucose-guided lispro table, and what the study did not prove.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
+        "Mild DKA, a full ED, and no ICU bed.\nOne academic center sent selected patients to an observation unit on subcutaneous lispro.\n\nSwipe for the protocol, the exclusions, and the results.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine"
+      ]
+    },
+    {
+      "id": "2026-12-25|X|GRACE-3: Dizziness Guidelines",
+      "date": "2026-12-25",
+      "platform": "X",
+      "title": "GRACE-3: Dizziness Guidelines",
+      "format": "carousel",
+      "slotType": "X",
+      "author": "Naillid Felipe, MD, Justin Rice, MD",
+      "postText": "\"Spinning or lightheaded?\" is the wrong question.\nGRACE-3 says ask about timing and triggers instead.\n\nSwipe for the three syndromes, when HINTS applies, and the limits of CT.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nhttps://coreem.net/journal-reviews/grace-3-guidelines/\n#FOAMed #EmergencyMedicine",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/1UiXO23F6DXwOdM9FYLOa_MfwbutVVVC9"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1R8IDWE9nk8ofC9H03_IeGd0oAnzTabfE/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1ro2PnTq-BLQBRopDsdF0F_U7rYn8e9h1/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1HSL9FIE_IzMirRi3nzdD_RRDJbyqEqzf/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1_DEwpJtOpxTphz1x14q9pmNBFykyzK6U/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/18NDuyio4kUUo9P3Jdmjd21YRPumxsgEV/view"
+        }
+      ],
+      "sheetStatus": "READY",
+      "posted": false,
+      "thumb": "asset:dizziness-card1.jpg",
+      "ratio": "1120/1400",
+      "time": "8:00 AM ET",
+      "captions": [
+        "\"Spinning or lightheaded?\" is the wrong question.\nGRACE-3 says ask about timing and triggers instead.\n\nSwipe for the three syndromes, when HINTS applies, and the limits of CT.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nhttps://coreem.net/journal-reviews/grace-3-guidelines/\n#FOAMed #EmergencyMedicine",
+        "Head CT for dizziness is about 10% sensitive for posterior stroke.\nMRI is up to 95%.\n\nSwipe for how GRACE-3 sorts dizziness and where imaging fits.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nhttps://coreem.net/journal-reviews/grace-3-guidelines/\n#FOAMed #EmergencyMedicine",
+        "Dizzy patient, normal head CT, feeling reassured?\nGRACE-3 has notes.\n\nSwipe for AVS, s-EVS, t-EVS, and the Epley for BPPV.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nhttps://coreem.net/journal-reviews/grace-3-guidelines/\n#FOAMed #EmergencyMedicine"
+      ]
+    },
+    {
       "id": "2026-11-21|IG|Ep 71 Acute Pulmonary Edema",
       "date": "2026-11-21",
       "platform": "IG",
@@ -2490,8 +2582,8 @@
       "time": "10:00 AM ET"
     },
     {
-      "id": "2026-12-11|IG|Ep 226 Superwarfarin video",
-      "date": "2026-12-11",
+      "id": "2027-01-06|IG|Ep 226 Superwarfarin video",
+      "date": "2027-01-06",
       "platform": "IG",
       "title": "Ep 226 Superwarfarin video",
       "format": "Reel",
@@ -2504,7 +2596,7 @@
           "href": "https://drive.google.com/file/d/1_9ZhsxlrlwQQW8UmenNnbkBW-Rjd1adn/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. X-posted video (10/3) linked 12/9 for IG catch-up; native 9:16, 57.7 s. Aligned 2026-12-06 to match X: catch-up of an item already posted on X, moved from Wed 2026-12-09 to Fri 2026-12-11, an X-free day (Ep 26 X took 12/09). Aligned 2026-12-02 to match X: catch-up of an item already posted on X, moved from Sat 2026-12-05 to Wed 2026-12-09, an X-free day (Julian t445u).",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-10 to match X: catch-up moved from Fri 2026-12-11 to Wed 2027-01-06, the next X-free day with no IG item, because Ep 26 X and its IG mirror took 12/11 (Ep 26 auto-reschedule). X-posted video (10/3) linked 12/9 for IG catch-up; native 9:16, 57.7 s.",
       "posted": false,
       "thumb": "asset:superwarfarin-video-ig.jpg",
       "ratio": "800/1422",
@@ -4145,8 +4237,8 @@
       ]
     },
     {
-      "id": "2026-12-09|IG|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
-      "date": "2026-12-09",
+      "id": "2026-12-11|IG|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
+      "date": "2026-12-11",
       "platform": "IG",
       "title": "Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
       "format": "Reel",
@@ -4159,7 +4251,7 @@
           "href": "https://drive.google.com/file/d/1hRWYxC-Om3Ber0ZwBgtp2BdwE2fLtmgf/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Full X 4:5 video (1080x1350, 284.9 s), same file as X per the Instagram gets the full X videos rule. Built 2026-12-08, Content Log row 67. Aligned 2026-12-06 to match X: moved from Mon 2026-12-07 to Wed 2026-12-09 (Ep 26 X shifted for Ep 214 auto-reschedule). Swapped 2026-11-27 with Ep 212 Angioedema 3-min reel, which moved to Mon 2026-12-07 10:00 AM ET (Julian t353u). Aligned 2026-12-02 to match X: moved from Sat 2026-12-19 to Mon 2026-12-07, the date of its X post, so both platforms get it the same day (Julian t445u).",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-10 to match X: moved from Wed 2026-12-09 to Fri 2026-12-11 (Ep 26 X auto-rescheduled). Full X 4:5 video (1080x1350, 284.9 s), same file as X per the Instagram gets the full X videos rule. Built 2026-12-08, Content Log row 67. Aligned 2026-12-06 to match X: moved from Mon 2026-12-07 to Wed 2026-12-09 (Ep 26 X shifted for Ep 214 auto-reschedule). Swapped 2026-11-27 with Ep 212 Angioedema 3-min reel, which moved to Mon 2026-12-07 10:00 AM ET (Julian t353u). Aligned 2026-12-02 to match X: moved from Sat 2026-12-19 to Mon 2026-12-07, the date of its X post, so both platforms get it the same day (Julian t445u).",
       "posted": false,
       "thumb": "asset:ep26-ig.jpg",
       "ratio": "800/1000",
@@ -4706,52 +4798,6 @@
       ]
     },
     {
-      "id": "2026-12-23|X|The SQuID Protocol: Subcutaneous Insulin in DKA",
-      "date": "2026-12-23",
-      "platform": "X",
-      "title": "The SQuID Protocol: Subcutaneous Insulin in DKA",
-      "format": "carousel",
-      "slotType": "X",
-      "author": "Naillid Felipe, MD",
-      "postText": "Your ICU is full and your DKA patient is not that sick.\nIn selected mild to moderate DKA, subcutaneous insulin shortened ED stays with similar safety.\n\nSwipe for eligibility, the protocol, and the caveats.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
-      "media": [
-        {
-          "label": "post_ready folder (1080x1350, post from these)",
-          "href": "https://drive.google.com/drive/folders/1WcvYcDn2rlQc9Db5NmPYGsFltx444QlC"
-        },
-        {
-          "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1aKNDip5JWQlyPXTXOEjzpJMzgokG23_7/view"
-        },
-        {
-          "label": "Card 1",
-          "href": "https://drive.google.com/file/d/1vqt0S_RbD6LIXSlgriMd_pOTNWkIc19C/view"
-        },
-        {
-          "label": "Card 2",
-          "href": "https://drive.google.com/file/d/1NzBU0M_8SI1Xcwvl1pkCbs2VqAMjtSsb/view"
-        },
-        {
-          "label": "Card 3",
-          "href": "https://drive.google.com/file/d/15bhTbbZR_PemrFCpSVSRW3r2QqLBGLjZ/view"
-        },
-        {
-          "label": "Card 4",
-          "href": "https://drive.google.com/file/d/1sEt7e2IlH_Ob7FUscNSZxtn1bzcgyiuW/view"
-        }
-      ],
-      "sheetStatus": "READY. Post time: 8:00 AM ET. Revival of a past winner (132K impressions, 257 bookmarks, posted Fri 2023-07-28): https://x.com/Core_EM/status/1684942752302198784. Cards revamped 2026-12-09, 4-card set, 1120x1400, Claude-audited PASS (per Julian 2026-12-09; no audit URL provided). Drive folder Core EM Infographics / SQuID (Subcutaneous Insulin in DKA): https://drive.google.com/drive/folders/1YmnH794cxfJzXvefA4xmU7FGXvCbGVio. post_ready trial: fresh 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only), so Julian can test whether X stops flagging them as AI: https://drive.google.com/drive/folders/1WcvYcDn2rlQc9Db5NmPYGsFltx444QlC. Scheduled 2026-12-09 for the next open X day after Sat 12/12 that does not collide with an existing X post or the one-IG-per-day rule (no Thursday is open through 1/21, so no #TBT framing). Julian posts himself. Edited by Ryan Latulipe, MD.",
-      "posted": false,
-      "thumb": "asset:squid-card1.jpg",
-      "ratio": "1120/1400",
-      "time": "8:00 AM ET",
-      "captions": [
-        "Your ICU is full and your DKA patient is not that sick.\nIn selected mild to moderate DKA, subcutaneous insulin shortened ED stays with similar safety.\n\nSwipe for eligibility, the protocol, and the caveats.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
-        "The insulin drip is the DKA default.\nThis protocol asked whether every mild case needs one.\n\nSwipe for the criteria, the glucose-guided lispro table, and what the study did not prove.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
-        "Mild DKA, a full ED, and no ICU bed.\nOne academic center sent selected patients to an observation unit on subcutaneous lispro.\n\nSwipe for the protocol, the exclusions, and the results.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine"
-      ]
-    },
-    {
       "id": "2026-12-23|IG|The SQuID Protocol: Subcutaneous Insulin in DKA",
       "date": "2026-12-23",
       "platform": "IG",
@@ -4795,52 +4841,6 @@
         "Your ICU is full and your DKA patient is not that sick.\nIn selected mild to moderate DKA, subcutaneous insulin shortened ED stays with similar safety.\n\nSwipe for eligibility, the protocol, and the caveats.\n\nBy Naillid Felipe, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #DKA",
         "The insulin drip is the DKA default.\nThis protocol asked whether every mild case needs one.\n\nSwipe for the criteria, the glucose-guided lispro table, and what the study did not prove.\n\nBy Naillid Felipe, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #DKA",
         "Mild DKA, a full ED, and no ICU bed.\nOne academic center sent selected patients to an observation unit on subcutaneous lispro.\n\nSwipe for the protocol, the exclusions, and the results.\n\nBy Naillid Felipe, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #DKA"
-      ]
-    },
-    {
-      "id": "2026-12-25|X|GRACE-3: Dizziness Guidelines",
-      "date": "2026-12-25",
-      "platform": "X",
-      "title": "GRACE-3: Dizziness Guidelines",
-      "format": "carousel",
-      "slotType": "X",
-      "author": "Naillid Felipe, MD, Justin Rice, MD",
-      "postText": "\"Spinning or lightheaded?\" is the wrong question.\nGRACE-3 says ask about timing and triggers instead.\n\nSwipe for the three syndromes, when HINTS applies, and the limits of CT.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nhttps://coreem.net/journal-reviews/grace-3-guidelines/\n#FOAMed #EmergencyMedicine",
-      "media": [
-        {
-          "label": "post_ready folder (1080x1350, post from these)",
-          "href": "https://drive.google.com/drive/folders/1UiXO23F6DXwOdM9FYLOa_MfwbutVVVC9"
-        },
-        {
-          "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1R8IDWE9nk8ofC9H03_IeGd0oAnzTabfE/view"
-        },
-        {
-          "label": "Card 1",
-          "href": "https://drive.google.com/file/d/1ro2PnTq-BLQBRopDsdF0F_U7rYn8e9h1/view"
-        },
-        {
-          "label": "Card 2",
-          "href": "https://drive.google.com/file/d/1HSL9FIE_IzMirRi3nzdD_RRDJbyqEqzf/view"
-        },
-        {
-          "label": "Card 3",
-          "href": "https://drive.google.com/file/d/1_DEwpJtOpxTphz1x14q9pmNBFykyzK6U/view"
-        },
-        {
-          "label": "Card 4",
-          "href": "https://drive.google.com/file/d/18NDuyio4kUUo9P3Jdmjd21YRPumxsgEV/view"
-        }
-      ],
-      "sheetStatus": "READY. Post time: 8:00 AM ET. Revival of a past winner (117K impressions, 474 bookmarks, posted Wed 2023-10-25): https://x.com/Core_EM/status/1717197639630848100. Cards revamped 2026-12-09, 4-card set, 1120x1400, Claude-audited PASS (per Julian 2026-12-09; no audit URL provided). Drive folder Core EM Infographics / Dizziness GRACE-3: https://drive.google.com/drive/folders/1fPOr5Ol8RbhV4gODCUVl1hDexJfs1xQz. post_ready trial: fresh 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only), so Julian can test whether X stops flagging them as AI: https://drive.google.com/drive/folders/1UiXO23F6DXwOdM9FYLOa_MfwbutVVVC9. Scheduled 2026-12-09 for the next open X day after Sat 12/12 that does not collide with an existing X post or the one-IG-per-day rule (no Thursday is open through 1/21, so no #TBT framing). Julian posts himself. Edited by Jonathan Kobles, MD.",
-      "posted": false,
-      "thumb": "asset:dizziness-card1.jpg",
-      "ratio": "1120/1400",
-      "time": "8:00 AM ET",
-      "captions": [
-        "\"Spinning or lightheaded?\" is the wrong question.\nGRACE-3 says ask about timing and triggers instead.\n\nSwipe for the three syndromes, when HINTS applies, and the limits of CT.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nhttps://coreem.net/journal-reviews/grace-3-guidelines/\n#FOAMed #EmergencyMedicine",
-        "Head CT for dizziness is about 10% sensitive for posterior stroke.\nMRI is up to 95%.\n\nSwipe for how GRACE-3 sorts dizziness and where imaging fits.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nhttps://coreem.net/journal-reviews/grace-3-guidelines/\n#FOAMed #EmergencyMedicine",
-        "Dizzy patient, normal head CT, feeling reassured?\nGRACE-3 has notes.\n\nSwipe for AVS, s-EVS, t-EVS, and the Epley for BPPV.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nhttps://coreem.net/journal-reviews/grace-3-guidelines/\n#FOAMed #EmergencyMedicine"
       ]
     },
     {
