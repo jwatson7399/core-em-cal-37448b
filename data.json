@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T19:20:22-05:00",
-  "dataAsOf": "Thursday, December 10, 2026, 7:30 PM ET",
-  "today": "2026-12-10",
+  "generatedAt": "2026-12-11T08:39:00-05:00",
+  "dataAsOf": "Friday, December 11, 2026, 8:50 AM ET",
+  "today": "2026-12-11",
   "igPaused": false,
   "posts": [
     {
@@ -1048,16 +1048,11 @@
           "href": "https://drive.google.com/file/d/1frpW1P5mG9OWD5FMnUhhYAlCnT7qRPXx/view"
         }
       ],
-      "sheetStatus": "SCHEDULED. Media approved by Julian 2026-12-02 (t443u).",
-      "posted": false,
+      "sheetStatus": "POSTED",
+      "posted": true,
       "thumb": "asset:pocus-pe-part2.jpg",
       "ratio": "800/1000",
-      "time": "8:00 AM ET",
-      "captions": [
-        "Right heart strain is not a PE exclusive.\nCOPD and chronic pulmonary hypertension can wear the same look.\n\nPart 2: adjuncts you can add at the bedside, and the clues that the strain is chronic.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
-        "Right heart strain is not a PE exclusive.\nCOPD and chronic pulmonary hypertension can wear the same look.\n\nPart 2: bedside adjuncts, and the clues that the strain is chronic.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine",
-        "Sometimes you can see the clot itself.\nMore often, the advanced signs back up what you already suspected.\n\nPart 2 of POCUS for PE: clot in transit, TR and pressures, PA flow, mimics.\n\nBy Cooper Urban (MS4) & Jackie Gomberg MD\nhttps://coreem.net/core/point-of-care-ultrasound-for-suspected-pulmonary-embolism/\n#FOAMed #EmergencyMedicine"
-      ]
+      "time": "8:00 AM ET"
     },
     {
       "id": "2026-11-25|X|Hemoptysis",
