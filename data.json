@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T08:36:38-05:00",
-  "dataAsOf": "Thursday, December 10, 2026, 8:50 AM ET",
+  "generatedAt": "2026-12-10T19:20:22-05:00",
+  "dataAsOf": "Thursday, December 10, 2026, 7:30 PM ET",
   "today": "2026-12-10",
   "igPaused": false,
   "posts": [
@@ -88,32 +88,6 @@
       "thumb": "asset:ep214-x.jpg",
       "ratio": "800/1422",
       "time": "8:00 AM ET"
-    },
-    {
-      "id": "2026-12-11|X|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
-      "date": "2026-12-11",
-      "platform": "X",
-      "title": "Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
-      "format": "video",
-      "slotType": "X",
-      "author": "",
-      "postText": "Never tell a family he'll die tonight.\nGive a range: minutes to hours, hours to days, days to weeks.\n\nWatch for what to say at the bedside when someone is actually dying.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nhttps://coreem.net/podcast/episode-26-0/\n#FOAMed",
-      "media": [
-        {
-          "label": "Video",
-          "href": "https://drive.google.com/file/d/1hRWYxC-Om3Ber0ZwBgtp2BdwE2fLtmgf/view"
-        }
-      ],
-      "sheetStatus": "READY",
-      "posted": false,
-      "thumb": "asset:ep26-x.jpg",
-      "ratio": "800/1000",
-      "time": "8:00 AM ET",
-      "captions": [
-        "Never tell a family he'll die tonight.\nGive a range: minutes to hours, hours to days, days to weeks.\n\nWatch for what to say at the bedside when someone is actually dying.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nhttps://coreem.net/podcast/episode-26-0/\n#FOAMed",
-        "Metastatic cancer. Sudden shortness of breath.\nSick is not the same as dying. Sometimes it's a PE.\n\nWatch for how to tell who is actually dying, and what to do for the ones who are.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nhttps://coreem.net/podcast/episode-26-0/\n#FOAMed",
-        "The death rattle is loud. It usually bothers the family more than the patient.\nSay so, and put the Yankauer down.\n\nWatch for what to say and what to skip when someone is dying in your ED.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nhttps://coreem.net/podcast/episode-26-0/\n#FOAMed"
-      ]
     },
     {
       "id": "2026-12-14|X|Ep 204 Necrotizing Fasciitis",
@@ -2582,8 +2556,8 @@
       "time": "10:00 AM ET"
     },
     {
-      "id": "2027-01-06|IG|Ep 226 Superwarfarin video",
-      "date": "2027-01-06",
+      "id": "2026-12-11|IG|Ep 226 Superwarfarin video",
+      "date": "2026-12-11",
       "platform": "IG",
       "title": "Ep 226 Superwarfarin video",
       "format": "Reel",
@@ -2596,7 +2570,7 @@
           "href": "https://drive.google.com/file/d/1_9ZhsxlrlwQQW8UmenNnbkBW-Rjd1adn/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-10 to match X: catch-up moved from Fri 2026-12-11 to Wed 2027-01-06, the next X-free day with no IG item, because Ep 26 X and its IG mirror took 12/11 (Ep 26 auto-reschedule). X-posted video (10/3) linked 12/9 for IG catch-up; native 9:16, 57.7 s.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Moved back 2026-12-10 from Wed 2027-01-06 to Fri 2026-12-11 10:00 AM ET after Julian scrapped all Dying in the ED (Ep 26) videos, which had taken 12/11. X-posted video (10/3) linked 12/9 for IG catch-up; native 9:16, 57.7 s. Earlier: Aligned 2026-12-10 to match X: catch-up moved from Fri 2026-12-11 to Wed 2027-01-06, the next X-free day with no IG item, because Ep 26 X and its IG mirror took 12/11 (Ep 26 auto-reschedule).",
       "posted": false,
       "thumb": "asset:superwarfarin-video-ig.jpg",
       "ratio": "800/1422",
@@ -4234,32 +4208,6 @@
         "One shock is a rough day.\nRecurrent VT is a storm.\n\nWatch for how to care for the very irritable heart.\n\n#TBT Core EM Ep 190 (2023) with Dr. Reed Colling and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #Cardiology",
         "Electrical storm is one of the scariest things\nyou'll see on a monitor.\n\nWatch for the approach to VT storm in the ED.\n\n#TBT Core EM Ep 190 (2023) with Dr. Reed Colling and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #Cardiology",
         "When the defibrillator keeps firing,\nthe plan has to change.\n\nWatch for managing electrical storm and calming the heart.\n\n#TBT Core EM Ep 190 (2023) with Dr. Reed Colling and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #Cardiology"
-      ]
-    },
-    {
-      "id": "2026-12-11|IG|Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
-      "date": "2026-12-11",
-      "platform": "IG",
-      "title": "Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves)",
-      "format": "Reel",
-      "slotType": "MIRROR X",
-      "author": "",
-      "postText": "Never tell a family he'll die tonight.\nGive a range: minutes to hours, hours to days, days to weeks.\n\nWatch for what to say at the bedside when someone is actually dying.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PalliativeCare",
-      "media": [
-        {
-          "label": "IG Reel",
-          "href": "https://drive.google.com/file/d/1hRWYxC-Om3Ber0ZwBgtp2BdwE2fLtmgf/view"
-        }
-      ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-10 to match X: moved from Wed 2026-12-09 to Fri 2026-12-11 (Ep 26 X auto-rescheduled). Full X 4:5 video (1080x1350, 284.9 s), same file as X per the Instagram gets the full X videos rule. Built 2026-12-08, Content Log row 67. Aligned 2026-12-06 to match X: moved from Mon 2026-12-07 to Wed 2026-12-09 (Ep 26 X shifted for Ep 214 auto-reschedule). Swapped 2026-11-27 with Ep 212 Angioedema 3-min reel, which moved to Mon 2026-12-07 10:00 AM ET (Julian t353u). Aligned 2026-12-02 to match X: moved from Sat 2026-12-19 to Mon 2026-12-07, the date of its X post, so both platforms get it the same day (Julian t445u).",
-      "posted": false,
-      "thumb": "asset:ep26-ig.jpg",
-      "ratio": "800/1000",
-      "time": "10:00 AM ET",
-      "captions": [
-        "Never tell a family he'll die tonight.\nGive a range: minutes to hours, hours to days, days to weeks.\n\nWatch for what to say at the bedside when someone is actually dying.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PalliativeCare",
-        "Metastatic cancer. Sudden shortness of breath.\nSick is not the same as dying. Sometimes it's a PE.\n\nWatch for how to tell who is actually dying, and what to do for the ones who are.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PalliativeCare",
-        "The death rattle is loud. It usually bothers the family more than the patient.\nSay so, and put the Yankauer down.\n\nWatch for what to say and what to skip when someone is dying in your ED.\n\n#TBT Core EM Ep 26 (2015) with Dr. Ashley Shreves\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PalliativeCare"
       ]
     },
     {
