@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T08:41:26-05:00",
-  "dataAsOf": "Friday, December 11, 2026, 8:50 AM ET",
+  "generatedAt": "2026-12-11T12:04:53-05:00",
+  "dataAsOf": "Friday, December 11, 2026, 12:06 PM ET",
   "today": "2026-12-11",
   "igPaused": false,
   "posts": [
@@ -4253,12 +4253,12 @@
       "time": "10:00 AM ET"
     },
     {
-      "id": "2027-01-06|IG|POCUS for PE: Part 2",
-      "date": "2027-01-06",
+      "id": "2026-12-10|IG|POCUS for PE: Part 2",
+      "date": "2026-12-10",
       "platform": "IG",
       "title": "POCUS for PE: Part 2",
       "format": "Reel",
-      "slotType": "CATCH-UP",
+      "slotType": "MIRROR X",
       "author": "",
       "postText": "Right heart strain is not a PE exclusive.\nCOPD and chronic pulmonary hypertension can wear the same look.\n\nPart 2: adjuncts you can add at the bedside, and the clues that the strain is chronic.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism #POCUS",
       "media": [
@@ -4267,16 +4267,11 @@
           "href": "https://drive.google.com/file/d/1frpW1P5mG9OWD5FMnUhhYAlCnT7qRPXx/view"
         }
       ],
-      "sheetStatus": "SCHEDULED. Auto-rescheduled 2026-12-11 from Thu 2026-12-10 10:00 AM ET to Wed 2027-01-06 10:00 AM ET (IG mirror not posted; browser check of @core.em on 2026-12-11; rule t243u). X version is live (2026-12-10, https://x.com/Core_EM/status/2131058551523016956), so this is now an IG catch-up. Wed 2027-01-06 is the earliest day with no X post and no other IG item: Fri 12/11 already has the Ep 226 Superwarfarin IG catch-up, every other X-free day through Sun 1/3 has an IG item, and Fri 1/1 is left empty. Alternative offered: Fri 2027-01-08 10:00 AM ET. Earlier: SCHEDULED. Media approved by Julian 2026-12-02 (t443u). Post time: 10:00 AM ET. Next sensible free IG morning after the X post on Thu 2026-12-10; 12/25 (Christmas) and 1/1 (New Year's) left empty, matching the existing calendar gap practice. READY IG posts were not bumped. Julian posts it himself. Aligned 2026-12-02 to match X: moved from Sun 2027-01-03 to Thu 2026-12-10, the date of its X post, so both platforms get it the same day (Julian t445u).",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-10. Julian confirmed it was already posted (12/11). The 12/11 move to Wed 2027-01-06 is undone; 1/6 is free again. No IG URL captured.",
+      "posted": true,
       "thumb": "asset:pocus-pe-part2.jpg",
       "ratio": "800/1000",
-      "time": "10:00 AM ET",
-      "captions": [
-        "Right heart strain is not a PE exclusive.\nCOPD and chronic pulmonary hypertension can wear the same look.\n\nPart 2: adjuncts you can add at the bedside, and the clues that the strain is chronic.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism #POCUS",
-        "Sometimes you can see the clot itself.\nMore often, the advanced signs just back up what you already suspected.\n\nPart 2 of POCUS for PE: clot in transit, TR and pressures, PA flow, and the mimics.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism #POCUS",
-        "The big four get you most of the way.\nPart 2 is for the adjuncts, and the mimics that fool you.\n\nClot in transit, the 60/60 sign, and clues to chronic strain, after the bedside core in Part 1.\n\nBy Cooper Urban (MS4) and Jackie Gomberg MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PulmonaryEmbolism #POCUS"
-      ]
+      "time": "10:00 AM ET"
     },
     {
       "id": "2027-01-19|IG|Hyperkalemia",
