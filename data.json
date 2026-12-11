@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T12:04:53-05:00",
-  "dataAsOf": "Friday, December 11, 2026, 12:06 PM ET",
+  "generatedAt": "2026-12-11T12:52:18-05:00",
+  "dataAsOf": "Friday, December 11, 2026, 1:00 PM ET",
   "today": "2026-12-11",
   "igPaused": false,
   "posts": [
@@ -2360,32 +2360,6 @@
       "ratio": "800/1422"
     },
     {
-      "id": "2026-12-27|IG|Ep 223 Thyroid Storm",
-      "date": "2026-12-27",
-      "platform": "IG",
-      "title": "Ep 223 Thyroid Storm",
-      "format": "Reel",
-      "slotType": "CATCH-UP",
-      "author": "",
-      "postText": "PTU or iodine first?\nIn thyroid storm, the order you give the drugs matters.\nAnd for the fever, aspirin is the wrong answer.\n\nWatch for what separates storm from plain thyrotoxicosis, and the sequence that keeps you out of trouble.\n\n#TBT Core EM Ep 223 (2026)\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #ThyroidStorm #TBT",
-      "media": [
-        {
-          "label": "Video",
-          "href": "https://drive.google.com/file/d/17-wo-aGexR27f2K6vLaiLbgqh327cOcn/view"
-        }
-      ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Moved 2026-11-26 from Thu 2026-11-26 to Fri 2026-12-18 to follow the X remake (Mon 11-30 already has the Ep 218 SCAPE catch-up). 2026-11-29: media pointed to the full X 4:5 remake (Content Log row 54, 332.6 s), replacing the superseded 116 s v2 file. Aligned 2026-12-02 to match X: catch-up of an item already posted on X, moved from Fri 2026-12-18 to Sun 2026-12-27, an X-free day (Julian t445u).",
-      "posted": false,
-      "thumb": "asset:thyroid-x.jpg",
-      "ratio": "800/1422",
-      "time": "10:00 AM ET",
-      "captions": [
-        "PTU or iodine first?\nIn thyroid storm, the order you give the drugs matters.\nAnd for the fever, aspirin is the wrong answer.\n\nWatch for what separates storm from plain thyrotoxicosis, and the sequence that keeps you out of trouble.\n\n#TBT Core EM Ep 223 (2026)\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #ThyroidStorm #TBT",
-        "Thyroid storm is rare.\nThe order of the treatment is not optional.\n\nWatch for what separates storm from plain thyrotoxicosis, and the sequence that keeps you out of trouble.\n\n#TBT Core EM Ep 223 (2026)\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #ThyroidStorm #TBT",
-        "Too much thyroid hormone is a nuisance.\nThyroid storm is a resuscitation.\n\nWatch for the four-step treatment and why the order matters.\n\n#TBT Core EM Ep 223 (2026)\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #ThyroidStorm #TBT"
-      ]
-    },
-    {
       "id": "2026-11-27|IG|Ep 212 Angioedema",
       "date": "2026-11-27",
       "platform": "IG",
@@ -2444,32 +2418,6 @@
       "posted": true,
       "thumb": "asset:postrosc-ig.jpg",
       "ratio": "800/1422"
-    },
-    {
-      "id": "2027-01-03|IG|Ep 218 SCAPE",
-      "date": "2027-01-03",
-      "platform": "IG",
-      "title": "Ep 218 SCAPE",
-      "format": "Reel",
-      "slotType": "CATCH-UP",
-      "author": "",
-      "postText": "Wet lungs. Maybe a dry tank.\nIn SCAPE the problem is where the fluid went, not how much there is.\nSo why is the first reflex still a diuretic?\n\nWatch for how to unload the afterload first, and when diuretics actually belong.\n\n#TBT Core EM Ep 218 (2026) with Naz Sarpoulaki and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #SCAPE #TBT",
-      "media": [
-        {
-          "label": "Video",
-          "href": "https://drive.google.com/file/d/1nv_7FqmwoNE17ygH2pTR5PnzLx2fNtcm/view"
-        }
-      ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Moved 2026-11-30 from Mon 2026-11-30 to Wed 2026-12-30 because Julian posted the TXA CRASH-2 cards on Instagram today instead of this reel (t420u). Next free IG morning after 11/30; 12/25 (Christmas) left empty, matching the existing calendar gap. 2026-11-29: media pointed to the full X cut (Content Log row 48, 308.06 s), replacing the 1:58 IG reach cut. Aligned 2026-12-02 to match X: catch-up of an item already posted on X, moved from Wed 2026-12-30 to Sun 2027-01-03, an X-free day (Julian t445u).",
-      "posted": false,
-      "thumb": "asset:scape-ig.jpg",
-      "ratio": "800/1422",
-      "time": "10:00 AM ET",
-      "captions": [
-        "Wet lungs. Maybe a dry tank.\nIn SCAPE the problem is where the fluid went, not how much there is.\nSo why is the first reflex still a diuretic?\n\nWatch for how to unload the afterload first, and when diuretics actually belong.\n\n#TBT Core EM Ep 218 (2026) with Naz Sarpoulaki and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #SCAPE #TBT",
-        "The patient is drowning,\nbut the fluid didn't come from nowhere. It moved.\n\nWatch for how to unload the afterload first, and when diuretics belong.\n\n#TBT Core EM Ep 218 (2026) with Naz Sarpoulaki and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #SCAPE #TBT",
-        "SCAPE looks like a tube is coming.\nHigh-dose nitro often says otherwise.\n\nWatch for the fast fix for sympathetic crashing acute pulmonary edema.\n\n#TBT Core EM Ep 218 (2026) with Naz Sarpoulaki and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #SCAPE #TBT"
-      ]
     },
     {
       "id": "2026-12-01|IG|Point-of-Care Ultrasound for Suspected Pulmonary Embolism",
@@ -2551,32 +2499,6 @@
       "time": "10:00 AM ET"
     },
     {
-      "id": "2026-12-11|IG|Ep 226 Superwarfarin video",
-      "date": "2026-12-11",
-      "platform": "IG",
-      "title": "Ep 226 Superwarfarin video",
-      "format": "Reel",
-      "slotType": "CATCH-UP",
-      "author": "",
-      "postText": "The patient looks well. The INR is staggering.\nDo you wait for the confirmatory test? You shouldn't.\n\nWatch for how to catch superwarfarin before the bleeding is obvious, and why the treatment lasts months, not days.\n\nCore EM Ep 226 with Mac Josh Reandelar, DO and Avir Mitra, MD\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Toxicology",
-      "media": [
-        {
-          "label": "Video",
-          "href": "https://drive.google.com/file/d/1_9ZhsxlrlwQQW8UmenNnbkBW-Rjd1adn/view"
-        }
-      ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Moved back 2026-12-10 from Wed 2027-01-06 to Fri 2026-12-11 10:00 AM ET after Julian scrapped all Dying in the ED (Ep 26) videos, which had taken 12/11. X-posted video (10/3) linked 12/9 for IG catch-up; native 9:16, 57.7 s. Earlier: Aligned 2026-12-10 to match X: catch-up moved from Fri 2026-12-11 to Wed 2027-01-06, the next X-free day with no IG item, because Ep 26 X and its IG mirror took 12/11 (Ep 26 auto-reschedule).",
-      "posted": false,
-      "thumb": "asset:superwarfarin-video-ig.jpg",
-      "ratio": "800/1422",
-      "time": "10:00 AM ET",
-      "captions": [
-        "The patient looks well. The INR is staggering.\nDo you wait for the confirmatory test? You shouldn't.\n\nWatch for how to catch superwarfarin before the bleeding is obvious, and why the treatment lasts months, not days.\n\nCore EM Ep 226 with Mac Josh Reandelar, DO and Avir Mitra, MD\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Toxicology",
-        "Superwarfarin doesn't care about your usual vitamin K plan.\nIt outlasts it.\n\nWatch for how to catch superwarfarin and why the treatment lasts months.\n\nCore EM Ep 226 with Mac Josh Reandelar, DO and Avir Mitra, MD\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Toxicology",
-        "An INR that won't come down\nmight be a poisoning, not a pharmacy error.\n\nWatch for the clues to superwarfarin toxicity and the long road to reversal.\n\nCore EM Ep 226 with Mac Josh Reandelar, DO and Avir Mitra, MD\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Toxicology"
-      ]
-    },
-    {
       "id": "2026-12-02|IG|Hemoptysis",
       "date": "2026-12-02",
       "platform": "IG",
@@ -2616,119 +2538,6 @@
       "thumb": "asset:hemo-card1.jpg",
       "ratio": "800/999",
       "time": "tonight"
-    },
-    {
-      "id": "2026-12-13|IG|Ep 212 Angioedema",
-      "date": "2026-12-13",
-      "platform": "IG",
-      "title": "Ep 212 Angioedema",
-      "format": "Reel",
-      "slotType": "CATCH-UP",
-      "author": "",
-      "postText": "Swollen face. No hives. No itch.\nYour allergy reflexes may be aimed at the wrong pathway.\n\nWatch for how to tell histamine from bradykinin at the bedside, and the common home med that is a frequent trigger.\n\n#TBT Core EM Ep 212 (2025) with Dr. Maria Mulligan-Buckmiller and Dr. Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #Angioedema",
-      "media": [
-        {
-          "label": "Video",
-          "href": "https://drive.google.com/file/d/13wsH9ch2ambZct0TbjiSXg2kAn-WpU2t/view"
-        }
-      ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Swapped 2026-11-27 with Ep 26 Grand Rounds: Dying in the ED (feat. Ashley Shreves), which moved to Sat 2026-12-19 10:00 AM ET (Julian t353u). v2 preview-crop fix (all elements inside the 4:5 crop). Drive: https://drive.google.com/file/d/14782j7l6JzPR6Qee2AfG0k7Y6MAs-z_7/view. v1 kept: https://drive.google.com/file/d/1aBEGJeJzlPjprwKYP3YeeJoXA8mNs3Q0/view. 2026-11-29: media pointed to the full X 4:5 remake v3 (Content Log row 55, 328.97 s), replacing the IG 9:16 3-min cut v2. Caption left unchanged. Aligned 2026-12-02 to match X: catch-up of an item already posted on X, moved from Mon 2026-12-07 to Sun 2026-12-13, an X-free day (Julian t445u).",
-      "posted": false,
-      "thumb": "asset:ep212-ig.jpg",
-      "ratio": "800/1422",
-      "time": "10:00 AM ET",
-      "captions": [
-        "Swollen face. No hives. No itch.\nYour allergy reflexes may be aimed at the wrong pathway.\n\nWatch for how to tell histamine from bradykinin at the bedside, and the common home med that is a frequent trigger.\n\n#TBT Core EM Ep 212 (2025) with Dr. Maria Mulligan-Buckmiller and Dr. Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #Angioedema",
-        "Not every swollen face is an allergy.\nThe treatment depends on which pathway it is.\n\nWatch for how to tell histamine from bradykinin at the bedside.\n\n#TBT Core EM Ep 212 (2025) with Dr. Maria Mulligan-Buckmiller and Dr. Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #Angioedema",
-        "Epinephrine is the reflex for a swollen airway.\nSometimes the pathway calls for more.\n\nWatch for the difference between allergic and bradykinin angioedema.\n\n#TBT Core EM Ep 212 (2025) with Dr. Maria Mulligan-Buckmiller and Dr. Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #Angioedema"
-      ]
-    },
-    {
-      "id": "2026-12-16|IG|Bag & Guard wound irrigation cards",
-      "date": "2026-12-16",
-      "platform": "IG",
-      "title": "Bag & Guard wound irrigation cards",
-      "format": "carousel",
-      "slotType": "CATCH-UP",
-      "author": "",
-      "postText": "The best irrigation device in your ED might already be on the shelf.\nNo syringe refills. Less splash. One hand.\n\nSwipe for Dr. Milos Tomovic's step-by-step build.\n\nFull post at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WoundCare",
-      "media": [
-        {
-          "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1-F9Un-n-BNcbcGbiWAs4UpA5LU2yMlZw/view"
-        },
-        {
-          "label": "Card 1",
-          "href": "https://drive.google.com/file/d/1RY4h7rf1n1i4_zaU6IUsG0ehG3uPj0N8/view",
-          "file": "media/bag-and-guard/card1.jpg"
-        },
-        {
-          "label": "Card 2",
-          "href": "https://drive.google.com/file/d/14ux-p-JGRF_rBXOqc7-57d4_hvQmGBqJ/view",
-          "file": "media/bag-and-guard/card2.jpg"
-        },
-        {
-          "label": "Card 3",
-          "href": "https://drive.google.com/file/d/1zIC8yHouYCNGhAXsuSVDRqodicVHp6aX/view",
-          "file": "media/bag-and-guard/card3.jpg"
-        }
-      ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: catch-up of an item already posted on X, moved from Tue 2026-12-08 to Wed 2026-12-16, an X-free day (Julian t445u).",
-      "posted": false,
-      "thumb": "asset:bag-cards.jpg",
-      "ratio": "800/800",
-      "time": "10:00 AM ET",
-      "captions": [
-        "The best irrigation device in your ED might already be on the shelf.\nNo syringe refills. Less splash. One hand.\n\nSwipe for Dr. Milos Tomovic's step-by-step build.\n\nFull post at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WoundCare",
-        "Wound irrigation doesn't need a new gadget.\nIt needs a better setup.\n\nSwipe for the step-by-step Bag & Guard build.\n\nFull post at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WoundCare",
-        "The splash guard in your supply room\nis better than you think.\n\nSwipe for how to turn a saline bag into one-handed irrigation.\n\nFull post at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WoundCare"
-      ]
-    },
-    {
-      "id": "2026-12-18|IG|Superwarfarin 4-card set",
-      "date": "2026-12-18",
-      "platform": "IG",
-      "title": "Superwarfarin 4-card set",
-      "format": "carousel",
-      "slotType": "CATCH-UP",
-      "author": "",
-      "postText": "Rat poison, a staggering INR, and a patient who looks fine.\nA few days of vitamin K won't cover this one.\n\nSwipe for how to recognize it, how to reverse it, and who to call first.\n\nCore EM Ep 226 with Mac Josh Reandelar, DO and Avir Mitra, MD\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Toxicology",
-      "media": [
-        {
-          "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/13vAZlByWg8lf_TpAhDx8MWgWMF7BYSdW/view"
-        },
-        {
-          "label": "Card 1",
-          "href": "https://drive.google.com/file/d/1-9ulvQsrM7oOzjYgeQDZHospi93HFB8V/view",
-          "file": "media/superwarfarin/card1.jpg"
-        },
-        {
-          "label": "Card 2",
-          "href": "https://drive.google.com/file/d/1dcRnwmCfVEVfBMytb1Q5gfy6a8nNVScc/view",
-          "file": "media/superwarfarin/card2.jpg"
-        },
-        {
-          "label": "Card 3",
-          "href": "https://drive.google.com/file/d/1W9MFBMCqdJjlHbL3Z20jMO6bDJkgE7_M/view",
-          "file": "media/superwarfarin/card3.jpg"
-        },
-        {
-          "label": "Card 4",
-          "href": "https://drive.google.com/file/d/1YCY-BDmW7J-LwvBkzMa9lx7icAsG0G1V/view",
-          "file": "media/superwarfarin/card4.jpg"
-        }
-      ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: catch-up of an item already posted on X, moved from Wed 2026-12-09 to Fri 2026-12-18, an X-free day (Julian t445u).",
-      "posted": false,
-      "thumb": "asset:superwarfarin-card1.jpg",
-      "ratio": "800/800",
-      "time": "10:00 AM ET",
-      "captions": [
-        "Rat poison, a staggering INR, and a patient who looks fine.\nA few days of vitamin K won't cover this one.\n\nSwipe for how to recognize it, how to reverse it, and who to call first.\n\nCore EM Ep 226 with Mac Josh Reandelar, DO and Avir Mitra, MD\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Toxicology",
-        "Some anticoagulants last days.\nSuperwarfarins last months.\n\nSwipe for how to recognize it, how to reverse it, and who to call first.\n\nCore EM Ep 226 with Mac Josh Reandelar, DO and Avir Mitra, MD\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Toxicology",
-        "A huge INR in a patient who looks fine\ndeserves a question about poison.\n\nSwipe for the cards on superwarfarin recognition and reversal.\n\nCore EM Ep 226 with Mac Josh Reandelar, DO and Avir Mitra, MD\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Toxicology"
-      ]
     },
     {
       "id": "2026-12-14|IG|Ep 204 Necrotizing Fasciitis",
@@ -2775,32 +2584,6 @@
         "A sick kid in the trauma bay shrinks the room.\nThe resuscitation doesn't have to shrink with it.\n\nWatch for the simple approach that keeps a pediatric trauma from feeling foreign.\n\n#TBT Core EM Ep 149 (2018) with Dr. Frosso Adamakos\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PedsTrauma",
         "Pediatric trauma is rare enough to rattle you.\nIt is also more familiar than it looks.\n\nWatch for why the adult playbook carries over more than you think.\n\n#TBT Core EM Ep 149 (2018) with Dr. Frosso Adamakos\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PedsTrauma",
         "The smallest patient in the trauma bay\noften gets the biggest case of nerves from the team.\n\nWatch for how to stay cool and run it like any other resuscitation.\n\n#TBT Core EM Ep 149 (2018) with Dr. Frosso Adamakos\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PedsTrauma"
-      ]
-    },
-    {
-      "id": "2026-12-20|IG|Ep 229 Iron Poisoning #TBT",
-      "date": "2026-12-20",
-      "platform": "IG",
-      "title": "Ep 229 Iron Poisoning #TBT",
-      "format": "Reel",
-      "slotType": "CATCH-UP",
-      "author": "",
-      "postText": "The vomiting stopped. They look better.\nThat is exactly when iron gets dangerous.\n\nWatch for the dose math that actually matters, and why you stop waiting on the serum level when they're in shock.\n\n#TBT Core EM Ep 229 (2026) with Dr. Brian Chastain and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #IronPoisoning",
-      "media": [
-        {
-          "label": "Video",
-          "href": "https://drive.google.com/file/d/1evddY-yAneUOzYDMG1CKg4pD1_Pq0fYQ/view"
-        }
-      ],
-      "sheetStatus": "READY. Moved 2026-11-30 from Tue 2026-12-01 to Sat 2026-12-12 so the POCUS for PE cards could take the 12/1 IG mirror slot (Julian t418u). This was the slot vacated by those cards. 2026-11-29: media pointed to the full X cut (Content Log row 40, 188.83 s), replacing the 1:53 IG reach cut. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: catch-up of an item already posted on X, moved from Sat 2026-12-12 to Sun 2026-12-20, an X-free day (Julian t445u).",
-      "posted": false,
-      "thumb": "asset:iron-ig.jpg",
-      "ratio": "800/1422",
-      "time": "10:00 AM ET",
-      "captions": [
-        "The vomiting stopped. They look better.\nThat is exactly when iron gets dangerous.\n\nWatch for the dose math that actually matters, and why you stop waiting on the serum level when they're in shock.\n\n#TBT Core EM Ep 229 (2026) with Dr. Brian Chastain and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #IronPoisoning",
-        "Iron overdose has a deceptive quiet phase.\nDon't let it fool you.\n\nWatch for the stages, the dose math, and when to start deferoxamine.\n\n#TBT Core EM Ep 229 (2026) with Dr. Brian Chastain and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #IronPoisoning",
-        "A bottle of iron pills in the house\ncan be one of the most dangerous ingestions in a child.\n\nWatch for the stages of iron toxicity and how to treat them.\n\n#TBT Core EM Ep 229 (2026) with Dr. Brian Chastain and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #IronPoisoning"
       ]
     },
     {
@@ -4203,32 +3986,6 @@
         "One shock is a rough day.\nRecurrent VT is a storm.\n\nWatch for how to care for the very irritable heart.\n\n#TBT Core EM Ep 190 (2023) with Dr. Reed Colling and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #Cardiology",
         "Electrical storm is one of the scariest things\nyou'll see on a monitor.\n\nWatch for the approach to VT storm in the ED.\n\n#TBT Core EM Ep 190 (2023) with Dr. Reed Colling and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #Cardiology",
         "When the defibrillator keeps firing,\nthe plan has to change.\n\nWatch for managing electrical storm and calming the heart.\n\n#TBT Core EM Ep 190 (2023) with Dr. Reed Colling and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #Cardiology"
-      ]
-    },
-    {
-      "id": "2026-12-30|IG|EKG 13176 LVAD VT",
-      "date": "2026-12-30",
-      "platform": "IG",
-      "title": "EKG 13176 LVAD VT",
-      "format": "Reel",
-      "slotType": "EKG series",
-      "author": "",
-      "postText": "Wide-complex tachycardia at 231, and the patient only feels vaguely off.\nWith an LVAD, tolerating it doesn't mean it isn't VT.\n\nWatch for where the pads go, what you never disconnect, and what finally broke the rhythm.\n\nCase and EKG from Jonathan Kobles, MD\nFull case at coreem.net/ekgs/13176 (link in bio)\n#FOAMed #EmergencyMedicine #MedEd",
-      "media": [
-        {
-          "label": "Video",
-          "href": "https://drive.google.com/file/d/1DHL_wIQa5FvaBdT2Mx_DJWZbZqYRHQes/view"
-        }
-      ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. EKG series pilot. Slotted 2026-11-27 in the next open ~10 AM IG day after Ep 212 (Sat 12-19). v3 (2026-11-28): paced one-line-at-a-time teaching text and infographics, 2:58, Drive https://drive.google.com/file/d/1OxwjLBHdqtttrjflq_jxqEsyWuRA4ob8/view (Content Log row 57). v2 kept: https://drive.google.com/file/d/1eKHXNdA3Z55jBVa7e-MXjwzHP77tYcpU/view (id 1eKHXNdA3Z55jBVa7e-MXjwzHP77tYcpU). v1 kept: https://drive.google.com/file/d/196srHE24S4kOfQOosqfe2Mb_9tYQkKMK/view. The X 9:16 v3 cut (3:40) was posted on X Sat 11/28 10:00 AM ET. 2026-11-29: media pointed to the full X 9:16 v3 cut (Content Log row 60, 220.7 s / 3:40.7), replacing the IG v3 cut. Instagram now uses the same file already posted on X. Aligned 2026-12-02 to match X: catch-up of an item already posted on X, moved from Sun 2026-12-20 to Wed 2026-12-30, an X-free day (Julian t445u).",
-      "posted": false,
-      "thumb": "asset:ekg13176-ig.jpg",
-      "ratio": "800/1422",
-      "time": "10:00 AM ET",
-      "captions": [
-        "Wide-complex tachycardia at 231, and the patient only feels vaguely off.\nWith an LVAD, tolerating it doesn't mean it isn't VT.\n\nWatch for where the pads go, what you never disconnect, and what finally broke the rhythm.\n\nCase and EKG from Jonathan Kobles, MD\nFull case at coreem.net/ekgs/13176 (link in bio)\n#FOAMed #EmergencyMedicine #MedEd",
-        "A patient with an LVAD can look okay in VT.\nThat doesn't make it okay.\n\nWatch for where the pads go, what you never disconnect, and what broke the rhythm.\n\nCase and EKG from Jonathan Kobles, MD\nFull case at coreem.net/ekgs/13176 (link in bio)\n#FOAMed #EmergencyMedicine #MedEd",
-        "The usual rules of unstable VT\nbend when the patient has an LVAD.\n\nWatch for the EKG and the bedside steps for VT with an LVAD.\n\nCase and EKG from Jonathan Kobles, MD\nFull case at coreem.net/ekgs/13176 (link in bio)\n#FOAMed #EmergencyMedicine #MedEd"
       ]
     },
     {
