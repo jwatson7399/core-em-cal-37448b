@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T12:52:18-05:00",
-  "dataAsOf": "Friday, December 11, 2026, 1:00 PM ET",
+  "generatedAt": "2026-12-11T20:54:47-05:00",
+  "dataAsOf": "Friday, December 11, 2026, 9:05 PM ET",
   "today": "2026-12-11",
   "igPaused": false,
   "posts": [
@@ -2175,7 +2175,7 @@
       "format": "carousel",
       "slotType": "X",
       "author": "Naillid Felipe, MD",
-      "postText": "Your ICU is full and your DKA patient is not that sick.\nIn selected mild to moderate DKA, subcutaneous insulin shortened ED stays with similar safety.\n\nSwipe for eligibility, the protocol, and the caveats.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
+      "postText": "Does every DKA patient need an ICU?\nIn one academic center, selected mild-to-moderate DKA patients got subcutaneous lispro on an observation unit. ED stays were shorter, with no safety difference by rescue dextrose.\n\nSwipe for who qualifies, the glucose-check schedule, and the limits.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
       "media": [
         {
           "label": "post_ready folder (1080x1350, post from these)",
@@ -2183,34 +2183,34 @@
         },
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1aKNDip5JWQlyPXTXOEjzpJMzgokG23_7/view"
+          "href": "https://drive.google.com/file/d/1hh2qQMxya5kHptR28Ds0GZYGL3-ScLRC/view"
         },
         {
           "label": "Card 1",
-          "href": "https://drive.google.com/file/d/1vqt0S_RbD6LIXSlgriMd_pOTNWkIc19C/view"
+          "href": "https://drive.google.com/file/d/1PrnSxDWR1X4J_wu5Y1NP_EbreVrdHLae/view"
         },
         {
           "label": "Card 2",
-          "href": "https://drive.google.com/file/d/1NzBU0M_8SI1Xcwvl1pkCbs2VqAMjtSsb/view"
+          "href": "https://drive.google.com/file/d/1in4LJLpgT4zLAQKYbyY_PQWwkL_CAd1R/view"
         },
         {
           "label": "Card 3",
-          "href": "https://drive.google.com/file/d/15bhTbbZR_PemrFCpSVSRW3r2QqLBGLjZ/view"
+          "href": "https://drive.google.com/file/d/1hebnWkgv5h4_8PZOmXe3g2HSqYp44sdv/view"
         },
         {
           "label": "Card 4",
-          "href": "https://drive.google.com/file/d/1sEt7e2IlH_Ob7FUscNSZxtn1bzcgyiuW/view"
+          "href": "https://drive.google.com/file/d/1aellk1kmSDir3ZyfkXUun7U7DB5k9fUs/view"
         }
       ],
       "sheetStatus": "READY",
       "posted": false,
       "thumb": "asset:squid-card1.jpg",
-      "ratio": "1120/1400",
+      "ratio": "1122/1402",
       "time": "8:00 AM ET",
       "captions": [
-        "Your ICU is full and your DKA patient is not that sick.\nIn selected mild to moderate DKA, subcutaneous insulin shortened ED stays with similar safety.\n\nSwipe for eligibility, the protocol, and the caveats.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
-        "The insulin drip is the DKA default.\nThis protocol asked whether every mild case needs one.\n\nSwipe for the criteria, the glucose-guided lispro table, and what the study did not prove.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
-        "Mild DKA, a full ED, and no ICU bed.\nOne academic center sent selected patients to an observation unit on subcutaneous lispro.\n\nSwipe for the protocol, the exclusions, and the results.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine"
+        "Does every DKA patient need an ICU?\nIn one academic center, selected mild-to-moderate DKA patients got subcutaneous lispro on an observation unit. ED stays were shorter, with no safety difference by rescue dextrose.\n\nSwipe for who qualifies, the glucose-check schedule, and the limits.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
+        "Mild DKA does not always mean an ICU bed.\nThe SQuID protocol used subcutaneous lispro with point-of-care glucose every 2 hours on an inpatient observation unit.\n\nSwipe for the eligibility criteria, the protocol, and what the study showed.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
+        "Shorter ED stays, and no safety difference by rescue dextrose.\nThat was the SQuID result in 177 patients with mild-to-moderate DKA at a single center.\n\nSwipe for the study, who qualified, and the caveats.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine"
       ]
     },
     {
@@ -2221,7 +2221,7 @@
       "format": "carousel",
       "slotType": "X",
       "author": "Naillid Felipe, MD, Justin Rice, MD",
-      "postText": "\"Spinning or lightheaded?\" is the wrong question.\nGRACE-3 says ask about timing and triggers instead.\n\nSwipe for the three syndromes, when HINTS applies, and the limits of CT.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nhttps://coreem.net/journal-reviews/grace-3-guidelines/\n#FOAMed #EmergencyMedicine",
+      "postText": "CT misses most strokes in dizzy patients.\nGRACE-3 cites head CT as about 10% sensitive for stroke, versus up to 95% for MRI.\n\nSwipe for the three dizziness syndromes, when HINTS applies, and the workup for episodic dizziness.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nhttps://coreem.net/journal-reviews/grace-3-guidelines/\n#FOAMed #EmergencyMedicine",
       "media": [
         {
           "label": "post_ready folder (1080x1350, post from these)",
@@ -2229,34 +2229,34 @@
         },
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1R8IDWE9nk8ofC9H03_IeGd0oAnzTabfE/view"
+          "href": "https://drive.google.com/file/d/12Zeiztpa_2r1CqG6TRpUn3D_PCPWbdyS/view"
         },
         {
           "label": "Card 1",
-          "href": "https://drive.google.com/file/d/1ro2PnTq-BLQBRopDsdF0F_U7rYn8e9h1/view"
+          "href": "https://drive.google.com/file/d/1pCQDYcaDBPQUe4NbUPFuYcBzOVs35Qc7/view"
         },
         {
           "label": "Card 2",
-          "href": "https://drive.google.com/file/d/1HSL9FIE_IzMirRi3nzdD_RRDJbyqEqzf/view"
+          "href": "https://drive.google.com/file/d/1NRHBwnddaRJwWQbh02kcXYFr_rXJft2J/view"
         },
         {
           "label": "Card 3",
-          "href": "https://drive.google.com/file/d/1_DEwpJtOpxTphz1x14q9pmNBFykyzK6U/view"
+          "href": "https://drive.google.com/file/d/1rjTwm0S2kfS2HwMyjPqcJzCw6-EwW7wx/view"
         },
         {
           "label": "Card 4",
-          "href": "https://drive.google.com/file/d/18NDuyio4kUUo9P3Jdmjd21YRPumxsgEV/view"
+          "href": "https://drive.google.com/file/d/1AoTdUHWVF_ihlRiDj428e_l761y1899v/view"
         }
       ],
       "sheetStatus": "READY",
       "posted": false,
       "thumb": "asset:dizziness-card1.jpg",
-      "ratio": "1120/1400",
+      "ratio": "1122/1402",
       "time": "8:00 AM ET",
       "captions": [
-        "\"Spinning or lightheaded?\" is the wrong question.\nGRACE-3 says ask about timing and triggers instead.\n\nSwipe for the three syndromes, when HINTS applies, and the limits of CT.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nhttps://coreem.net/journal-reviews/grace-3-guidelines/\n#FOAMed #EmergencyMedicine",
-        "Head CT for dizziness is about 10% sensitive for posterior stroke.\nMRI is up to 95%.\n\nSwipe for how GRACE-3 sorts dizziness and where imaging fits.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nhttps://coreem.net/journal-reviews/grace-3-guidelines/\n#FOAMed #EmergencyMedicine",
-        "Dizzy patient, normal head CT, feeling reassured?\nGRACE-3 has notes.\n\nSwipe for AVS, s-EVS, t-EVS, and the Epley for BPPV.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nhttps://coreem.net/journal-reviews/grace-3-guidelines/\n#FOAMed #EmergencyMedicine"
+        "CT misses most strokes in dizzy patients.\nGRACE-3 cites head CT as about 10% sensitive for stroke, versus up to 95% for MRI.\n\nSwipe for the three dizziness syndromes, when HINTS applies, and the workup for episodic dizziness.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nhttps://coreem.net/journal-reviews/grace-3-guidelines/\n#FOAMed #EmergencyMedicine",
+        "Dizzy patient, normal head CT? Do not feel reassured.\nHINTS only applies when nystagmus is present and the clinician is trained to use it.\n\nSwipe for AVS, s-EVS, and t-EVS.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nhttps://coreem.net/journal-reviews/grace-3-guidelines/\n#FOAMed #EmergencyMedicine",
+        "\"Spinning or lightheaded?\" is a poor question.\nGRACE-3 asks when the dizziness happens and what triggers it, then sorts patients into AVS, s-EVS, or t-EVS.\n\nSwipe for the workup for each, including Dix-Hallpike and the Epley maneuver.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nhttps://coreem.net/journal-reviews/grace-3-guidelines/\n#FOAMed #EmergencyMedicine"
       ]
     },
     {
@@ -4500,7 +4500,7 @@
       "format": "carousel",
       "slotType": "MIRROR X",
       "author": "",
-      "postText": "Your ICU is full and your DKA patient is not that sick.\nIn selected mild to moderate DKA, subcutaneous insulin shortened ED stays with similar safety.\n\nSwipe for eligibility, the protocol, and the caveats.\n\nBy Naillid Felipe, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #DKA",
+      "postText": "Does every DKA patient need an ICU?\nIn one academic center, selected mild-to-moderate DKA patients got subcutaneous lispro on an observation unit. ED stays were shorter, with no safety difference by rescue dextrose.\n\nSwipe for who qualifies, the glucose-check schedule, and the limits.\n\nBy Naillid Felipe, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #DKA",
       "media": [
         {
           "label": "post_ready folder (1080x1350, post from these)",
@@ -4508,34 +4508,34 @@
         },
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1aKNDip5JWQlyPXTXOEjzpJMzgokG23_7/view"
+          "href": "https://drive.google.com/file/d/1hh2qQMxya5kHptR28Ds0GZYGL3-ScLRC/view"
         },
         {
           "label": "Card 1",
-          "href": "https://drive.google.com/file/d/1vqt0S_RbD6LIXSlgriMd_pOTNWkIc19C/view"
+          "href": "https://drive.google.com/file/d/1PrnSxDWR1X4J_wu5Y1NP_EbreVrdHLae/view"
         },
         {
           "label": "Card 2",
-          "href": "https://drive.google.com/file/d/1NzBU0M_8SI1Xcwvl1pkCbs2VqAMjtSsb/view"
+          "href": "https://drive.google.com/file/d/1in4LJLpgT4zLAQKYbyY_PQWwkL_CAd1R/view"
         },
         {
           "label": "Card 3",
-          "href": "https://drive.google.com/file/d/15bhTbbZR_PemrFCpSVSRW3r2QqLBGLjZ/view"
+          "href": "https://drive.google.com/file/d/1hebnWkgv5h4_8PZOmXe3g2HSqYp44sdv/view"
         },
         {
           "label": "Card 4",
-          "href": "https://drive.google.com/file/d/1sEt7e2IlH_Ob7FUscNSZxtn1bzcgyiuW/view"
+          "href": "https://drive.google.com/file/d/1aellk1kmSDir3ZyfkXUun7U7DB5k9fUs/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. post_ready folder first in media: https://drive.google.com/drive/folders/1WcvYcDn2rlQc9Db5NmPYGsFltx444QlC. Revival of https://x.com/Core_EM/status/1684942752302198784. Claude-audited PASS (Julian 2026-12-09). Drive folder: https://drive.google.com/drive/folders/1YmnH794cxfJzXvefA4xmU7FGXvCbGVio.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. post_ready folder first in media: https://drive.google.com/drive/folders/1WcvYcDn2rlQc9Db5NmPYGsFltx444QlC. Final 4-card set 2026-12-11 (hook \"Does every DKA patient need an ICU?\", Claude Opus 5.5 Medium audit PASS, per Julian 2026-12-11; replaces the 2026-12-09 set, old files in archive_old: https://drive.google.com/drive/folders/1JdaRaeHGLI5nVNoAt48kqHXWgMGkICTk). Drive folder: https://drive.google.com/drive/folders/1YmnH794cxfJzXvefA4xmU7FGXvCbGVio.",
       "posted": false,
       "thumb": "asset:squid-card1.jpg",
-      "ratio": "1120/1400",
+      "ratio": "1122/1402",
       "time": "10:00 AM ET",
       "captions": [
-        "Your ICU is full and your DKA patient is not that sick.\nIn selected mild to moderate DKA, subcutaneous insulin shortened ED stays with similar safety.\n\nSwipe for eligibility, the protocol, and the caveats.\n\nBy Naillid Felipe, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #DKA",
-        "The insulin drip is the DKA default.\nThis protocol asked whether every mild case needs one.\n\nSwipe for the criteria, the glucose-guided lispro table, and what the study did not prove.\n\nBy Naillid Felipe, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #DKA",
-        "Mild DKA, a full ED, and no ICU bed.\nOne academic center sent selected patients to an observation unit on subcutaneous lispro.\n\nSwipe for the protocol, the exclusions, and the results.\n\nBy Naillid Felipe, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #DKA"
+        "Does every DKA patient need an ICU?\nIn one academic center, selected mild-to-moderate DKA patients got subcutaneous lispro on an observation unit. ED stays were shorter, with no safety difference by rescue dextrose.\n\nSwipe for who qualifies, the glucose-check schedule, and the limits.\n\nBy Naillid Felipe, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #DKA",
+        "Mild DKA does not always mean an ICU bed.\nThe SQuID protocol used subcutaneous lispro with point-of-care glucose every 2 hours on an inpatient observation unit.\n\nSwipe for the eligibility criteria, the protocol, and what the study showed.\n\nBy Naillid Felipe, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #DKA",
+        "Shorter ED stays, and no safety difference by rescue dextrose.\nThat was the SQuID result in 177 patients with mild-to-moderate DKA at a single center.\n\nSwipe for the study, who qualified, and the caveats.\n\nBy Naillid Felipe, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #DKA"
       ]
     },
     {
@@ -4546,7 +4546,7 @@
       "format": "carousel",
       "slotType": "MIRROR X",
       "author": "",
-      "postText": "\"Spinning or lightheaded?\" is the wrong question.\nGRACE-3 says ask about timing and triggers instead.\n\nSwipe for the three syndromes, when HINTS applies, and the limits of CT.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Dizziness #Stroke",
+      "postText": "CT misses most strokes in dizzy patients.\nGRACE-3 cites head CT as about 10% sensitive for stroke, versus up to 95% for MRI.\n\nSwipe for the three dizziness syndromes, when HINTS applies, and the workup for episodic dizziness.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Dizziness #Stroke",
       "media": [
         {
           "label": "post_ready folder (1080x1350, post from these)",
@@ -4554,34 +4554,34 @@
         },
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1R8IDWE9nk8ofC9H03_IeGd0oAnzTabfE/view"
+          "href": "https://drive.google.com/file/d/12Zeiztpa_2r1CqG6TRpUn3D_PCPWbdyS/view"
         },
         {
           "label": "Card 1",
-          "href": "https://drive.google.com/file/d/1ro2PnTq-BLQBRopDsdF0F_U7rYn8e9h1/view"
+          "href": "https://drive.google.com/file/d/1pCQDYcaDBPQUe4NbUPFuYcBzOVs35Qc7/view"
         },
         {
           "label": "Card 2",
-          "href": "https://drive.google.com/file/d/1HSL9FIE_IzMirRi3nzdD_RRDJbyqEqzf/view"
+          "href": "https://drive.google.com/file/d/1NRHBwnddaRJwWQbh02kcXYFr_rXJft2J/view"
         },
         {
           "label": "Card 3",
-          "href": "https://drive.google.com/file/d/1_DEwpJtOpxTphz1x14q9pmNBFykyzK6U/view"
+          "href": "https://drive.google.com/file/d/1rjTwm0S2kfS2HwMyjPqcJzCw6-EwW7wx/view"
         },
         {
           "label": "Card 4",
-          "href": "https://drive.google.com/file/d/18NDuyio4kUUo9P3Jdmjd21YRPumxsgEV/view"
+          "href": "https://drive.google.com/file/d/1AoTdUHWVF_ihlRiDj428e_l761y1899v/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. post_ready folder first in media: https://drive.google.com/drive/folders/1UiXO23F6DXwOdM9FYLOa_MfwbutVVVC9. Revival of https://x.com/Core_EM/status/1717197639630848100. Claude-audited PASS (Julian 2026-12-09). Drive folder: https://drive.google.com/drive/folders/1fPOr5Ol8RbhV4gODCUVl1hDexJfs1xQz.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. post_ready folder first in media: https://drive.google.com/drive/folders/1UiXO23F6DXwOdM9FYLOa_MfwbutVVVC9. Final 4-card set 2026-12-11 (hook \"CT misses most strokes in dizzy patients\", Claude Opus 5.5 Medium audit PASS, per Julian 2026-12-11; replaces the 2026-12-09 set, old files in archive_old: https://drive.google.com/drive/folders/1eFIMBXCYZhqUPu45dyBR0yvXakCAHF8D). Drive folder: https://drive.google.com/drive/folders/1fPOr5Ol8RbhV4gODCUVl1hDexJfs1xQz.",
       "posted": false,
       "thumb": "asset:dizziness-card1.jpg",
-      "ratio": "1120/1400",
+      "ratio": "1122/1402",
       "time": "10:00 AM ET",
       "captions": [
-        "\"Spinning or lightheaded?\" is the wrong question.\nGRACE-3 says ask about timing and triggers instead.\n\nSwipe for the three syndromes, when HINTS applies, and the limits of CT.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Dizziness #Stroke",
-        "Head CT for dizziness is about 10% sensitive for posterior stroke.\nMRI is up to 95%.\n\nSwipe for how GRACE-3 sorts dizziness and where imaging fits.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Dizziness #Stroke",
-        "Dizzy patient, normal head CT, feeling reassured?\nGRACE-3 has notes.\n\nSwipe for AVS, s-EVS, t-EVS, and the Epley for BPPV.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Dizziness #Stroke"
+        "CT misses most strokes in dizzy patients.\nGRACE-3 cites head CT as about 10% sensitive for stroke, versus up to 95% for MRI.\n\nSwipe for the three dizziness syndromes, when HINTS applies, and the workup for episodic dizziness.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Dizziness #Stroke",
+        "Dizzy patient, normal head CT? Do not feel reassured.\nHINTS only applies when nystagmus is present and the clinician is trained to use it.\n\nSwipe for AVS, s-EVS, and t-EVS.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Dizziness #Stroke",
+        "\"Spinning or lightheaded?\" is a poor question.\nGRACE-3 asks when the dizziness happens and what triggers it, then sorts patients into AVS, s-EVS, or t-EVS.\n\nSwipe for the workup for each, including Dix-Hallpike and the Epley maneuver.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Dizziness #Stroke"
       ]
     }
   ],
