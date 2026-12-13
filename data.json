@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T08:36:09-05:00",
+  "generatedAt": "2026-12-13T12:17:54-05:00",
   "dataAsOf": "Sunday, December 13, 2026, 8:40 AM ET",
   "today": "2026-12-13",
   "igPaused": false,
@@ -6332,6 +6332,29 @@
       "notes": [
         "Fact check: esmolol is beta-1 selective and short-acting (half-life about 9 minutes), widely recommended as the titratable option in thyroid storm with reactive airways or HF. Thyrotoxic cardiomyopathy with low output can collapse even with esmolol, hence the caution line.",
         "His use of 'Jod-Basedow' is loose (the term strictly means iodine-induced hyperthyroidism); the draft doesn't endorse or correct it."
+      ]
+    },
+    {
+      "id": "x-reply-2026-12-13-jaw-dislocation-drgeorgedavis-imaging",
+      "status": "pending",
+      "platform": "X",
+      "account": "@Core_EM",
+      "authorHandle": "@drgeorgedavis",
+      "authorName": "George Davis, MD",
+      "authorVerified": true,
+      "replyText": "@Core_EM Love this one. The \"nontraumatic\" part of that series matters. Chewing or yawning, no blow to the face, I'll reach for the syringe first. Got hit or fell? I want imaging before anyone reduces anything. Do you image first-time dislocations or go straight to reduction?",
+      "replyUrl": "https://x.com/drgeorgedavis/status/2132120994051494339",
+      "parent": {
+        "title": "Anterior Jaw Dislocations card set",
+        "url": "https://x.com/Core_EM/status/2131915157768897018",
+        "postedAt": "2026-12-12T19:52:37-05:00",
+        "postId": "2026-12-12|X|Anterior Jaw Dislocations"
+      },
+      "why": "Verified physician asking a direct clinical question (image first-time dislocations or reduce?) on our top post this week (about 7k impressions)",
+      "draftText": "Agree, mechanism drives it. Atraumatic with a classic yawn or chew story and an exam that fits, I go straight to reduction, even a first episode. Any trauma, atypical exam, or a failed attempt gets imaging first to rule out a condylar fracture.",
+      "createdAt": "2026-12-13T12:20:00-05:00",
+      "notes": [
+        "Practice varies: some clinicians and older references still image every first-time dislocation. Imaging is not routinely required for atraumatic, classic-mechanism presentations with a consistent exam; trauma, atypical findings, or failed reduction warrant imaging to exclude fracture. Worth confirming this matches the article's guidance before posting."
       ]
     }
   ]
