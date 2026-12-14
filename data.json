@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T07:32:36-05:00",
-  "dataAsOf": "Sunday, December 13, 2026, 8:40 AM ET",
+  "generatedAt": "2026-12-14T08:37:18-05:00",
+  "dataAsOf": "Monday, December 14, 2026, 8:37 AM ET",
   "today": "2026-12-14",
   "igPaused": false,
   "posts": [
@@ -97,17 +97,22 @@
       "format": "video",
       "slotType": "X",
       "author": "",
-      "postText": "",
-      "media": [],
+      "postText": "Pain out of proportion to the exam?\nThink necrotizing fasciitis until surgery says otherwise.\n\nRed flags: rapid spread, bullae, systemic toxicity.\nLRINEC and CT can help, but they don't rule it out.\nEarly surgical exploration and broad antibiotics, MRSA coverage included.\n\n#TBT Core EM Ep 204 (2025) with Dr. Aurnee Rahman\nhttps://coreem.net/podcast/episode-204-necrotizing-fasciitis/\n#FOAMed",
+      "media": [
+        {
+          "label": "Video",
+          "href": "https://drive.google.com/file/d/1HhQgDu3REDclesY3CaEf6M4fGnkcwKd0/view"
+        }
+      ],
       "sheetStatus": "QUEUED",
       "posted": false,
       "thumb": "asset:ep204-x.jpg",
       "ratio": "800/1422",
       "time": "8:00 AM ET",
       "captions": [
+        "Pain out of proportion to the exam?\nThink necrotizing fasciitis until surgery says otherwise.\n\nRed flags: rapid spread, bullae, systemic toxicity.\nLRINEC and CT can help, but they don't rule it out.\nEarly surgical exploration and broad antibiotics, MRSA coverage included.\n\n#TBT Core EM Ep 204 (2025) with Dr. Aurnee Rahman\nhttps://coreem.net/podcast/episode-204-necrotizing-fasciitis/\n#FOAMed",
         "Necrotizing fasciitis rarely looks as bad as it is.\nThat's exactly the problem.\n\nWatch for the clues that should make you call the surgeon early.\n\n#TBT Core EM Ep 204 (2025) with Dr. Aurnee Rahman\nhttps://coreem.net/podcast/episode-204-necrotizing-fasciitis/\n#FOAMed",
-        "The skin looks fine.\nThe pain says otherwise. Believe the pain.\n\nWatch for how to catch necrotizing fasciitis before the skin gives it away.\n\n#TBT Core EM Ep 204 (2025) with Dr. Aurnee Rahman\nhttps://coreem.net/podcast/episode-204-necrotizing-fasciitis/\n#FOAMed",
-        "Necrotizing fasciitis is a surgical disease\nthat often shows up dressed as cellulitis.\n\nWatch for recognition, the role of imaging, and why the OR can't wait.\n\n#TBT Core EM Ep 204 (2025) with Dr. Aurnee Rahman\nhttps://coreem.net/podcast/episode-204-necrotizing-fasciitis/\n#FOAMed"
+        "The skin looks fine.\nThe pain says otherwise. Believe the pain.\n\nWatch for how to catch necrotizing fasciitis before the skin gives it away.\n\n#TBT Core EM Ep 204 (2025) with Dr. Aurnee Rahman\nhttps://coreem.net/podcast/episode-204-necrotizing-fasciitis/\n#FOAMed"
       ]
     },
     {
@@ -2542,7 +2547,7 @@
       "format": "Reel",
       "slotType": "MIRROR X",
       "author": "",
-      "postText": "",
+      "postText": "Pain out of proportion to the exam?\nThink necrotizing fasciitis until surgery says otherwise.\n\nImaging and scores can help, but they don't rule it out. Early surgical exploration is the diagnosis.\n\nFull episode: link in bio\n#FOAMed #EmergencyMedicine #MedEd #TBT #NecrotizingFasciitis",
       "media": [
         {
           "label": "Video",
@@ -2555,9 +2560,9 @@
       "ratio": "",
       "time": "10:00 AM ET",
       "captions": [
+        "Pain out of proportion to the exam?\nThink necrotizing fasciitis until surgery says otherwise.\n\nImaging and scores can help, but they don't rule it out. Early surgical exploration is the diagnosis.\n\nFull episode: link in bio\n#FOAMed #EmergencyMedicine #MedEd #TBT #NecrotizingFasciitis",
         "Necrotizing fasciitis rarely looks as bad as it is.\nThat's exactly the problem.\n\nWatch for the clues that should make you call the surgeon early.\n\n#TBT Core EM Ep 204 (2025) with Dr. Aurnee Rahman and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #NecrotizingFasciitis",
-        "The skin looks fine.\nThe pain says otherwise. Believe the pain.\n\nWatch for how to catch necrotizing fasciitis before the skin gives it away.\n\n#TBT Core EM Ep 204 (2025) with Dr. Aurnee Rahman and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #NecrotizingFasciitis",
-        "Necrotizing fasciitis is a surgical disease\nthat often shows up dressed as cellulitis.\n\nWatch for recognition, the role of imaging, and why the OR can't wait.\n\n#TBT Core EM Ep 204 (2025) with Dr. Aurnee Rahman and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #NecrotizingFasciitis"
+        "The skin looks fine.\nThe pain says otherwise. Believe the pain.\n\nWatch for how to catch necrotizing fasciitis before the skin gives it away.\n\n#TBT Core EM Ep 204 (2025) with Dr. Aurnee Rahman and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #NecrotizingFasciitis"
       ]
     },
     {
@@ -4587,16 +4592,6 @@
       ]
     },
     {
-      "id": "2026-12-14|X|Ep 204 Necrotizing Fasciitis",
-      "date": "2026-12-14",
-      "platform": "X",
-      "title": "Ep 204 Necrotizing Fasciitis",
-      "gaps": [
-        "no media link",
-        "no post text"
-      ]
-    },
-    {
       "id": "2026-12-17|X|Ep 213 Pneumothorax",
       "date": "2026-12-17",
       "platform": "X",
@@ -5413,15 +5408,6 @@
       "title": "Ultrasound Diagnosis of Necrotizing Soft Tissue Infections",
       "gaps": [
         "needs media made",
-        "no post text"
-      ]
-    },
-    {
-      "id": "2026-12-14|IG|Ep 204 Necrotizing Fasciitis",
-      "date": "2026-12-14",
-      "platform": "IG",
-      "title": "Ep 204 Necrotizing Fasciitis",
-      "gaps": [
         "no post text"
       ]
     },
