@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T08:37:18-05:00",
+  "generatedAt": "2026-12-14T18:43:44-05:00",
   "dataAsOf": "Monday, December 14, 2026, 8:37 AM ET",
   "today": "2026-12-14",
   "igPaused": false,
@@ -1257,12 +1257,37 @@
       "format": "carousel",
       "slotType": "X",
       "author": "Leia Kessler, MD",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "TO MAKE",
+      "postText": "A wheezing child can go from fine to frightening\nfaster than adults do.\n\nSwipe for the stepwise approach to pediatric asthma in the ED.\n\nBy Leia Kessler, MD\nhttps://coreem.net/core/pediatric-asthma/\n#FOAMed #EmergencyMedicine",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/16k0ZoJK0XA5x36fy6-QbjoXhd5Dauj9Z"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1tAv03XRKrzNuZE4vBizQ3_Zva5HiLOSZ/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/11ozMysKaXR6neKQlD3rDEzEZU_Atm046/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1fF2cy73SUsmY5AtN_gm6oSHWQ0RTWKZ-/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1K-EHw6oSuecahknZeGqL3OOYmRMEGptH/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1fUsLdeByRjNvO3-z27s3inz9oIXs8LlG/view"
+        }
+      ],
+      "sheetStatus": "READY",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:pediatric-asthma-card1.jpg",
+      "ratio": "1122/1402",
       "time": "8:00 AM ET",
       "captions": [
         "A wheezing child can go from fine to frightening\nfaster than adults do.\n\nSwipe for the stepwise approach to pediatric asthma in the ED.\n\nBy Leia Kessler, MD\nhttps://coreem.net/core/pediatric-asthma/\n#FOAMed #EmergencyMedicine",
@@ -2658,11 +2683,37 @@
       "slotType": "MIRROR X",
       "author": "",
       "postText": "",
-      "media": [],
-      "sheetStatus": "TO WRITE",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/16k0ZoJK0XA5x36fy6-QbjoXhd5Dauj9Z"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1tAv03XRKrzNuZE4vBizQ3_Zva5HiLOSZ/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/11ozMysKaXR6neKQlD3rDEzEZU_Atm046/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1fF2cy73SUsmY5AtN_gm6oSHWQ0RTWKZ-/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1K-EHw6oSuecahknZeGqL3OOYmRMEGptH/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1fUsLdeByRjNvO3-z27s3inz9oIXs8LlG/view"
+        }
+      ],
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. post_ready folder first in media: https://drive.google.com/drive/folders/16k0ZoJK0XA5x36fy6-QbjoXhd5Dauj9Z. Final 4-card set 2026-12-14, 1122x1402. Claude audit: https://claude.ai/chat/cd759cc5-5993-470a-9841-759fce54361e (cards 1 and 3 passed; card 2 content passed; card 4 corrections applied). 2026-12-14 finishing patches: card 3 subtitle 'Use the exact doses from the Core EM table' removed by filling with the local background (2x check clean); card 2 kept as is because the hyphen test left uneven spacing around the dash; card 4 left as is (no subtitle). Drive folder Core EM Infographics / Pediatric Asthma Tue 12/15: https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo. post_ready: 1080x1350 PNGs rebuilt from raw pixels (Lanczos), IHDR/IDAT/IEND only, chunks verified: https://drive.google.com/drive/folders/16k0ZoJK0XA5x36fy6-QbjoXhd5Dauj9Z.",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:pediatric-asthma-card1.jpg",
+      "ratio": "1122/1402",
+      "time": "10:00 AM ET",
       "captions": [
         "A wheezing child can go from fine to frightening\nfaster than adults do.\n\nSwipe for the stepwise approach to pediatric asthma in the ED.\n\nBy Leia Kessler, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PedsEM",
         "Pediatric asthma is common.\nThe quiet chest is the one that should scare you.\n\nSwipe for how to recognize and treat severe asthma in kids.\n\nBy Leia Kessler, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PedsEM",
@@ -5002,16 +5053,6 @@
       ]
     },
     {
-      "id": "2026-12-15|X|Pediatric Asthma",
-      "date": "2026-12-15",
-      "platform": "X",
-      "title": "Pediatric Asthma",
-      "gaps": [
-        "needs media made",
-        "no post text"
-      ]
-    },
-    {
       "id": "2026-12-22|X|Measles",
       "date": "2026-12-22",
       "platform": "X",
@@ -5436,7 +5477,6 @@
       "platform": "IG",
       "title": "Pediatric Asthma",
       "gaps": [
-        "no media link",
         "no post text"
       ]
     },
