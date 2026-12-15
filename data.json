@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T18:43:44-05:00",
-  "dataAsOf": "Monday, December 14, 2026, 8:37 AM ET",
-  "today": "2026-12-14",
+  "generatedAt": "2026-12-15T08:38:54-05:00",
+  "dataAsOf": "2026-12-15 8:38 AM ET",
+  "today": "2026-12-15",
   "igPaused": false,
   "posts": [
     {
@@ -104,16 +104,11 @@
           "href": "https://drive.google.com/file/d/1HhQgDu3REDclesY3CaEf6M4fGnkcwKd0/view"
         }
       ],
-      "sheetStatus": "QUEUED",
-      "posted": false,
+      "sheetStatus": "POSTED",
+      "posted": true,
       "thumb": "asset:ep204-x.jpg",
       "ratio": "800/1422",
-      "time": "8:00 AM ET",
-      "captions": [
-        "Pain out of proportion to the exam?\nThink necrotizing fasciitis until surgery says otherwise.\n\nRed flags: rapid spread, bullae, systemic toxicity.\nLRINEC and CT can help, but they don't rule it out.\nEarly surgical exploration and broad antibiotics, MRSA coverage included.\n\n#TBT Core EM Ep 204 (2025) with Dr. Aurnee Rahman\nhttps://coreem.net/podcast/episode-204-necrotizing-fasciitis/\n#FOAMed",
-        "Necrotizing fasciitis rarely looks as bad as it is.\nThat's exactly the problem.\n\nWatch for the clues that should make you call the surgeon early.\n\n#TBT Core EM Ep 204 (2025) with Dr. Aurnee Rahman\nhttps://coreem.net/podcast/episode-204-necrotizing-fasciitis/\n#FOAMed",
-        "The skin looks fine.\nThe pain says otherwise. Believe the pain.\n\nWatch for how to catch necrotizing fasciitis before the skin gives it away.\n\n#TBT Core EM Ep 204 (2025) with Dr. Aurnee Rahman\nhttps://coreem.net/podcast/episode-204-necrotizing-fasciitis/\n#FOAMed"
-      ]
+      "time": "8:00 AM ET"
     },
     {
       "id": "2026-12-17|X|Ep 213 Pneumothorax",
@@ -2682,7 +2677,7 @@
       "format": "carousel",
       "slotType": "MIRROR X",
       "author": "",
-      "postText": "",
+      "postText": "A wheezing child can go from fine to frightening\nfaster than adults do.\n\nSwipe for the stepwise approach to pediatric asthma in the ED.\n\nBy Leia Kessler, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PedsEM",
       "media": [
         {
           "label": "post_ready folder (1080x1350, post from these)",
@@ -2709,7 +2704,7 @@
           "href": "https://drive.google.com/file/d/1fUsLdeByRjNvO3-z27s3inz9oIXs8LlG/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. post_ready folder first in media: https://drive.google.com/drive/folders/16k0ZoJK0XA5x36fy6-QbjoXhd5Dauj9Z. Final 4-card set 2026-12-14, 1122x1402. Claude audit: https://claude.ai/chat/cd759cc5-5993-470a-9841-759fce54361e (cards 1 and 3 passed; card 2 content passed; card 4 corrections applied). 2026-12-14 finishing patches: card 3 subtitle 'Use the exact doses from the Core EM table' removed by filling with the local background (2x check clean); card 2 kept as is because the hyphen test left uneven spacing around the dash; card 4 left as is (no subtitle). Drive folder Core EM Infographics / Pediatric Asthma Tue 12/15: https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo. post_ready: 1080x1350 PNGs rebuilt from raw pixels (Lanczos), IHDR/IDAT/IEND only, chunks verified: https://drive.google.com/drive/folders/16k0ZoJK0XA5x36fy6-QbjoXhd5Dauj9Z.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 71. post_ready folder first in media: https://drive.google.com/drive/folders/16k0ZoJK0XA5x36fy6-QbjoXhd5Dauj9Z. Final 4-card set 2026-12-14, 1122x1402, hook \"A silent chest signals impending respiratory failure\". Claude audit: https://claude.ai/chat/cd759cc5-5993-470a-9841-759fce54361e (cards 1 and 3 passed; card 2 content passed; card 4 corrections applied). 2026-12-14 finishing patches: card 3 subtitle \"Use the exact doses from the Core EM table\" removed by filling with the local background (2x check clean, no seam); card 2 kept as is (the hyphen test for \"Mild-moderate\" left uneven spacing around the dash at 2x); card 4 left as is. Drive folder: https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo.",
       "posted": false,
       "thumb": "asset:pediatric-asthma-card1.jpg",
       "ratio": "1122/1402",
@@ -5467,15 +5462,6 @@
       "date": "2026-12-17",
       "platform": "IG",
       "title": "Ep 213 Pneumothorax",
-      "gaps": [
-        "no post text"
-      ]
-    },
-    {
-      "id": "2026-12-15|IG|Pediatric Asthma",
-      "date": "2026-12-15",
-      "platform": "IG",
-      "title": "Pediatric Asthma",
       "gaps": [
         "no post text"
       ]
