@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T08:42:39-05:00",
+  "generatedAt": "2026-12-15T12:17:47-05:00",
   "dataAsOf": "2026-12-15 8:38 AM ET",
   "today": "2026-12-15",
   "igPaused": false,
@@ -6341,6 +6341,29 @@
       "createdAt": "2026-12-13T12:20:00-05:00",
       "notes": [
         "Practice varies: some clinicians and older references still image every first-time dislocation. Imaging is not routinely required for atraumatic, classic-mechanism presentations with a consistent exam; trauma, atypical findings, or failed reduction warrant imaging to exclude fracture. Worth confirming this matches the article's guidance before posting."
+      ]
+    },
+    {
+      "id": "x-reply-2026-12-15-necfasc-drgeorgedavis-ann-surg",
+      "status": "pending",
+      "platform": "X",
+      "account": "@Core_EM",
+      "authorHandle": "@drgeorgedavis",
+      "authorName": "George Davis, MD",
+      "authorVerified": true,
+      "replyText": "@Core_EM So true. The nec fasc cases I've seen often didn't look that sick at first: pain out of proportion, mild-looking skin, then fast deterioration. The data fit: fever in only 46%, bullae in 25% (Ann Surg 2019). When the pain doesn't match the skin, call surgery early.",
+      "replyUrl": "https://x.com/drgeorgedavis/status/2132827441697521874",
+      "parent": {
+        "title": "Core EM Necrotizing Fasciitis video",
+        "url": "https://x.com/Core_EM/status/2132652538885251375",
+        "postedAt": "2026-12-14T20:42:42-05:00"
+      },
+      "why": "Verified physician adding cited data on our best-performing post this week (3.1K views, 46 bookmarks); a short data-backed reply builds the thread.",
+      "draftText": "Agree. Same meta-analysis: hypotension in only 21%, and a LRINEC of 6 or more missed about 1 in 3 cases. No single exam finding or score rules it out. If the pain doesn't match the skin, get surgery to the bedside early and don't let imaging delay the OR.",
+      "createdAt": "2026-12-15T12:25:00-05:00",
+      "notes": [
+        "Checked against the PubMed abstract (Fernando et al., Ann Surg 2019, PMID 29672405): pooled sensitivity fever 46.0%, hemorrhagic bullae 25.2%, hypotension 21.0%; LRINEC 6 or more sensitivity 68.2%, LRINEC 8 or more 40.8%. His figures match; his 'bullae' is hemorrhagic bullae specifically.",
+        "Abstract also says CT sensitivity 88.5%, so the draft says imaging should not delay the OR rather than calling it useless."
       ]
     }
   ]
