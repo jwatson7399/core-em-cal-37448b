@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T08:38:54-05:00",
+  "generatedAt": "2026-12-15T08:42:39-05:00",
   "dataAsOf": "2026-12-15 8:38 AM ET",
   "today": "2026-12-15",
   "igPaused": false,
@@ -2558,32 +2558,6 @@
       "thumb": "asset:hemo-card1.jpg",
       "ratio": "800/999",
       "time": "tonight"
-    },
-    {
-      "id": "2026-12-14|IG|Ep 204 Necrotizing Fasciitis",
-      "date": "2026-12-14",
-      "platform": "IG",
-      "title": "Ep 204 Necrotizing Fasciitis",
-      "format": "Reel",
-      "slotType": "MIRROR X",
-      "author": "",
-      "postText": "Pain out of proportion to the exam?\nThink necrotizing fasciitis until surgery says otherwise.\n\nImaging and scores can help, but they don't rule it out. Early surgical exploration is the diagnosis.\n\nFull episode: link in bio\n#FOAMed #EmergencyMedicine #MedEd #TBT #NecrotizingFasciitis",
-      "media": [
-        {
-          "label": "Video",
-          "href": "https://drive.google.com/file/d/1HhQgDu3REDclesY3CaEf6M4fGnkcwKd0/view"
-        }
-      ],
-      "sheetStatus": "TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Thu 2026-12-10 to Mon 2026-12-14, the date of its X post, so both platforms get it the same day (Julian t445u).",
-      "posted": false,
-      "thumb": "",
-      "ratio": "",
-      "time": "10:00 AM ET",
-      "captions": [
-        "Pain out of proportion to the exam?\nThink necrotizing fasciitis until surgery says otherwise.\n\nImaging and scores can help, but they don't rule it out. Early surgical exploration is the diagnosis.\n\nFull episode: link in bio\n#FOAMed #EmergencyMedicine #MedEd #TBT #NecrotizingFasciitis",
-        "Necrotizing fasciitis rarely looks as bad as it is.\nThat's exactly the problem.\n\nWatch for the clues that should make you call the surgeon early.\n\n#TBT Core EM Ep 204 (2025) with Dr. Aurnee Rahman and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #NecrotizingFasciitis",
-        "The skin looks fine.\nThe pain says otherwise. Believe the pain.\n\nWatch for how to catch necrotizing fasciitis before the skin gives it away.\n\n#TBT Core EM Ep 204 (2025) with Dr. Aurnee Rahman and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #NecrotizingFasciitis"
-      ]
     },
     {
       "id": "2027-05-10|IG|Ep 149 Simplified Approach to Peds Trauma",
