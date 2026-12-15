@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T17:26:11-05:00",
+  "generatedAt": "2026-12-15T18:49:11-05:00",
   "dataAsOf": "2026-12-15 8:38 AM ET",
   "today": "2026-12-15",
   "igPaused": false,
@@ -118,12 +118,21 @@
       "format": "video",
       "slotType": "X",
       "author": "",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "QUEUED",
+      "postText": "Air where it doesn't belong.\nThe question is how much it matters.\n\nWatch for who needs a tube, who needs a needle, and who just needs time.\n\n#TBT Core EM Ep 213 (2025) with Dr. Christopher Pham\nhttps://coreem.net/podcast/episode-213-pneumothorax/\n#FOAMed",
+      "media": [
+        {
+          "label": "Video 4:5 (1080x1350, post this)",
+          "href": "https://drive.google.com/file/d/19IeF3zHecxFMebs6xL5zn8d-RWiESWYJ/view"
+        },
+        {
+          "label": "Video 9:16 (old cut, reference only)",
+          "href": "https://drive.google.com/file/d/1f8oSqqSK0lKPubV7vAvSTclh-FnJX4iD/view"
+        }
+      ],
+      "sheetStatus": "READY 2026-12-15: 4:5 rebuild (1080x1350, 367.2 s) with the new caption style (plum #3A0060 band, lavender pill on the active word). Post time: 8:00 AM ET Thu 2026-12-17; Julian posts it himself. Drive 4:5: https://drive.google.com/file/d/19IeF3zHecxFMebs6xL5zn8d-RWiESWYJ/view . Old 9:16 kept for reference: https://drive.google.com/file/d/1f8oSqqSK0lKPubV7vAvSTclh-FnJX4iD/view . Content Log row 72. Earlier: QUEUED. Moved 2026-12-02 from Monday 2026-12-14 8:00 AM ET to Thursday 2026-12-17 8:00 AM ET so POCUS for PE Part 2 could take Thu 12/10 (Julian t443u).",
       "posted": false,
       "thumb": "asset:ep213-x.jpg",
-      "ratio": "800/1422",
+      "ratio": "1080/1350",
       "time": "8:00 AM ET",
       "captions": [
         "Air where it doesn't belong.\nThe question is how much it matters.\n\nWatch for who needs a tube, who needs a needle, and who just needs time.\n\n#TBT Core EM Ep 213 (2025) with Dr. Christopher Pham\nhttps://coreem.net/podcast/episode-213-pneumothorax/\n#FOAMed",
@@ -2629,17 +2638,21 @@
       "format": "Reel",
       "slotType": "MIRROR X",
       "author": "",
-      "postText": "",
+      "postText": "Air where it doesn't belong.\nThe question is how much it matters.\n\nWatch for who needs a tube, who needs a needle, and who just needs time.\n\n#TBT Core EM Ep 213 (2025) with Dr. Christopher Pham and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #Pneumothorax",
       "media": [
         {
-          "label": "Video",
+          "label": "Video 4:5 (1080x1350, post this)",
+          "href": "https://drive.google.com/file/d/19IeF3zHecxFMebs6xL5zn8d-RWiESWYJ/view"
+        },
+        {
+          "label": "Video 9:16 (old cut, reference only)",
           "href": "https://drive.google.com/file/d/1f8oSqqSK0lKPubV7vAvSTclh-FnJX4iD/view"
         }
       ],
-      "sheetStatus": "TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Mon 2026-12-14 to Thu 2026-12-17, the date of its X post, so both platforms get it the same day (Julian t445u).",
+      "sheetStatus": "READY 2026-12-15: 4:5 rebuild with the new caption style. Post time: 10:00 AM ET. Mirror of the X video post the same day. Content Log row 72. Drive 4:5: https://drive.google.com/file/d/19IeF3zHecxFMebs6xL5zn8d-RWiESWYJ/view . Old 9:16 kept for reference: https://drive.google.com/file/d/1f8oSqqSK0lKPubV7vAvSTclh-FnJX4iD/view . Earlier: TO WRITE. Aligned 2026-12-02 to match X: moved from Mon 2026-12-14 to Thu 2026-12-17, the date of its X post, so both platforms get it the same day (Julian t445u).",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:ep213-x.jpg",
+      "ratio": "1080/1350",
       "time": "10:00 AM ET",
       "captions": [
         "Air where it doesn't belong.\nThe question is how much it matters.\n\nWatch for who needs a tube, who needs a needle, and who just needs time.\n\n#TBT Core EM Ep 213 (2025) with Dr. Christopher Pham and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #Pneumothorax",
@@ -4620,16 +4633,6 @@
       ]
     },
     {
-      "id": "2026-12-17|X|Ep 213 Pneumothorax",
-      "date": "2026-12-17",
-      "platform": "X",
-      "title": "Ep 213 Pneumothorax",
-      "gaps": [
-        "no media link",
-        "no post text"
-      ]
-    },
-    {
       "id": "2026-12-21|X|Ep 9.1 The Evolution of Pain Management with Sergey Motov",
       "date": "2026-12-21",
       "platform": "X",
@@ -5436,15 +5439,6 @@
       "title": "Ep 149 Simplified Approach to Peds Trauma",
       "gaps": [
         "no media link",
-        "no post text"
-      ]
-    },
-    {
-      "id": "2026-12-17|IG|Ep 213 Pneumothorax",
-      "date": "2026-12-17",
-      "platform": "IG",
-      "title": "Ep 213 Pneumothorax",
-      "gaps": [
         "no post text"
       ]
     },
