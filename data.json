@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T12:17:47-05:00",
+  "generatedAt": "2026-12-15T17:26:11-05:00",
   "dataAsOf": "2026-12-15 8:38 AM ET",
   "today": "2026-12-15",
   "igPaused": false,
@@ -1256,33 +1256,37 @@
       "media": [
         {
           "label": "post_ready folder (1080x1350, post from these)",
-          "href": "https://drive.google.com/drive/folders/16k0ZoJK0XA5x36fy6-QbjoXhd5Dauj9Z"
+          "href": "https://drive.google.com/drive/folders/1TLHPj797kODP3fqlkDDcasIz6o6LDVNz"
         },
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1tAv03XRKrzNuZE4vBizQ3_Zva5HiLOSZ/view"
+          "href": "https://drive.google.com/file/d/1H3n-PztEh4afXEkYKaG7NiaXsT4FIN1g/view"
+        },
+        {
+          "label": "Drive folder (v3 visual-led remake)",
+          "href": "https://drive.google.com/drive/folders/1GA_fTd9EbpBy1y_K29fasEhLFsrIARzo"
         },
         {
           "label": "Card 1",
-          "href": "https://drive.google.com/file/d/11ozMysKaXR6neKQlD3rDEzEZU_Atm046/view"
+          "href": "https://drive.google.com/file/d/1gM7tJ4fxKODSRc6EyPqg3znEHfIpk_lS/view"
         },
         {
           "label": "Card 2",
-          "href": "https://drive.google.com/file/d/1fF2cy73SUsmY5AtN_gm6oSHWQ0RTWKZ-/view"
+          "href": "https://drive.google.com/file/d/1aOISVK7W8_eIh5fTj_NGi9YNXtDohghX/view"
         },
         {
           "label": "Card 3",
-          "href": "https://drive.google.com/file/d/1K-EHw6oSuecahknZeGqL3OOYmRMEGptH/view"
+          "href": "https://drive.google.com/file/d/1ZLSYwf_C3SgttlwZfn0pVJtdYbXdXABT/view"
         },
         {
           "label": "Card 4",
-          "href": "https://drive.google.com/file/d/1fUsLdeByRjNvO3-z27s3inz9oIXs8LlG/view"
+          "href": "https://drive.google.com/file/d/1f3LTIq6lNOtTeqPQGL_Z9FFkXHvgS6CX/view"
         }
       ],
-      "sheetStatus": "READY",
+      "sheetStatus": "READY 2026-12-15: v3 visual-led remake approved by Julian (\"Asthma cards look good, post today\"). Hook card 1 \"What if the wheezing disappears?\"; card 2 \"How sick is this child?\"; card 3 \"Treating pediatric asthma\"; card 4 \"Give them time to exhale\". New Drive folder Core EM Infographics / Pediatric Asthma Tue 12/15 v3: https://drive.google.com/drive/folders/1GA_fTd9EbpBy1y_K29fasEhLFsrIARzo; post_ready: https://drive.google.com/drive/folders/1TLHPj797kODP3fqlkDDcasIz6o6LDVNz. Supersedes the 2026-12-14 set in https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo.",
       "posted": false,
       "thumb": "asset:pediatric-asthma-card1.jpg",
-      "ratio": "1122/1402",
+      "ratio": "1080/1350",
       "time": "8:00 AM ET",
       "captions": [
         "A wheezing child can go from fine to frightening\nfaster than adults do.\n\nSwipe for the stepwise approach to pediatric asthma in the ED.\n\nBy Leia Kessler, MD\nhttps://coreem.net/core/pediatric-asthma/\n#FOAMed #EmergencyMedicine",
@@ -2655,33 +2659,37 @@
       "media": [
         {
           "label": "post_ready folder (1080x1350, post from these)",
-          "href": "https://drive.google.com/drive/folders/16k0ZoJK0XA5x36fy6-QbjoXhd5Dauj9Z"
+          "href": "https://drive.google.com/drive/folders/1TLHPj797kODP3fqlkDDcasIz6o6LDVNz"
         },
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1tAv03XRKrzNuZE4vBizQ3_Zva5HiLOSZ/view"
+          "href": "https://drive.google.com/file/d/1H3n-PztEh4afXEkYKaG7NiaXsT4FIN1g/view"
+        },
+        {
+          "label": "Drive folder (v3 visual-led remake)",
+          "href": "https://drive.google.com/drive/folders/1GA_fTd9EbpBy1y_K29fasEhLFsrIARzo"
         },
         {
           "label": "Card 1",
-          "href": "https://drive.google.com/file/d/11ozMysKaXR6neKQlD3rDEzEZU_Atm046/view"
+          "href": "https://drive.google.com/file/d/1gM7tJ4fxKODSRc6EyPqg3znEHfIpk_lS/view"
         },
         {
           "label": "Card 2",
-          "href": "https://drive.google.com/file/d/1fF2cy73SUsmY5AtN_gm6oSHWQ0RTWKZ-/view"
+          "href": "https://drive.google.com/file/d/1aOISVK7W8_eIh5fTj_NGi9YNXtDohghX/view"
         },
         {
           "label": "Card 3",
-          "href": "https://drive.google.com/file/d/1K-EHw6oSuecahknZeGqL3OOYmRMEGptH/view"
+          "href": "https://drive.google.com/file/d/1ZLSYwf_C3SgttlwZfn0pVJtdYbXdXABT/view"
         },
         {
           "label": "Card 4",
-          "href": "https://drive.google.com/file/d/1fUsLdeByRjNvO3-z27s3inz9oIXs8LlG/view"
+          "href": "https://drive.google.com/file/d/1f3LTIq6lNOtTeqPQGL_Z9FFkXHvgS6CX/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 71. post_ready folder first in media: https://drive.google.com/drive/folders/16k0ZoJK0XA5x36fy6-QbjoXhd5Dauj9Z. Final 4-card set 2026-12-14, 1122x1402, hook \"A silent chest signals impending respiratory failure\". Claude audit: https://claude.ai/chat/cd759cc5-5993-470a-9841-759fce54361e (cards 1 and 3 passed; card 2 content passed; card 4 corrections applied). 2026-12-14 finishing patches: card 3 subtitle \"Use the exact doses from the Core EM table\" removed by filling with the local background (2x check clean, no seam); card 2 kept as is (the hyphen test for \"Mild-moderate\" left uneven spacing around the dash at 2x); card 4 left as is. Drive folder: https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 71. post_ready folder first in media: https://drive.google.com/drive/folders/16k0ZoJK0XA5x36fy6-QbjoXhd5Dauj9Z. Final 4-card set 2026-12-14, 1122x1402, hook \"A silent chest signals impending respiratory failure\". Claude audit: https://claude.ai/chat/cd759cc5-5993-470a-9841-759fce54361e (cards 1 and 3 passed; card 2 content passed; card 4 corrections applied). 2026-12-14 finishing patches: card 3 subtitle \"Use the exact doses from the Core EM table\" removed by filling with the local background (2x check clean, no seam); card 2 kept as is (the hyphen test for \"Mild-moderate\" left uneven spacing around the dash at 2x); card 4 left as is. Drive folder: https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo. 2026-12-15: v3 visual-led remake approved by Julian (\"Asthma cards look good, post today\"). Hook card 1 \"What if the wheezing disappears?\"; card 2 \"How sick is this child?\"; card 3 \"Treating pediatric asthma\"; card 4 \"Give them time to exhale\". New Drive folder Core EM Infographics / Pediatric Asthma Tue 12/15 v3: https://drive.google.com/drive/folders/1GA_fTd9EbpBy1y_K29fasEhLFsrIARzo; post_ready: https://drive.google.com/drive/folders/1TLHPj797kODP3fqlkDDcasIz6o6LDVNz. Supersedes the 2026-12-14 set in https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo.",
       "posted": false,
       "thumb": "asset:pediatric-asthma-card1.jpg",
-      "ratio": "1122/1402",
+      "ratio": "1080/1350",
       "time": "10:00 AM ET",
       "captions": [
         "A wheezing child can go from fine to frightening\nfaster than adults do.\n\nSwipe for the stepwise approach to pediatric asthma in the ED.\n\nBy Leia Kessler, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PedsEM",
