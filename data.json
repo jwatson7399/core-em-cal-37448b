@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T18:49:11-05:00",
+  "generatedAt": "2026-12-16T07:39:12-05:00",
   "dataAsOf": "2026-12-15 8:38 AM ET",
-  "today": "2026-12-15",
+  "today": "2026-12-16",
   "igPaused": false,
   "posts": [
     {
@@ -1254,8 +1254,8 @@
       "time": "8:00 AM ET"
     },
     {
-      "id": "2026-12-15|X|Pediatric Asthma",
-      "date": "2026-12-15",
+      "id": "2026-12-16|X|Pediatric Asthma",
+      "date": "2026-12-16",
       "platform": "X",
       "title": "Pediatric Asthma",
       "format": "carousel",
@@ -1292,11 +1292,11 @@
           "href": "https://drive.google.com/file/d/1f3LTIq6lNOtTeqPQGL_Z9FFkXHvgS6CX/view"
         }
       ],
-      "sheetStatus": "READY 2026-12-15: v3 visual-led remake approved by Julian (\"Asthma cards look good, post today\"). Hook card 1 \"What if the wheezing disappears?\"; card 2 \"How sick is this child?\"; card 3 \"Treating pediatric asthma\"; card 4 \"Give them time to exhale\". New Drive folder Core EM Infographics / Pediatric Asthma Tue 12/15 v3: https://drive.google.com/drive/folders/1GA_fTd9EbpBy1y_K29fasEhLFsrIARzo; post_ready: https://drive.google.com/drive/folders/1TLHPj797kODP3fqlkDDcasIz6o6LDVNz. Supersedes the 2026-12-14 set in https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo.",
+      "sheetStatus": "Auto-rescheduled 2026-12-16 from Tue 2026-12-15 to Wed 2026-12-16 10:00 AM ET (not posted by the next day). Alternative: Fri 2026-12-18 10:00 AM ET. READY 2026-12-15: v3 visual-led remake approved by Julian (\"Asthma cards look good, post today\"). Hook card 1 \"What if the wheezing disappears?\"; card 2 \"How sick is this child?\"; card 3 \"Treating pediatric asthma\"; card 4 \"Give them time to exhale\". New Drive folder Core EM Infographics / Pediatric Asthma Tue 12/15 v3: https://drive.google.com/drive/folders/1GA_fTd9EbpBy1y_K29fasEhLFsrIARzo; post_ready: https://drive.google.com/drive/folders/1TLHPj797kODP3fqlkDDcasIz6o6LDVNz. Supersedes the 2026-12-14 set in https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo.",
       "posted": false,
       "thumb": "asset:pediatric-asthma-card1.jpg",
       "ratio": "1080/1350",
-      "time": "8:00 AM ET",
+      "time": "10:00 AM ET",
       "captions": [
         "A wheezing child can go from fine to frightening\nfaster than adults do.\n\nSwipe for the stepwise approach to pediatric asthma in the ED.\n\nBy Leia Kessler, MD\nhttps://coreem.net/core/pediatric-asthma/\n#FOAMed #EmergencyMedicine",
         "Pediatric asthma is common.\nThe quiet chest is the one that should scare you.\n\nSwipe for how to recognize and treat severe asthma in kids.\n\nBy Leia Kessler, MD\nhttps://coreem.net/core/pediatric-asthma/\n#FOAMed #EmergencyMedicine",
@@ -2661,8 +2661,8 @@
       ]
     },
     {
-      "id": "2026-12-15|IG|Pediatric Asthma",
-      "date": "2026-12-15",
+      "id": "2026-12-16|IG|Pediatric Asthma",
+      "date": "2026-12-16",
       "platform": "IG",
       "title": "Pediatric Asthma",
       "format": "carousel",
@@ -2699,11 +2699,11 @@
           "href": "https://drive.google.com/file/d/1f3LTIq6lNOtTeqPQGL_Z9FFkXHvgS6CX/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 71. post_ready folder first in media: https://drive.google.com/drive/folders/16k0ZoJK0XA5x36fy6-QbjoXhd5Dauj9Z. Final 4-card set 2026-12-14, 1122x1402, hook \"A silent chest signals impending respiratory failure\". Claude audit: https://claude.ai/chat/cd759cc5-5993-470a-9841-759fce54361e (cards 1 and 3 passed; card 2 content passed; card 4 corrections applied). 2026-12-14 finishing patches: card 3 subtitle \"Use the exact doses from the Core EM table\" removed by filling with the local background (2x check clean, no seam); card 2 kept as is (the hyphen test for \"Mild-moderate\" left uneven spacing around the dash at 2x); card 4 left as is. Drive folder: https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo. 2026-12-15: v3 visual-led remake approved by Julian (\"Asthma cards look good, post today\"). Hook card 1 \"What if the wheezing disappears?\"; card 2 \"How sick is this child?\"; card 3 \"Treating pediatric asthma\"; card 4 \"Give them time to exhale\". New Drive folder Core EM Infographics / Pediatric Asthma Tue 12/15 v3: https://drive.google.com/drive/folders/1GA_fTd9EbpBy1y_K29fasEhLFsrIARzo; post_ready: https://drive.google.com/drive/folders/1TLHPj797kODP3fqlkDDcasIz6o6LDVNz. Supersedes the 2026-12-14 set in https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo.",
+      "sheetStatus": "Auto-rescheduled 2026-12-16 from Tue 2026-12-15 to Wed 2026-12-16 1:00 PM ET, with its X post (not posted by the next day). Alternative: Fri 2026-12-18 10:00 AM ET. READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 71. post_ready folder first in media: https://drive.google.com/drive/folders/16k0ZoJK0XA5x36fy6-QbjoXhd5Dauj9Z. Final 4-card set 2026-12-14, 1122x1402, hook \"A silent chest signals impending respiratory failure\". Claude audit: https://claude.ai/chat/cd759cc5-5993-470a-9841-759fce54361e (cards 1 and 3 passed; card 2 content passed; card 4 corrections applied). 2026-12-14 finishing patches: card 3 subtitle \"Use the exact doses from the Core EM table\" removed by filling with the local background (2x check clean, no seam); card 2 kept as is (the hyphen test for \"Mild-moderate\" left uneven spacing around the dash at 2x); card 4 left as is. Drive folder: https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo. 2026-12-15: v3 visual-led remake approved by Julian (\"Asthma cards look good, post today\"). Hook card 1 \"What if the wheezing disappears?\"; card 2 \"How sick is this child?\"; card 3 \"Treating pediatric asthma\"; card 4 \"Give them time to exhale\". New Drive folder Core EM Infographics / Pediatric Asthma Tue 12/15 v3: https://drive.google.com/drive/folders/1GA_fTd9EbpBy1y_K29fasEhLFsrIARzo; post_ready: https://drive.google.com/drive/folders/1TLHPj797kODP3fqlkDDcasIz6o6LDVNz. Supersedes the 2026-12-14 set in https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo.",
       "posted": false,
       "thumb": "asset:pediatric-asthma-card1.jpg",
       "ratio": "1080/1350",
-      "time": "10:00 AM ET",
+      "time": "1:00 PM ET",
       "captions": [
         "A wheezing child can go from fine to frightening\nfaster than adults do.\n\nSwipe for the stepwise approach to pediatric asthma in the ED.\n\nBy Leia Kessler, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PedsEM",
         "Pediatric asthma is common.\nThe quiet chest is the one that should scare you.\n\nSwipe for how to recognize and treat severe asthma in kids.\n\nBy Leia Kessler, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PedsEM",
