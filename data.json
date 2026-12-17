@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T11:09:44-05:00",
+  "generatedAt": "2026-12-17T12:17:26-05:00",
   "dataAsOf": "2026-12-17 8:40 AM ET",
   "today": "2026-12-17",
   "igPaused": false,
@@ -6311,6 +6311,31 @@
       "notes": [
         "Checked against the PubMed abstract (Fernando et al., Ann Surg 2019, PMID 29672405): pooled sensitivity fever 46.0%, hemorrhagic bullae 25.2%, hypotension 21.0%; LRINEC 6 or more sensitivity 68.2%, LRINEC 8 or more 40.8%. His figures match; his 'bullae' is hemorrhagic bullae specifically.",
         "Abstract also says CT sensitivity 88.5%, so the draft says imaging should not delay the OR rather than calling it useless."
+      ]
+    },
+    {
+      "id": "x-reply-2026-12-17-ped-asthma-drgeorgedavis-magnesium",
+      "status": "pending",
+      "platform": "X",
+      "account": "@Core_EM",
+      "authorHandle": "@drgeorgedavis",
+      "authorName": "George Davis, MD",
+      "authorVerified": true,
+      "replyText": "@Core_EM One I'd stress for residents: a quiet chest in a wheezing child isn't improvement until proven otherwise. Poor air movement can be the most dangerous sign. Where does IV magnesium (50 mg/kg, max 2 g) land in your sequence, after the first round of nebs?",
+      "replyUrl": "https://x.com/drgeorgedavis/status/2133563744420577680",
+      "parent": {
+        "title": "Core EM Pediatric Asthma card set",
+        "url": "https://x.com/Core_EM/status/2133219978241278459",
+        "articleUrl": "https://coreem.net/core/pediatric-asthma/",
+        "postedAt": "2026-12-16T10:17:30-05:00",
+        "postId": "2026-12-16|X|Pediatric Asthma"
+      },
+      "why": "Verified physician (repeat engager) asking a direct clinical sequencing question on yesterday's pediatric asthma card set",
+      "draftText": "Agreed, a silent chest is a late and dangerous sign. We reach for IV magnesium (50 mg/kg over 20 min, max 2 g) when a moderate to severe child isn't improving after the first round of back-to-back albuterol and ipratropium plus early steroids. Sooner if they're tiring.",
+      "createdAt": "2026-12-17T12:25:00-05:00",
+      "notes": [
+        "Dose matches the Core EM pediatric asthma article: magnesium sulfate 50 mg/kg IV over 20 min, max 2 g, for moderate to severe refractory asthma.",
+        "Timing (after the first hour of back-to-back SABA plus ipratropium and systemic steroids if still moderate to severe) follows the article's stepwise approach and GINA/BTS-style practice; no fact-check concern."
       ]
     }
   ]
