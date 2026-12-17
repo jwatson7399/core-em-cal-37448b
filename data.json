@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T07:34:56-05:00",
-  "dataAsOf": "2026-12-16 8:40 AM ET",
+  "generatedAt": "2026-12-17T08:40:58-05:00",
+  "dataAsOf": "2026-12-17 8:40 AM ET",
   "today": "2026-12-17",
   "igPaused": false,
   "posts": [
@@ -1292,16 +1292,11 @@
           "href": "https://drive.google.com/file/d/1f3LTIq6lNOtTeqPQGL_Z9FFkXHvgS6CX/view"
         }
       ],
-      "sheetStatus": "Auto-rescheduled 2026-12-16 from Tue 2026-12-15 to Wed 2026-12-16 10:00 AM ET (not posted by the next day). Alternative: Fri 2026-12-18 10:00 AM ET. READY 2026-12-15: v3 visual-led remake approved by Julian (\"Asthma cards look good, post today\"). Hook card 1 \"What if the wheezing disappears?\"; card 2 \"How sick is this child?\"; card 3 \"Treating pediatric asthma\"; card 4 \"Give them time to exhale\". New Drive folder Core EM Infographics / Pediatric Asthma Tue 12/15 v3: https://drive.google.com/drive/folders/1GA_fTd9EbpBy1y_K29fasEhLFsrIARzo; post_ready: https://drive.google.com/drive/folders/1TLHPj797kODP3fqlkDDcasIz6o6LDVNz. Supersedes the 2026-12-14 set in https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo.",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-16 10:17 AM ET https://x.com/Core_EM/status/2133219978241278459",
+      "posted": true,
       "thumb": "asset:pediatric-asthma-card1.jpg",
       "ratio": "1080/1350",
-      "time": "10:00 AM ET",
-      "captions": [
-        "A wheezing child can go from fine to frightening\nfaster than adults do.\n\nSwipe for the stepwise approach to pediatric asthma in the ED.\n\nBy Leia Kessler, MD\nhttps://coreem.net/core/pediatric-asthma/\n#FOAMed #EmergencyMedicine",
-        "Pediatric asthma is common.\nThe quiet chest is the one that should scare you.\n\nSwipe for how to recognize and treat severe asthma in kids.\n\nBy Leia Kessler, MD\nhttps://coreem.net/core/pediatric-asthma/\n#FOAMed #EmergencyMedicine",
-        "Albuterol is the start.\nKnowing what comes next is the skill.\n\nSwipe for escalating care for pediatric asthma.\n\nBy Leia Kessler, MD\nhttps://coreem.net/core/pediatric-asthma/\n#FOAMed #EmergencyMedicine"
-      ]
+      "time": "10:00 AM ET"
     },
     {
       "id": "2026-12-22|X|Measles",
