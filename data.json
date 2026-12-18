@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T08:39:08-05:00",
+  "generatedAt": "2026-12-18T08:42:24-05:00",
   "dataAsOf": "2026-12-18 8:38 AM ET",
   "today": "2026-12-18",
   "igPaused": false,
@@ -2651,8 +2651,8 @@
       "time": "10:00 AM ET"
     },
     {
-      "id": "2026-12-17|IG|Ep 213 Pneumothorax",
-      "date": "2026-12-17",
+      "id": "2026-12-18|IG|Ep 213 Pneumothorax",
+      "date": "2026-12-18",
       "platform": "IG",
       "title": "Ep 213 Pneumothorax",
       "format": "Reel",
@@ -2669,7 +2669,7 @@
           "href": "https://drive.google.com/file/d/1f8oSqqSK0lKPubV7vAvSTclh-FnJX4iD/view"
         }
       ],
-      "sheetStatus": "2026-12-17 v2 fix: intro speaker card widened so \"Christopher Pham, MD\" sits inside the box with even padding, and the intro lung graphic moved right to clear it; nothing else changed (same audio, captions and timing). Drive 4:5 v2: https://drive.google.com/file/d/1NszbhQEHBT-4te14PiOa0uMHVcZk4itg/view . READY 2026-12-15: 4:5 rebuild with the new caption style. Post time: 10:00 AM ET. Mirror of the X video post the same day. Content Log row 72. Drive 4:5: https://drive.google.com/file/d/1NszbhQEHBT-4te14PiOa0uMHVcZk4itg/view . Old 9:16 kept for reference: https://drive.google.com/file/d/1f8oSqqSK0lKPubV7vAvSTclh-FnJX4iD/view . Earlier: TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Mon 2026-12-14 to Thu 2026-12-17, the date of its X post, so both platforms get it the same day (Julian t445u).",
+      "sheetStatus": "Aligned 2026-12-18 with X: mirror moved from Thu 2026-12-17 to Fri 2026-12-18 10:00 AM ET to match its X post (X auto-rescheduled from Thu 12/17 to Fri 12/18; alternative Sun 12/20). Still READY. 2026-12-17 v2 fix: intro speaker card widened so \"Christopher Pham, MD\" sits inside the box with even padding, and the intro lung graphic moved right to clear it; nothing else changed (same audio, captions and timing). Drive 4:5 v2: https://drive.google.com/file/d/1NszbhQEHBT-4te14PiOa0uMHVcZk4itg/view . READY 2026-12-15: 4:5 rebuild with the new caption style. Post time: 10:00 AM ET. Mirror of the X video post the same day. Content Log row 72. Drive 4:5: https://drive.google.com/file/d/1NszbhQEHBT-4te14PiOa0uMHVcZk4itg/view . Old 9:16 kept for reference: https://drive.google.com/file/d/1f8oSqqSK0lKPubV7vAvSTclh-FnJX4iD/view . Earlier: TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Mon 2026-12-14 to Thu 2026-12-17, the date of its X post, so both platforms get it the same day (Julian t445u).",
       "posted": false,
       "thumb": "asset:ep213-x.jpg",
       "ratio": "1080/1350",
@@ -4035,6 +4035,51 @@
       "thumb": "asset:pocus-pe-part2.jpg",
       "ratio": "800/1000",
       "time": "10:00 AM ET"
+    },
+    {
+      "id": "2026-12-16|IG|Pediatric Asthma",
+      "date": "2026-12-16",
+      "platform": "IG",
+      "title": "Pediatric Asthma",
+      "format": "carousel",
+      "slotType": "MIRROR X",
+      "author": "",
+      "postText": "A wheezing child can go from fine to frightening\nfaster than adults do.\n\nSwipe for the stepwise approach to pediatric asthma in the ED.\n\nBy Leia Kessler, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PedsEM",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/1TLHPj797kODP3fqlkDDcasIz6o6LDVNz"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1H3n-PztEh4afXEkYKaG7NiaXsT4FIN1g/view"
+        },
+        {
+          "label": "Drive folder (v3 visual-led remake)",
+          "href": "https://drive.google.com/drive/folders/1GA_fTd9EbpBy1y_K29fasEhLFsrIARzo"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1gM7tJ4fxKODSRc6EyPqg3znEHfIpk_lS/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1aOISVK7W8_eIh5fTj_NGi9YNXtDohghX/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1ZLSYwf_C3SgttlwZfn0pVJtdYbXdXABT/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1f3LTIq6lNOtTeqPQGL_Z9FFkXHvgS6CX/view"
+        }
+      ],
+      "sheetStatus": "POSTED 2026-12-17 10:53 AM ET https://www.instagram.com/core.em/p/DhDi6H4G22X/ (went up the day after its X post). Earlier: SCRAPPED 2026-12-17 (mirror not posted same day as X). Earlier: Auto-rescheduled 2026-12-16 from Tue 2026-12-15 to Wed 2026-12-16 1:00 PM ET, with its X post (not posted by the next day). Alternative: Fri 2026-12-18 10:00 AM ET. READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 71. post_ready folder first in media: https://drive.google.com/drive/folders/16k0ZoJK0XA5x36fy6-QbjoXhd5Dauj9Z. Final 4-card set 2026-12-14, 1122x1402, hook \"A silent chest signals impending respiratory failure\". Claude audit: https://claude.ai/chat/cd759cc5-5993-470a-9841-759fce54361e (cards 1 and 3 passed; card 2 content passed; card 4 corrections applied). 2026-12-14 finishing patches: card 3 subtitle \"Use the exact doses from the Core EM table\" removed by filling with the local background (2x check clean, no seam); card 2 kept as is (the hyphen test for \"Mild-moderate\" left uneven spacing around the dash at 2x); card 4 left as is. Drive folder: https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo. 2026-12-15: v3 visual-led remake approved by Julian (\"Asthma cards look good, post today\"). Hook card 1 \"What if the wheezing disappears?\"; card 2 \"How sick is this child?\"; card 3 \"Treating pediatric asthma\"; card 4 \"Give them time to exhale\". New Drive folder Core EM Infographics / Pediatric Asthma Tue 12/15 v3: https://drive.google.com/drive/folders/1GA_fTd9EbpBy1y_K29fasEhLFsrIARzo; post_ready: https://drive.google.com/drive/folders/1TLHPj797kODP3fqlkDDcasIz6o6LDVNz. Supersedes the 2026-12-14 set in https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo.",
+      "posted": true,
+      "thumb": "asset:pediatric-asthma-card1.jpg",
+      "ratio": "1080/1350",
+      "time": "1:00 PM ET"
     },
     {
       "id": "2027-01-19|IG|Hyperkalemia",
