@@ -3,7 +3,7 @@
    Page loads, data.json and playbook.json: network first, cached copy when offline.
    A sign-in redirect from Cloudflare Access is passed through, never cached. */
 
-const VERSION = "pc-v32-t1217-ep213-4x5-v2";
+const VERSION = "pc-v33-t1217-pta-cards";
 const SHELL_CACHE = VERSION + "-shell";
 const DATA_CACHE = VERSION + "-data";
 const MEDIA_CACHE = VERSION + "-media";
