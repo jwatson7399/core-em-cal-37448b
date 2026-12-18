@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T19:00:08-05:00",
-  "dataAsOf": "2026-12-17 8:40 AM ET",
-  "today": "2026-12-17",
+  "generatedAt": "2026-12-18T08:39:08-05:00",
+  "dataAsOf": "2026-12-18 8:38 AM ET",
+  "today": "2026-12-18",
   "igPaused": false,
   "posts": [
     {
@@ -111,8 +111,8 @@
       "time": "8:00 AM ET"
     },
     {
-      "id": "2026-12-17|X|Ep 213 Pneumothorax",
-      "date": "2026-12-17",
+      "id": "2026-12-18|X|Ep 213 Pneumothorax",
+      "date": "2026-12-18",
       "platform": "X",
       "title": "Ep 213 Pneumothorax",
       "format": "video",
@@ -129,7 +129,7 @@
           "href": "https://drive.google.com/file/d/1f8oSqqSK0lKPubV7vAvSTclh-FnJX4iD/view"
         }
       ],
-      "sheetStatus": "2026-12-17 v2 fix: intro speaker card widened so \"Christopher Pham, MD\" sits inside the box with even padding, and the intro lung graphic moved right to clear it; same audio, captions and timing. READY 2026-12-15: 4:5 rebuild (1080x1350, 367.2 s) with the new caption style (plum #3A0060 band, lavender pill on the active word). Post time: 8:00 AM ET Thu 2026-12-17; Julian posts it himself. Drive 4:5: https://drive.google.com/file/d/1NszbhQEHBT-4te14PiOa0uMHVcZk4itg/view . Old 9:16 kept for reference: https://drive.google.com/file/d/1f8oSqqSK0lKPubV7vAvSTclh-FnJX4iD/view . Content Log row 72. Earlier: QUEUED. Moved 2026-12-02 from Monday 2026-12-14 8:00 AM ET to Thursday 2026-12-17 8:00 AM ET so POCUS for PE Part 2 could take Thu 12/10 (Julian t443u).",
+      "sheetStatus": "READY",
       "posted": false,
       "thumb": "asset:ep213-x.jpg",
       "ratio": "1080/1350",
@@ -1789,7 +1789,7 @@
           "href": "https://drive.google.com/file/d/1FsvOtXwlx5hzQsqr45B3xcPh4oFzuc-O/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 8:00 AM ET (moved 2026-11-28 from 7:30 PM; Julian: post early, not evening). Added 2026-11-26 (Julian approved all 22 card topics). Currency check needed (published 2015). Content Log row 73. 2026-12-17: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 Medium. Claude Opus 5.5 PASS (cards 2 and 3 fixed after a first-round FAIL and passed re-audit; cards 1 and 4 PASS WITH NOTE). Claude audit: https://claude.ai/chat/bc9d2ee0-c6ff-454b-9d70-2d6fa887af13. Card 4 2015 abx doses flagged for Julian sign-off: clindamycin 150 mg QID looks low for an adult, metronidazole 500 mg QID is more frequent than the usual 500 mg TID, and the source is from 2015. Drive folder Core EM Infographics / Peritonsillar Abscess: https://drive.google.com/drive/folders/1TE6ipsTOe9dq1RObu1tYDOeu1nc7yjC0. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, chunks verified): https://drive.google.com/drive/folders/1B0F7a8wL3pG4QkK-KRt_Co_JdfIwLiIR. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself.",
+      "sheetStatus": "READY",
       "posted": false,
       "thumb": "asset:pta-card1.jpg",
       "ratio": "1080/1350",
@@ -2669,7 +2669,7 @@
           "href": "https://drive.google.com/file/d/1f8oSqqSK0lKPubV7vAvSTclh-FnJX4iD/view"
         }
       ],
-      "sheetStatus": "2026-12-17 v2 fix: intro speaker card widened so \"Christopher Pham, MD\" sits inside the box with even padding, and the intro lung graphic moved right to clear it; same audio, captions and timing. READY 2026-12-15: 4:5 rebuild with the new caption style. Post time: 10:00 AM ET. Mirror of the X video post the same day. Content Log row 72. Drive 4:5: https://drive.google.com/file/d/1NszbhQEHBT-4te14PiOa0uMHVcZk4itg/view . Old 9:16 kept for reference: https://drive.google.com/file/d/1f8oSqqSK0lKPubV7vAvSTclh-FnJX4iD/view . Earlier: TO WRITE. Aligned 2026-12-02 to match X: moved from Mon 2026-12-14 to Thu 2026-12-17, the date of its X post, so both platforms get it the same day (Julian t445u).",
+      "sheetStatus": "2026-12-17 v2 fix: intro speaker card widened so \"Christopher Pham, MD\" sits inside the box with even padding, and the intro lung graphic moved right to clear it; nothing else changed (same audio, captions and timing). Drive 4:5 v2: https://drive.google.com/file/d/1NszbhQEHBT-4te14PiOa0uMHVcZk4itg/view . READY 2026-12-15: 4:5 rebuild with the new caption style. Post time: 10:00 AM ET. Mirror of the X video post the same day. Content Log row 72. Drive 4:5: https://drive.google.com/file/d/1NszbhQEHBT-4te14PiOa0uMHVcZk4itg/view . Old 9:16 kept for reference: https://drive.google.com/file/d/1f8oSqqSK0lKPubV7vAvSTclh-FnJX4iD/view . Earlier: TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Mon 2026-12-14 to Thu 2026-12-17, the date of its X post, so both platforms get it the same day (Julian t445u).",
       "posted": false,
       "thumb": "asset:ep213-x.jpg",
       "ratio": "1080/1350",
@@ -4092,7 +4092,7 @@
           "href": "https://drive.google.com/file/d/1FsvOtXwlx5hzQsqr45B3xcPh4oFzuc-O/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 73. post_ready folder first in media: https://drive.google.com/drive/folders/1B0F7a8wL3pG4QkK-KRt_Co_JdfIwLiIR. Aligned 2026-12-02 to match X: mirror row created for the X card set on Sat 2026-12-19 (Julian t445u). IG caption options are in captions.json. 2026-12-17: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 Medium. Claude Opus 5.5 PASS (cards 2 and 3 fixed after a first-round FAIL and passed re-audit; cards 1 and 4 PASS WITH NOTE). Claude audit: https://claude.ai/chat/bc9d2ee0-c6ff-454b-9d70-2d6fa887af13. Card 4 2015 abx doses flagged for Julian sign-off: clindamycin 150 mg QID looks low for an adult, metronidazole 500 mg QID is more frequent than the usual 500 mg TID, and the source is from 2015. Drive folder Core EM Infographics / Peritonsillar Abscess: https://drive.google.com/drive/folders/1TE6ipsTOe9dq1RObu1tYDOeu1nc7yjC0. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, chunks verified): https://drive.google.com/drive/folders/1B0F7a8wL3pG4QkK-KRt_Co_JdfIwLiIR. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 73. post_ready folder first in media: https://drive.google.com/drive/folders/1B0F7a8wL3pG4QkK-KRt_Co_JdfIwLiIR. Aligned 2026-12-02 to match X: mirror row created for the X card set on Sat 2026-12-19 (Julian t445u). IG caption options are in captions.json. 2026-12-17: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 Medium. Claude Opus 5.5 PASS (cards 2 and 3 fixed after a first-round FAIL and passed re-audit; cards 1 and 4 PASS WITH NOTE). Claude audit: https://claude.ai/chat/bc9d2ee0-c6ff-454b-9d70-2d6fa887af13. Card 4 2015 abx doses flagged for Julian sign-off: clindamycin 150 mg QID looks low for an adult (Claude suggests common adult dosing is around 300 mg QID to 450 mg TID), metronidazole 500 mg QID is more frequent than the usual 500 mg TID, and the source is from 2015. Drive folder Core EM Infographics / Peritonsillar Abscess: https://drive.google.com/drive/folders/1TE6ipsTOe9dq1RObu1tYDOeu1nc7yjC0. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, chunks verified): https://drive.google.com/drive/folders/1B0F7a8wL3pG4QkK-KRt_Co_JdfIwLiIR. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself.",
       "posted": false,
       "thumb": "asset:pta-card1.jpg",
       "ratio": "1080/1350",
