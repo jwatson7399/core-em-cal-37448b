@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T10:55:30-05:00",
+  "generatedAt": "2026-12-19T12:22:08-05:00",
   "dataAsOf": "2026-12-19 8:32 AM ET",
   "today": "2026-12-19",
   "igPaused": false,
@@ -6411,6 +6411,30 @@
       "notes": [
         "Dose matches the Core EM pediatric asthma article: magnesium sulfate 50 mg/kg IV over 20 min, max 2 g, for moderate to severe refractory asthma.",
         "Timing (after the first hour of back-to-back SABA plus ipratropium and systemic steroids if still moderate to severe) follows the article's stepwise approach and GINA/BTS-style practice; no fact-check concern."
+      ]
+    },
+    {
+      "id": "x-reply-2026-12-19-pta-sportsdocskye-carotid",
+      "status": "pending",
+      "platform": "X",
+      "account": "@Core_EM",
+      "authorHandle": "@SportsDocSkye",
+      "authorName": "Jonathan Hanson",
+      "authorVerified": false,
+      "replyText": "@Core_EM It is but you have to remember how close the internal carotid artery is to that territory also. I do them so infrequently it’s always going to involve ENT now for that reason",
+      "replyUrl": "https://x.com/SportsDocSkye/status/2134329711706931483",
+      "parent": {
+        "title": "Core EM Peritonsillar Abscess card set",
+        "url": "https://x.com/Core_EM/status/2134321951154086137",
+        "articleUrl": "https://coreem.net/core/peritonsillar-abscess/",
+        "postedAt": "2026-12-19T11:16:21-05:00",
+        "postId": "2026-12-19|X|Peritonsillar Abscess"
+      },
+      "why": "Consultant Emergency & Sports Physician (NHS Fife, 4.2K followers) raising a valid internal carotid safety caveat on today's Peritonsillar Abscess card set",
+      "draftText": "Fair point. The carotid sits only 5 to 25 mm posterolateral to the tonsil, which is why intraoral ultrasound with color Doppler and a trimmed needle guard matter so much. If you rarely do them and ENT is available, handing it off is completely reasonable.",
+      "createdAt": "2026-12-19T12:25:00-05:00",
+      "notes": [
+        "Fact check: matches the Core EM Peritonsillar Abscess article (Di Coneybeare, MD), which notes the carotid artery lies 5 to 25 mm posteriorly and laterally and recommends intraoral ultrasound with color Doppler to locate it. Standard ED safety practice also uses a trimmed needle guard (~1 cm exposed). No fact-check concern."
       ]
     }
   ]
