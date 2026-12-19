@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T08:32:32-05:00",
+  "generatedAt": "2026-12-19T10:55:30-05:00",
   "dataAsOf": "2026-12-19 8:32 AM ET",
   "today": "2026-12-19",
   "igPaused": false,
@@ -1770,7 +1770,7 @@
         },
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1H7zeX5Q5FWklqun3t7ILBrX9CjosqfAq/view"
+          "href": "https://drive.google.com/file/d/1XHLFQnbgirFklyzKPnsLf9pvmKkS_0Xa/view"
         },
         {
           "label": "Card 1",
@@ -1782,14 +1782,14 @@
         },
         {
           "label": "Card 3",
-          "href": "https://drive.google.com/file/d/18tUekx7e0q0gnbnufQCZdnZ0FHMrsmR0/view"
+          "href": "https://drive.google.com/file/d/1o8v4-j1sJLhwEr6kWAThAs5CpV8oInwW/view"
         },
         {
           "label": "Card 4",
-          "href": "https://drive.google.com/file/d/1FsvOtXwlx5hzQsqr45B3xcPh4oFzuc-O/view"
+          "href": "https://drive.google.com/file/d/1ACOBS4Fm1VY3mAXMOT1-62avSMzpEDNw/view"
         }
       ],
-      "sheetStatus": "READY",
+      "sheetStatus": "READY 2026-12-19: FINALIZED. Card 3 v6 (horizontal probe orientation, carotid drawn lengthwise) approved by Julian and Claude Opus 5.5 Medium PASS. Card 4 v2: Julian chose clindamycin 300 mg QID (was 150 mg QID); Penicillin VK 500 mg QID + metronidazole 500 mg QID kept as is; Claude Opus 5.5 Medium PASS. Card 3 and Card 4 replaced in Drive, post_ready PNGs rebuilt (1080x1350, IHDR/IDAT/IEND only, chunks verified), preview PDF rebuilt; older Card 3, Card 4 and PDF files moved to Drive trash. Status stays READY; Julian posts himself.",
       "posted": false,
       "thumb": "asset:pta-card1.jpg",
       "ratio": "1080/1350",
@@ -4118,7 +4118,7 @@
         },
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1H7zeX5Q5FWklqun3t7ILBrX9CjosqfAq/view"
+          "href": "https://drive.google.com/file/d/1XHLFQnbgirFklyzKPnsLf9pvmKkS_0Xa/view"
         },
         {
           "label": "Card 1",
@@ -4130,14 +4130,14 @@
         },
         {
           "label": "Card 3",
-          "href": "https://drive.google.com/file/d/18tUekx7e0q0gnbnufQCZdnZ0FHMrsmR0/view"
+          "href": "https://drive.google.com/file/d/1o8v4-j1sJLhwEr6kWAThAs5CpV8oInwW/view"
         },
         {
           "label": "Card 4",
-          "href": "https://drive.google.com/file/d/1FsvOtXwlx5hzQsqr45B3xcPh4oFzuc-O/view"
+          "href": "https://drive.google.com/file/d/1ACOBS4Fm1VY3mAXMOT1-62avSMzpEDNw/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 73. post_ready folder first in media: https://drive.google.com/drive/folders/1B0F7a8wL3pG4QkK-KRt_Co_JdfIwLiIR. Aligned 2026-12-02 to match X: mirror row created for the X card set on Sat 2026-12-19 (Julian t445u). IG caption options are in captions.json. 2026-12-17: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 Medium. Claude Opus 5.5 PASS (cards 2 and 3 fixed after a first-round FAIL and passed re-audit; cards 1 and 4 PASS WITH NOTE). Claude audit: https://claude.ai/chat/bc9d2ee0-c6ff-454b-9d70-2d6fa887af13. Card 4 2015 abx doses flagged for Julian sign-off: clindamycin 150 mg QID looks low for an adult (Claude suggests common adult dosing is around 300 mg QID to 450 mg TID), metronidazole 500 mg QID is more frequent than the usual 500 mg TID, and the source is from 2015. Drive folder Core EM Infographics / Peritonsillar Abscess: https://drive.google.com/drive/folders/1TE6ipsTOe9dq1RObu1tYDOeu1nc7yjC0. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, chunks verified): https://drive.google.com/drive/folders/1B0F7a8wL3pG4QkK-KRt_Co_JdfIwLiIR. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 73. post_ready folder first in media: https://drive.google.com/drive/folders/1B0F7a8wL3pG4QkK-KRt_Co_JdfIwLiIR. Aligned 2026-12-02 to match X: mirror row created for the X card set on Sat 2026-12-19 (Julian t445u). IG caption options are in captions.json. 2026-12-17: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 Medium. Claude Opus 5.5 PASS (cards 2 and 3 fixed after a first-round FAIL and passed re-audit; cards 1 and 4 PASS WITH NOTE). Claude audit: https://claude.ai/chat/bc9d2ee0-c6ff-454b-9d70-2d6fa887af13. Card 4 2015 abx doses flagged for Julian sign-off: clindamycin 150 mg QID looks low for an adult (Claude suggests common adult dosing is around 300 mg QID to 450 mg TID), metronidazole 500 mg QID is more frequent than the usual 500 mg TID, and the source is from 2015. Drive folder Core EM Infographics / Peritonsillar Abscess: https://drive.google.com/drive/folders/1TE6ipsTOe9dq1RObu1tYDOeu1nc7yjC0. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, chunks verified): https://drive.google.com/drive/folders/1B0F7a8wL3pG4QkK-KRt_Co_JdfIwLiIR. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself. 2026-12-19: FINALIZED. Card 3 v6 (horizontal probe orientation, carotid drawn lengthwise) approved by Julian and Claude Opus 5.5 Medium PASS. Card 4 v2: Julian chose clindamycin 300 mg QID (was 150 mg QID); Penicillin VK 500 mg QID + metronidazole 500 mg QID kept as is; Claude Opus 5.5 Medium PASS. Card 3 and Card 4 replaced in Drive, post_ready PNGs rebuilt (1080x1350, IHDR/IDAT/IEND only, chunks verified), preview PDF rebuilt; older Card 3, Card 4 and PDF files moved to Drive trash. Status stays READY; Julian posts himself.",
       "posted": false,
       "thumb": "asset:pta-card1.jpg",
       "ratio": "1080/1350",
