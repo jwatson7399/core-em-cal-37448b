@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T12:22:08-05:00",
+  "generatedAt": "2026-12-19T20:40:02-05:00",
   "dataAsOf": "2026-12-19 8:32 AM ET",
   "today": "2026-12-19",
   "igPaused": false,
@@ -6415,7 +6415,7 @@
     },
     {
       "id": "x-reply-2026-12-19-pta-sportsdocskye-carotid",
-      "status": "pending",
+      "status": "replied",
       "platform": "X",
       "account": "@Core_EM",
       "authorHandle": "@SportsDocSkye",
