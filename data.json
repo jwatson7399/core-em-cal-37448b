@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T08:39:22-05:00",
+  "generatedAt": "2026-12-20T12:20:17-05:00",
   "dataAsOf": "2026-12-20 8:39 AM ET",
   "today": "2026-12-20",
   "igPaused": false,
@@ -6425,6 +6425,30 @@
       "createdAt": "2026-12-19T12:25:00-05:00",
       "notes": [
         "Fact check: matches the Core EM Peritonsillar Abscess article (Di Coneybeare, MD), which notes the carotid artery lies 5 to 25 mm posteriorly and laterally and recommends intraoral ultrasound with color Doppler to locate it. Standard ED safety practice also uses a trimmed needle guard (~1 cm exposed). No fact-check concern."
+      ]
+    },
+    {
+      "id": "x-reply-2026-12-20-pta-saqashqary-antibiotics",
+      "status": "pending",
+      "platform": "X",
+      "account": "@Core_EM",
+      "authorHandle": "@saqashqary",
+      "authorName": "SQ less painful",
+      "authorVerified": false,
+      "replyText": "@Core_EM Can improve with antibiotics alone",
+      "replyUrl": "https://x.com/saqashqary/status/2134354446100427038",
+      "parent": {
+        "title": "Core EM Peritonsillar Abscess card set",
+        "url": "https://x.com/Core_EM/status/2134321951154086137",
+        "articleUrl": "https://coreem.net/core/peritonsillar-abscess/",
+        "postedAt": "2026-12-19T11:16:21-05:00",
+        "postId": "2026-12-19|X|Peritonsillar Abscess"
+      },
+      "why": "Emergency physician (908 followers, med ed) raising a valid medical-management point on the high-performing Peritonsillar Abscess card set",
+      "draftText": "True for selected small, uncomplicated cases without airway compromise, where antibiotics, steroids, and close follow-up can work. For larger or more symptomatic abscesses, drainage gives faster pain relief and source control, especially if they cannot tolerate PO.",
+      "createdAt": "2026-12-20T12:20:00-05:00",
+      "notes": [
+        "Fact check: selected small, uncomplicated PTAs without airway compromise can resolve with medical management alone (antibiotics, steroids, analgesia, close follow-up), supported by observational/retrospective data (e.g., Battaglia et al. 2018). Drainage remains standard for larger or more symptomatic abscesses, poor PO tolerance, or faster symptom relief. The 2015 Core EM article focuses on needle aspiration plus antibiotics and does not discuss medical-only management. No fact-check concern."
       ]
     }
   ]
