@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T12:20:17-05:00",
+  "generatedAt": "2026-12-20T18:54:46-05:00",
   "dataAsOf": "2026-12-20 8:39 AM ET",
   "today": "2026-12-20",
   "igPaused": false,
@@ -1306,12 +1306,37 @@
       "format": "carousel",
       "slotType": "X",
       "author": "Erica Cohen, MD",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "TO MAKE",
+      "postText": "Measles was supposed to be a history lesson.\nIt keeps coming back for a refresher.\n\nSwipe for how to recognize measles and protect everyone in the waiting room.\n\nBy Erica Cohen, MD\nhttps://coreem.net/core/measles/\n#FOAMed #EmergencyMedicine",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/1_pRBDkiJwFdJSo_68LrSUGVppAfYz-s_"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1su1byT5e_1TnqFGIGGqhYkIlUYgqjaY5/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1S_lntiEyIxncWPRdeB59QXj126Wk0UjS/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1E_01KwWFVHGXqn4iI_uNOQfK6-nKIKHL/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/17hvCC5vUcWNgh3kvjfAZpW4rPNtqoRSc/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1zI1J_yXgF3L7kHV2oqWFOVJu3bvEr_ON/view"
+        }
+      ],
+      "sheetStatus": "READY",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:measles-card1.jpg",
+      "ratio": "1080/1350",
       "time": "8:00 AM ET",
       "captions": [
         "Measles was supposed to be a history lesson.\nIt keeps coming back for a refresher.\n\nSwipe for how to recognize measles and protect everyone in the waiting room.\n\nBy Erica Cohen, MD\nhttps://coreem.net/core/measles/\n#FOAMed #EmergencyMedicine",
@@ -2811,12 +2836,38 @@
       "format": "carousel",
       "slotType": "MIRROR X",
       "author": "",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "TO WRITE",
+      "postText": "Measles was supposed to be a history lesson.\nIt keeps coming back for a refresher.\n\nSwipe for how to recognize measles and protect everyone in the waiting room.\n\nBy Erica Cohen, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Measles",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/1_pRBDkiJwFdJSo_68LrSUGVppAfYz-s_"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1su1byT5e_1TnqFGIGGqhYkIlUYgqjaY5/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1S_lntiEyIxncWPRdeB59QXj126Wk0UjS/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1E_01KwWFVHGXqn4iI_uNOQfK6-nKIKHL/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/17hvCC5vUcWNgh3kvjfAZpW4rPNtqoRSc/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1zI1J_yXgF3L7kHV2oqWFOVJu3bvEr_ON/view"
+        }
+      ],
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 75. post_ready folder first in media: https://drive.google.com/drive/folders/1_pRBDkiJwFdJSo_68LrSUGVppAfYz-s_.",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:measles-card1.jpg",
+      "ratio": "1080/1350",
+      "time": "10:00 AM ET",
       "captions": [
         "Measles was supposed to be a history lesson.\nIt keeps coming back for a refresher.\n\nSwipe for how to recognize measles and protect everyone in the waiting room.\n\nBy Erica Cohen, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Measles",
         "Fever, rash, and a waiting room full of people.\nThink measles before it spreads.\n\nSwipe for recognition, isolation, and the complications to watch for.\n\nBy Erica Cohen, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Measles",
@@ -5063,16 +5114,6 @@
       ]
     },
     {
-      "id": "2026-12-22|X|Measles",
-      "date": "2026-12-22",
-      "platform": "X",
-      "title": "Measles",
-      "gaps": [
-        "needs media made",
-        "no post text"
-      ]
-    },
-    {
       "id": "2026-12-26|X|Infant Botulism",
       "date": "2026-12-26",
       "platform": "X",
@@ -5477,16 +5518,6 @@
       "date": "2026-12-24",
       "platform": "IG",
       "title": "Ep 225 Group A Strep",
-      "gaps": [
-        "no media link",
-        "no post text"
-      ]
-    },
-    {
-      "id": "2026-12-22|IG|Measles",
-      "date": "2026-12-22",
-      "platform": "IG",
-      "title": "Measles",
       "gaps": [
         "no media link",
         "no post text"
