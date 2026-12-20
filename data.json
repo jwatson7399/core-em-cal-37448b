@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T20:40:02-05:00",
-  "dataAsOf": "2026-12-19 8:32 AM ET",
-  "today": "2026-12-19",
+  "generatedAt": "2026-12-20T08:39:22-05:00",
+  "dataAsOf": "2026-12-20 8:39 AM ET",
+  "today": "2026-12-20",
   "igPaused": false,
   "posts": [
     {
@@ -1789,16 +1789,11 @@
           "href": "https://drive.google.com/file/d/1ACOBS4Fm1VY3mAXMOT1-62avSMzpEDNw/view"
         }
       ],
-      "sheetStatus": "READY 2026-12-19: FINALIZED. Card 3 v6 (horizontal probe orientation, carotid drawn lengthwise) approved by Julian and Claude Opus 5.5 Medium PASS. Card 4 v2: Julian chose clindamycin 300 mg QID (was 150 mg QID); Penicillin VK 500 mg QID + metronidazole 500 mg QID kept as is; Claude Opus 5.5 Medium PASS. Card 3 and Card 4 replaced in Drive, post_ready PNGs rebuilt (1080x1350, IHDR/IDAT/IEND only, chunks verified), preview PDF rebuilt; older Card 3, Card 4 and PDF files moved to Drive trash. Status stays READY; Julian posts himself.",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-19 11:16 AM ET https://x.com/Core_EM/status/2134321951154086137",
+      "posted": true,
       "thumb": "asset:pta-card1.jpg",
       "ratio": "1080/1350",
-      "time": "8:00 AM ET",
-      "captions": [
-        "The worst sore throat of their life\nmight need a needle.\n\nSwipe for how to diagnose and drain a peritonsillar abscess.\n\nBy Di Coneybeare, MD\nhttps://coreem.net/core/peritonsillar-abscess/\n#FOAMed #EmergencyMedicine",
-        "Hot potato voice and trismus.\nThat's not just pharyngitis.\n\nSwipe for the approach to peritonsillar abscess.\n\nBy Di Coneybeare, MD\nhttps://coreem.net/core/peritonsillar-abscess/\n#FOAMed #EmergencyMedicine",
-        "Peritonsillar abscess drainage\nis an ED procedure worth getting good at.\n\nSwipe for diagnosis, ultrasound, and drainage.\n\nBy Di Coneybeare, MD\nhttps://coreem.net/core/peritonsillar-abscess/\n#FOAMed #EmergencyMedicine"
-      ]
+      "time": "8:00 AM ET"
     },
     {
       "id": "2027-01-02|X|Aortic Dissection",
@@ -2719,7 +2714,7 @@
           "href": "https://drive.google.com/file/d/1f3LTIq6lNOtTeqPQGL_Z9FFkXHvgS6CX/view"
         }
       ],
-      "sheetStatus": "POSTED 2026-12-17 10:53 AM ET https://www.instagram.com/core.em/p/DhDi6H4G22X/ (went up the day after its X post). Earlier: SCRAPPED 2026-12-17 (mirror not posted same day as X). Earlier: Auto-rescheduled 2026-12-16 from Tue 2026-12-15 to Wed 2026-12-16 1:00 PM ET, with its X post (not posted by the next day). Alternative: Fri 2026-12-18 10:00 AM ET. READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 71. post_ready folder first in media: https://drive.google.com/drive/folders/16k0ZoJK0XA5x36fy6-QbjoXhd5Dauj9Z. Final 4-card set 2026-12-14, 1122x1402, hook \"A silent chest signals impending respiratory failure\". Claude audit: https://claude.ai/chat/cd759cc5-5993-470a-9841-759fce54361e (cards 1 and 3 passed; card 2 content passed; card 4 corrections applied). 2026-12-14 finishing patches: card 3 subtitle \"Use the exact doses from the Core EM table\" removed by filling with the local background (2x check clean, no seam); card 2 kept as is (the hyphen test for \"Mild-moderate\" left uneven spacing around the dash at 2x); card 4 left as is. Drive folder: https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo. 2026-12-15: v3 visual-led remake approved by Julian (\"Asthma cards look good, post today\"). Hook card 1 \"What if the wheezing disappears?\"; card 2 \"How sick is this child?\"; card 3 \"Treating pediatric asthma\"; card 4 \"Give them time to exhale\". New Drive folder Core EM Infographics / Pediatric Asthma Tue 12/15 v3: https://drive.google.com/drive/folders/1GA_fTd9EbpBy1y_K29fasEhLFsrIARzo; post_ready: https://drive.google.com/drive/folders/1TLHPj797kODP3fqlkDDcasIz6o6LDVNz. Supersedes the 2026-12-14 set in https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo.",
+      "sheetStatus": "POSTED 2026-12-17 10:53 AM ET https://www.instagram.com/core.em/p/DhDi6H4G22X/ (went up the day after its X post). Earlier: SCRAPPED. Dropped 2026-12-17: mirror not posted same day as X (X posted 12/16 10:17 AM ET; browser check of @core.em 2026-12-17 8:42 AM ET confirmed not live); no IG catch-ups per Julian's 12/11 rule. Earlier: Auto-rescheduled 2026-12-16 from Tue 2026-12-15 10:00 AM ET to Wed 2026-12-16 1:00 PM ET, with its X post (not seen posted by the next day; read-only checks of @Core_EM and @core.em on 2026-12-16 found no Pediatric Asthma post). Alternative offered: Fri 2026-12-18 10:00 AM ET. READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 71. post_ready folder first in media: https://drive.google.com/drive/folders/16k0ZoJK0XA5x36fy6-QbjoXhd5Dauj9Z. Final 4-card set 2026-12-14, 1122x1402, hook \"A silent chest signals impending respiratory failure\". Claude audit: https://claude.ai/chat/cd759cc5-5993-470a-9841-759fce54361e (cards 1 and 3 passed; card 2 content passed; card 4 corrections applied). 2026-12-14 finishing patches: card 3 subtitle \"Use the exact doses from the Core EM table\" removed by filling with the local background (2x check clean, no seam); card 2 kept as is (the hyphen test for \"Mild-moderate\" left uneven spacing around the dash at 2x); card 4 left as is. Drive folder: https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo. 2026-12-15 v3 visual-led remake (1080x1350), approved by Julian 2026-12-15 (\"Asthma cards look good, post today\"); posts today Tue 2026-12-15, X 8:00 AM ET with IG mirror 10:00 AM ET. Card 1 \"What if the wheezing disappears?\"; card 2 \"How sick is this child?\"; card 3 \"Treating pediatric asthma\"; card 4 \"Give them time to exhale\". Cards made with ChatGPT Astra 6.3, Claude Opus 5.5 audit FIX then corrections applied. New Drive folder Core EM Infographics / Pediatric Asthma Tue 12/15 v3: https://drive.google.com/drive/folders/1GA_fTd9EbpBy1y_K29fasEhLFsrIARzo. post_ready (rebuilt 2026-12-15 from the v3 cards): 1080x1350 PNGs rebuilt from raw pixels, IHDR/IDAT/IEND only, chunks verified: https://drive.google.com/drive/folders/1TLHPj797kODP3fqlkDDcasIz6o6LDVNz. Supersedes the 2026-12-14 set in https://drive.google.com/drive/folders/1pp619QCsjJ4zGMKVTLDfr2t2Y0iHVCyo (left unchanged).",
       "posted": true,
       "thumb": "asset:pediatric-asthma-card1.jpg",
       "ratio": "1080/1350",
@@ -4137,16 +4132,11 @@
           "href": "https://drive.google.com/file/d/1ACOBS4Fm1VY3mAXMOT1-62avSMzpEDNw/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 73. post_ready folder first in media: https://drive.google.com/drive/folders/1B0F7a8wL3pG4QkK-KRt_Co_JdfIwLiIR. Aligned 2026-12-02 to match X: mirror row created for the X card set on Sat 2026-12-19 (Julian t445u). IG caption options are in captions.json. 2026-12-17: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 Medium. Claude Opus 5.5 PASS (cards 2 and 3 fixed after a first-round FAIL and passed re-audit; cards 1 and 4 PASS WITH NOTE). Claude audit: https://claude.ai/chat/bc9d2ee0-c6ff-454b-9d70-2d6fa887af13. Card 4 2015 abx doses flagged for Julian sign-off: clindamycin 150 mg QID looks low for an adult (Claude suggests common adult dosing is around 300 mg QID to 450 mg TID), metronidazole 500 mg QID is more frequent than the usual 500 mg TID, and the source is from 2015. Drive folder Core EM Infographics / Peritonsillar Abscess: https://drive.google.com/drive/folders/1TE6ipsTOe9dq1RObu1tYDOeu1nc7yjC0. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, chunks verified): https://drive.google.com/drive/folders/1B0F7a8wL3pG4QkK-KRt_Co_JdfIwLiIR. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself. 2026-12-19: FINALIZED. Card 3 v6 (horizontal probe orientation, carotid drawn lengthwise) approved by Julian and Claude Opus 5.5 Medium PASS. Card 4 v2: Julian chose clindamycin 300 mg QID (was 150 mg QID); Penicillin VK 500 mg QID + metronidazole 500 mg QID kept as is; Claude Opus 5.5 Medium PASS. Card 3 and Card 4 replaced in Drive, post_ready PNGs rebuilt (1080x1350, IHDR/IDAT/IEND only, chunks verified), preview PDF rebuilt; older Card 3, Card 4 and PDF files moved to Drive trash. Status stays READY; Julian posts himself.",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-19 11:20 AM ET https://www.instagram.com/core.em/p/DhIvn8toPQ6/ (found by read-only browser check of @core.em on 2026-12-20). Earlier: READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 73. post_ready folder first in media: https://drive.google.com/drive/folders/1B0F7a8wL3pG4QkK-KRt_Co_JdfIwLiIR. Aligned 2026-12-02 to match X: mirror row created for the X card set on Sat 2026-12-19 (Julian t445u). IG caption options are in captions.json. 2026-12-17: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 Medium. Claude Opus 5.5 PASS (cards 2 and 3 fixed after a first-round FAIL and passed re-audit; cards 1 and 4 PASS WITH NOTE). Claude audit: https://claude.ai/chat/bc9d2ee0-c6ff-454b-9d70-2d6fa887af13. Card 4 2015 abx doses flagged for Julian sign-off: clindamycin 150 mg QID looks low for an adult (Claude suggests common adult dosing is around 300 mg QID to 450 mg TID), metronidazole 500 mg QID is more frequent than the usual 500 mg TID, and the source is from 2015. Drive folder Core EM Infographics / Peritonsillar Abscess: https://drive.google.com/drive/folders/1TE6ipsTOe9dq1RObu1tYDOeu1nc7yjC0. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, chunks verified): https://drive.google.com/drive/folders/1B0F7a8wL3pG4QkK-KRt_Co_JdfIwLiIR. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself. 2026-12-19: FINALIZED. Card 3 v6 (horizontal probe orientation, carotid drawn lengthwise) approved by Julian and Claude Opus 5.5 Medium PASS. Card 4 v2: Julian chose clindamycin 300 mg QID (was 150 mg QID); Penicillin VK 500 mg QID + metronidazole 500 mg QID kept as is; Claude Opus 5.5 Medium PASS. Card 3 and Card 4 replaced in Drive, post_ready PNGs rebuilt (1080x1350, IHDR/IDAT/IEND only, chunks verified), preview PDF rebuilt; older Card 3, Card 4 and PDF files moved to Drive trash. Status stays READY; Julian posts himself.",
+      "posted": true,
       "thumb": "asset:pta-card1.jpg",
       "ratio": "1080/1350",
-      "time": "10:00 AM ET",
-      "captions": [
-        "The worst sore throat of their life\nmight need a needle.\n\nSwipe for how to diagnose and drain a peritonsillar abscess.\n\nBy Di Coneybeare, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd",
-        "Hot potato voice and trismus.\nThat's not just pharyngitis.\n\nSwipe for the approach to peritonsillar abscess.\n\nBy Di Coneybeare, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd",
-        "Peritonsillar abscess drainage\nis an ED procedure worth getting good at.\n\nSwipe for diagnosis, ultrasound, and drainage.\n\nBy Di Coneybeare, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd"
-      ]
+      "time": "10:00 AM ET"
     },
     {
       "id": "2027-01-02|IG|Aortic Dissection",
