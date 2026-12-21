@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T10:06:18-05:00",
+  "generatedAt": "2026-12-21T12:24:00-05:00",
   "dataAsOf": "2026-12-21 8:36 AM ET",
   "today": "2026-12-21",
   "igPaused": false,
@@ -6500,6 +6500,55 @@
       "createdAt": "2026-12-20T12:20:00-05:00",
       "notes": [
         "Fact check: selected small, uncomplicated PTAs without airway compromise can resolve with medical management alone (antibiotics, steroids, analgesia, close follow-up), supported by observational/retrospective data (e.g., Battaglia et al. 2018). Drainage remains standard for larger or more symptomatic abscesses, poor PO tolerance, or faster symptom relief. The 2015 Core EM article focuses on needle aspiration plus antibiotics and does not discuss medical-only management. No fact-check concern."
+      ]
+    },
+    {
+      "id": "x-reply-2026-12-21-pta-drgeorgedavis-costantino",
+      "status": "pending",
+      "platform": "X",
+      "account": "@Core_EM",
+      "authorHandle": "@drgeorgedavis",
+      "authorName": "George Davis, MD",
+      "authorVerified": true,
+      "replyText": "@Core_EM Intraoral ultrasound is the biggest upgrade to PTA drainage. Costantino's RCT found scanning first cut CT use from 35% to 0% and ENT consults from 50% to 7%, and it told abscess from cellulitis correctly in 100% vs 64%.",
+      "replyUrl": "https://x.com/drgeorgedavis/status/2134707672100274177",
+      "parent": {
+        "title": "Core EM Peritonsillar Abscess card set",
+        "url": "https://x.com/Core_EM/status/2134321951154086137",
+        "articleUrl": "https://coreem.net/core/peritonsillar-abscess/",
+        "postedAt": "2026-12-19T11:16:21-05:00",
+        "postId": "2026-12-19|X|Peritonsillar Abscess"
+      },
+      "why": "Verified EM attending adding Costantino 2012 RCT data on a high-performing PTA card set (8k+ views, 128 likes).",
+      "draftText": "Agree, scanning first changes the whole procedure. Small trial (n=28), but the numbers match real-world practice: fewer blind sticks, less CT, and you map the carotid before you go in. When trismus blocks the endocavitary probe, a submandibular view still helps.",
+      "createdAt": "2026-12-21T12:25:00-05:00",
+      "notes": [
+        "Fact-checked against PubMed abstract (Costantino et al., Acad Emerg Med 2012, PMID 22687177): n=28 (14 per arm), diagnostic accuracy 100% vs 64% (p=0.04), successful purulent aspiration 100% vs 50% (p=0.04), ENT consult 7% vs 50% (p=0.03), CT use 0% vs 35% (p=0.04). All cited figures match."
+      ]
+    },
+    {
+      "id": "x-reply-2026-12-21-ptx-drgeorgedavis-brown-nejm",
+      "status": "pending",
+      "platform": "X",
+      "account": "@Core_EM",
+      "authorHandle": "@drgeorgedavis",
+      "authorName": "George Davis, MD",
+      "authorVerified": true,
+      "replyText": "@Core_EM Brown's 2020 NEJM trial changed how a lot of us approach primary spontaneous pneumothorax. 84.6% in the conservative arm never needed a tube, with 94.4% re-expansion at 8 weeks. Are you seeing pushback from inpatient teams or patients on observation with close follow-up?",
+      "replyUrl": "https://x.com/drgeorgedavis/status/2135006865645846887",
+      "parent": {
+        "title": "Ep 213 Pneumothorax",
+        "url": "https://x.com/Core_EM/status/2134751602015887545",
+        "articleUrl": "https://coreem.net/podcast/episode-213-pneumothorax/",
+        "postedAt": "2026-12-20T15:43:38-05:00",
+        "postId": "2026-12-20|X|Ep 213 Pneumothorax"
+      },
+      "why": "Direct clinical question from a verified EM attending citing Brown 2020 NEJM on conservative PSP management.",
+      "draftText": "Still some pushback, mostly when a big pneumothorax on film makes everyone nervous even if the patient looks great. Tight selection (young, first-time PSP, stable, reliable follow-up) and shared decision-making help, and Brown's missing-data caveat is worth noting.",
+      "createdAt": "2026-12-21T12:25:00-05:00",
+      "notes": [
+        "Fact-checked against PubMed abstract (Brown et al., NEJM 2020, PMID 31995686): 316 patients ages 14 to 50 with first-known unilateral moderate-to-large PSP; 84.6% (137/162) in conservative arm avoided intervention; complete-case 8-week re-expansion 94.4% (118/125) vs 98.5% (129/131), p=0.02 for noninferiority, though imputing missing data after day 56 as failure fell outside the -9% margin (82.5% vs 93.5%). All cited figures match.",
+        "Adjust the opening if your own local inpatient/consult pushback experience differs."
       ]
     }
   ]
