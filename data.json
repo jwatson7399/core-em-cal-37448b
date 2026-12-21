@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T07:41:14-05:00",
+  "generatedAt": "2026-12-21T08:33:12-05:00",
   "dataAsOf": "2026-12-20 8:39 AM ET",
   "today": "2026-12-21",
   "igPaused": false,
@@ -136,14 +136,14 @@
       "time": "10:00 AM ET"
     },
     {
-      "id": "2026-12-21|X|Ep 9.1 The Evolution of Pain Management with Sergey Motov",
-      "date": "2026-12-21",
+      "id": "2026-12-23|X|Ep 9.1 The Evolution of Pain Management with Sergey Motov",
+      "date": "2026-12-23",
       "platform": "X",
       "title": "Ep 9.1 The Evolution of Pain Management with Sergey Motov",
-      "format": "video",
+      "format": "carousel",
       "slotType": "X",
-      "author": "",
-      "postText": "Pain control in the ED has come a long way.\nFrom poppy seeds to ketamine, to be exact.\n\nWatch for a Grand Rounds tour of how ED pain care evolved and where it can go.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nhttps://coreem.net/podcast/episode-9-1/\n#FOAMed",
+      "author": "Sergey Motov, MD",
+      "postText": "Pain control in the ED has come a long way.\nFrom poppy seeds to ketamine, to be exact.\n\nSwipe for a tour of how ED pain care evolved and where it can go.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nhttps://coreem.net/podcast/episode-9-1/\n#FOAMed",
       "media": [],
       "sheetStatus": "TO MAKE",
       "posted": false,
@@ -151,9 +151,9 @@
       "ratio": "",
       "time": "8:00 AM ET",
       "captions": [
-        "Pain control in the ED has come a long way.\nFrom poppy seeds to ketamine, to be exact.\n\nWatch for a Grand Rounds tour of how ED pain care evolved and where it can go.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nhttps://coreem.net/podcast/episode-9-1/\n#FOAMed",
-        "Opioids used to be the only answer to pain.\nThey were never the only option.\n\nWatch for the non-opioid toolbox and how to think about it on shift.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nhttps://coreem.net/podcast/episode-9-1/\n#FOAMed",
-        "Treating pain well is a core ED skill.\nTreating it wisely is the harder one.\n\nWatch for where ketamine and other non-opioid options fit.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nhttps://coreem.net/podcast/episode-9-1/\n#FOAMed"
+        "Pain control in the ED has come a long way.\nFrom poppy seeds to ketamine, to be exact.\n\nSwipe for a tour of how ED pain care evolved and where it can go.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nhttps://coreem.net/podcast/episode-9-1/\n#FOAMed",
+        "Opioids used to be the only answer to pain.\nThey were never the only option.\n\nSwipe for the non-opioid toolbox and how to think about it on shift.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nhttps://coreem.net/podcast/episode-9-1/\n#FOAMed",
+        "Treating pain well is a core ED skill.\nTreating it wisely is the harder one.\n\nSwipe for where ketamine and other non-opioid options fit.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nhttps://coreem.net/podcast/episode-9-1/\n#FOAMed"
       ]
     },
     {
@@ -2236,14 +2236,14 @@
       ]
     },
     {
-      "id": "2026-12-23|X|The SQuID Protocol: Subcutaneous Insulin in DKA",
-      "date": "2026-12-23",
+      "id": "2026-12-21|X|The SQuID Protocol: Subcutaneous Insulin in DKA",
+      "date": "2026-12-21",
       "platform": "X",
       "title": "The SQuID Protocol: Subcutaneous Insulin in DKA",
       "format": "carousel",
       "slotType": "X",
       "author": "Naillid Felipe, MD",
-      "postText": "Does every DKA patient need an ICU?\nIn one academic center, selected mild-to-moderate DKA patients got subcutaneous lispro on an observation unit. ED stays were shorter, with no safety difference by rescue dextrose.\n\nSwipe for who qualifies, the glucose-check schedule, and the limits.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
+      "postText": "Does every DKA patient need an ICU?\nSelected mild-to-moderate DKA patients got subcutaneous lispro: shorter ED stays, no safety difference by rescue dextrose.\n\nSwipe for who qualifies and the limits.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
       "media": [
         {
           "label": "post_ready folder (1080x1350, post from these)",
@@ -2276,9 +2276,9 @@
       "ratio": "1122/1402",
       "time": "8:00 AM ET",
       "captions": [
-        "Does every DKA patient need an ICU?\nIn one academic center, selected mild-to-moderate DKA patients got subcutaneous lispro on an observation unit. ED stays were shorter, with no safety difference by rescue dextrose.\n\nSwipe for who qualifies, the glucose-check schedule, and the limits.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
-        "Mild DKA does not always mean an ICU bed.\nThe SQuID protocol used subcutaneous lispro with point-of-care glucose every 2 hours on an inpatient observation unit.\n\nSwipe for the eligibility criteria, the protocol, and what the study showed.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
-        "Shorter ED stays, and no safety difference by rescue dextrose.\nThat was the SQuID result in 177 patients with mild-to-moderate DKA at a single center.\n\nSwipe for the study, who qualified, and the caveats.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine"
+        "Does every DKA patient need an ICU?\nSelected mild-to-moderate DKA patients got subcutaneous lispro: shorter ED stays, no safety difference by rescue dextrose.\n\nSwipe for who qualifies and the limits.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
+        "Mild DKA does not always mean an ICU bed.\nThe SQuID protocol used subcutaneous lispro with glucose checks every 2 hours on an observation unit.\n\nSwipe for eligibility and results.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
+        "Shorter ED stays, and no safety difference by rescue dextrose.\nThat was the SQuID result in 177 patients with mild-to-moderate DKA at one center.\n\nSwipe for who qualified and the caveats.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine"
       ]
     },
     {
@@ -2777,24 +2777,24 @@
       "time": "10:00 AM ET"
     },
     {
-      "id": "2026-12-21|IG|Ep 9.1 The Evolution of Pain Management with Sergey Motov",
-      "date": "2026-12-21",
+      "id": "2026-12-23|IG|Ep 9.1 The Evolution of Pain Management with Sergey Motov",
+      "date": "2026-12-23",
       "platform": "IG",
       "title": "Ep 9.1 The Evolution of Pain Management with Sergey Motov",
-      "format": "Reel",
+      "format": "carousel",
       "slotType": "MIRROR X",
       "author": "",
-      "postText": "Pain control in the ED has come a long way.\nFrom poppy seeds to ketamine, to be exact.\n\nWatch for a Grand Rounds tour of how ED pain care evolved and where it can go.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PainManagement",
+      "postText": "Pain control in the ED has come a long way.\nFrom poppy seeds to ketamine, to be exact.\n\nSwipe for a tour of how ED pain care evolved and where it can go.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PainManagement",
       "media": [],
-      "sheetStatus": "TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Thu 2026-12-17 to Mon 2026-12-21, the date of its X post, so both platforms get it the same day (Julian t445u).",
+      "sheetStatus": "TO MAKE (4-card Astra infographic set; caption written, cards still to build). Post time: 10:00 AM ET. Mirror of the X card post the same day. Aligned 2026-12-21 to match X: moved from Mon 2026-12-21 to Wed 2026-12-23 and changed from Reel to a 4-card carousel (Julian t499u).",
       "posted": false,
       "thumb": "",
       "ratio": "",
       "time": "10:00 AM ET",
       "captions": [
-        "Pain control in the ED has come a long way.\nFrom poppy seeds to ketamine, to be exact.\n\nWatch for a Grand Rounds tour of how ED pain care evolved and where it can go.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PainManagement",
-        "Opioids used to be the only answer to pain.\nThey were never the only option.\n\nWatch for the non-opioid toolbox and how to think about it on shift.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PainManagement",
-        "Treating pain well is a core ED skill.\nTreating it wisely is the harder one.\n\nWatch for where ketamine and other non-opioid options fit.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PainManagement"
+        "Pain control in the ED has come a long way.\nFrom poppy seeds to ketamine, to be exact.\n\nSwipe for a tour of how ED pain care evolved and where it can go.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PainManagement",
+        "Opioids used to be the only answer to pain.\nThey were never the only option.\n\nSwipe for the non-opioid toolbox and how to think about it on shift.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PainManagement",
+        "Treating pain well is a core ED skill.\nTreating it wisely is the harder one.\n\nSwipe for where ketamine and other non-opioid options fit.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PainManagement"
       ]
     },
     {
@@ -4600,8 +4600,8 @@
       ]
     },
     {
-      "id": "2026-12-23|IG|The SQuID Protocol: Subcutaneous Insulin in DKA",
-      "date": "2026-12-23",
+      "id": "2026-12-21|IG|The SQuID Protocol: Subcutaneous Insulin in DKA",
+      "date": "2026-12-21",
       "platform": "IG",
       "title": "The SQuID Protocol: Subcutaneous Insulin in DKA",
       "format": "carousel",
@@ -4634,7 +4634,7 @@
           "href": "https://drive.google.com/file/d/1aellk1kmSDir3ZyfkXUun7U7DB5k9fUs/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. post_ready folder first in media: https://drive.google.com/drive/folders/1WcvYcDn2rlQc9Db5NmPYGsFltx444QlC. Final 4-card set 2026-12-11 (hook \"Does every DKA patient need an ICU?\", Claude Opus 5.5 Medium audit PASS, per Julian 2026-12-11; replaces the 2026-12-09 set, old files in archive_old: https://drive.google.com/drive/folders/1JdaRaeHGLI5nVNoAt48kqHXWgMGkICTk). Drive folder: https://drive.google.com/drive/folders/1YmnH794cxfJzXvefA4xmU7FGXvCbGVio.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-21 to match X: moved from Wed 2026-12-23 to Mon 2026-12-21, the date of its X post (SQuID took Ep 9.1's slot, Julian t499u). Mirror of the X card post the same day. post_ready folder first in media: https://drive.google.com/drive/folders/1WcvYcDn2rlQc9Db5NmPYGsFltx444QlC. Final 4-card set 2026-12-11 (hook \"Does every DKA patient need an ICU?\", Claude Opus 5.5 Medium audit PASS, per Julian 2026-12-11; replaces the 2026-12-09 set, old files in archive_old: https://drive.google.com/drive/folders/1JdaRaeHGLI5nVNoAt48kqHXWgMGkICTk). Drive folder: https://drive.google.com/drive/folders/1YmnH794cxfJzXvefA4xmU7FGXvCbGVio.",
       "posted": false,
       "thumb": "asset:squid-card1.jpg",
       "ratio": "1122/1402",
@@ -4704,8 +4704,8 @@
       ]
     },
     {
-      "id": "2026-12-21|X|Ep 9.1 The Evolution of Pain Management with Sergey Motov",
-      "date": "2026-12-21",
+      "id": "2026-12-23|X|Ep 9.1 The Evolution of Pain Management with Sergey Motov",
+      "date": "2026-12-23",
       "platform": "X",
       "title": "Ep 9.1 The Evolution of Pain Management with Sergey Motov",
       "gaps": [
@@ -5493,12 +5493,12 @@
       ]
     },
     {
-      "id": "2026-12-21|IG|Ep 9.1 The Evolution of Pain Management with Sergey Motov",
-      "date": "2026-12-21",
+      "id": "2026-12-23|IG|Ep 9.1 The Evolution of Pain Management with Sergey Motov",
+      "date": "2026-12-23",
       "platform": "IG",
       "title": "Ep 9.1 The Evolution of Pain Management with Sergey Motov",
       "gaps": [
-        "no media link"
+        "needs media made"
       ]
     },
     {
