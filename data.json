@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T18:54:46-05:00",
+  "generatedAt": "2026-12-21T07:41:14-05:00",
   "dataAsOf": "2026-12-20 8:39 AM ET",
-  "today": "2026-12-20",
+  "today": "2026-12-21",
   "igPaused": false,
   "posts": [
     {
@@ -129,16 +129,11 @@
           "href": "https://drive.google.com/file/d/1f8oSqqSK0lKPubV7vAvSTclh-FnJX4iD/view"
         }
       ],
-      "sheetStatus": "READY",
-      "posted": false,
+      "sheetStatus": "POSTED / POSTED",
+      "posted": true,
       "thumb": "asset:ep213-x.jpg",
       "ratio": "1080/1350",
-      "time": "10:00 AM ET",
-      "captions": [
-        "Air where it doesn't belong.\nThe question is how much it matters.\n\nWatch for who needs a tube, who needs a needle, and who just needs time.\n\n#TBT Core EM Ep 213 (2025) with Dr. Christopher Pham\nhttps://coreem.net/podcast/episode-213-pneumothorax/\n#FOAMed",
-        "Not every pneumothorax needs a chest tube.\nThe trick is knowing which one does.\n\nWatch for risks, diagnosis, and management pearls.\n\n#TBT Core EM Ep 213 (2025) with Dr. Christopher Pham\nhttps://coreem.net/podcast/episode-213-pneumothorax/\n#FOAMed",
-        "A pneumothorax can be a footnote\nor the reason your patient is crashing.\n\nWatch for how to tell which one you're looking at.\n\n#TBT Core EM Ep 213 (2025) with Dr. Christopher Pham\nhttps://coreem.net/podcast/episode-213-pneumothorax/\n#FOAMed"
-      ]
+      "time": "10:00 AM ET"
     },
     {
       "id": "2026-12-21|X|Ep 9.1 The Evolution of Pain Management with Sergey Motov",
@@ -148,7 +143,7 @@
       "format": "video",
       "slotType": "X",
       "author": "",
-      "postText": "",
+      "postText": "Pain control in the ED has come a long way.\nFrom poppy seeds to ketamine, to be exact.\n\nWatch for a Grand Rounds tour of how ED pain care evolved and where it can go.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nhttps://coreem.net/podcast/episode-9-1/\n#FOAMed",
       "media": [],
       "sheetStatus": "TO MAKE",
       "posted": false,
@@ -2689,16 +2684,11 @@
           "href": "https://drive.google.com/file/d/1f8oSqqSK0lKPubV7vAvSTclh-FnJX4iD/view"
         }
       ],
-      "sheetStatus": "Auto-rescheduled 2026-12-19 with its X post from Fri 2026-12-18 to Sun 2026-12-20 1:00 PM ET (not seen posted by the next day; rule t243u). Alternative offered: Sun 2026-12-27. Post time: 1:00 PM ET. Earlier: Aligned 2026-12-18 with X: mirror moved from Thu 2026-12-17 to Fri 2026-12-18 10:00 AM ET to match its X post (X auto-rescheduled from Thu 12/17 to Fri 12/18; alternative Sun 12/20). Still READY. 2026-12-17 v2 fix: intro speaker card widened so \"Christopher Pham, MD\" sits inside the box with even padding, and the intro lung graphic moved right to clear it; nothing else changed (same audio, captions and timing). Drive 4:5 v2: https://drive.google.com/file/d/1NszbhQEHBT-4te14PiOa0uMHVcZk4itg/view . READY 2026-12-15: 4:5 rebuild with the new caption style. Post time: 10:00 AM ET. Mirror of the X video post the same day. Content Log row 72. Drive 4:5: https://drive.google.com/file/d/1NszbhQEHBT-4te14PiOa0uMHVcZk4itg/view . Old 9:16 kept for reference: https://drive.google.com/file/d/1f8oSqqSK0lKPubV7vAvSTclh-FnJX4iD/view . Earlier: TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Mon 2026-12-14 to Thu 2026-12-17, the date of its X post, so both platforms get it the same day (Julian t445u).",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-20 6:08 PM ET https://www.instagram.com/core.em/reel/DhMDE0-xjuW/",
+      "posted": true,
       "thumb": "asset:ep213-x.jpg",
       "ratio": "1080/1350",
-      "time": "1:00 PM ET",
-      "captions": [
-        "Air where it doesn't belong.\nThe question is how much it matters.\n\nWatch for who needs a tube, who needs a needle, and who just needs time.\n\n#TBT Core EM Ep 213 (2025) with Dr. Christopher Pham and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #Pneumothorax",
-        "Not every pneumothorax needs a chest tube.\nThe trick is knowing which one does.\n\nWatch for risks, diagnosis, and management pearls.\n\n#TBT Core EM Ep 213 (2025) with Dr. Christopher Pham and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #Pneumothorax",
-        "A pneumothorax can be a footnote\nor the reason your patient is crashing.\n\nWatch for how to tell which one you're looking at.\n\n#TBT Core EM Ep 213 (2025) with Dr. Christopher Pham and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #Pneumothorax"
-      ]
+      "time": "1:00 PM ET"
     },
     {
       "id": "2026-12-16|IG|Pediatric Asthma",
@@ -2794,7 +2784,7 @@
       "format": "Reel",
       "slotType": "MIRROR X",
       "author": "",
-      "postText": "",
+      "postText": "Pain control in the ED has come a long way.\nFrom poppy seeds to ketamine, to be exact.\n\nWatch for a Grand Rounds tour of how ED pain care evolved and where it can go.\n\n#TBT Core EM Ep 9.1 (2015) with Dr. Sergey Motov\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #PainManagement",
       "media": [],
       "sheetStatus": "TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Thu 2026-12-17 to Mon 2026-12-21, the date of its X post, so both platforms get it the same day (Julian t445u).",
       "posted": false,
@@ -4719,8 +4709,7 @@
       "platform": "X",
       "title": "Ep 9.1 The Evolution of Pain Management with Sergey Motov",
       "gaps": [
-        "needs media made",
-        "no post text"
+        "needs media made"
       ]
     },
     {
@@ -5509,8 +5498,7 @@
       "platform": "IG",
       "title": "Ep 9.1 The Evolution of Pain Management with Sergey Motov",
       "gaps": [
-        "no media link",
-        "no post text"
+        "no media link"
       ]
     },
     {
