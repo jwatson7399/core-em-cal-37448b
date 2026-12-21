@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T08:37:24-05:00",
+  "generatedAt": "2026-12-21T09:46:43-05:00",
   "dataAsOf": "2026-12-21 8:36 AM ET",
   "today": "2026-12-21",
   "igPaused": false,
@@ -2226,33 +2226,33 @@
       "media": [
         {
           "label": "post_ready folder (1080x1350, post from these)",
-          "href": "https://drive.google.com/drive/folders/1WcvYcDn2rlQc9Db5NmPYGsFltx444QlC"
+          "href": "https://drive.google.com/drive/folders/1o4yASqZUBT_lF6UCOEOzpKT3jLm4ZMAS"
         },
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1hh2qQMxya5kHptR28Ds0GZYGL3-ScLRC/view"
+          "href": "https://drive.google.com/file/d/1teyXcP-Z02lPX50qMVPMWD_skXGiurj2/view"
         },
         {
           "label": "Card 1",
-          "href": "https://drive.google.com/file/d/1PrnSxDWR1X4J_wu5Y1NP_EbreVrdHLae/view"
+          "href": "https://drive.google.com/file/d/1YGIlh6_1bI4fUvKjpaftKSPp_VwJyTbV/view"
         },
         {
           "label": "Card 2",
-          "href": "https://drive.google.com/file/d/1in4LJLpgT4zLAQKYbyY_PQWwkL_CAd1R/view"
+          "href": "https://drive.google.com/file/d/1E4MNjyfFOtd3rXME0WIdwWBi3MMsgNyl/view"
         },
         {
           "label": "Card 3",
-          "href": "https://drive.google.com/file/d/1hebnWkgv5h4_8PZOmXe3g2HSqYp44sdv/view"
+          "href": "https://drive.google.com/file/d/1yTgY9zcIBfl-2xnEgsOx5FC6DXr2Uew9/view"
         },
         {
           "label": "Card 4",
-          "href": "https://drive.google.com/file/d/1aellk1kmSDir3ZyfkXUun7U7DB5k9fUs/view"
+          "href": "https://drive.google.com/file/d/1Gf330e2mpmhucrQQcaYHhV85gN46KJd5/view"
         }
       ],
       "sheetStatus": "READY",
       "posted": false,
       "thumb": "asset:squid-card1.jpg",
-      "ratio": "1122/1402",
+      "ratio": "1080/1350",
       "time": "8:00 AM ET",
       "captions": [
         "Does every DKA patient need an ICU?\nSelected mild-to-moderate DKA patients got subcutaneous lispro: shorter ED stays, no safety difference by rescue dextrose.\n\nSwipe for who qualifies and the limits.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
@@ -4611,33 +4611,33 @@
       "media": [
         {
           "label": "post_ready folder (1080x1350, post from these)",
-          "href": "https://drive.google.com/drive/folders/1WcvYcDn2rlQc9Db5NmPYGsFltx444QlC"
+          "href": "https://drive.google.com/drive/folders/1o4yASqZUBT_lF6UCOEOzpKT3jLm4ZMAS"
         },
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1hh2qQMxya5kHptR28Ds0GZYGL3-ScLRC/view"
+          "href": "https://drive.google.com/file/d/1teyXcP-Z02lPX50qMVPMWD_skXGiurj2/view"
         },
         {
           "label": "Card 1",
-          "href": "https://drive.google.com/file/d/1PrnSxDWR1X4J_wu5Y1NP_EbreVrdHLae/view"
+          "href": "https://drive.google.com/file/d/1YGIlh6_1bI4fUvKjpaftKSPp_VwJyTbV/view"
         },
         {
           "label": "Card 2",
-          "href": "https://drive.google.com/file/d/1in4LJLpgT4zLAQKYbyY_PQWwkL_CAd1R/view"
+          "href": "https://drive.google.com/file/d/1E4MNjyfFOtd3rXME0WIdwWBi3MMsgNyl/view"
         },
         {
           "label": "Card 3",
-          "href": "https://drive.google.com/file/d/1hebnWkgv5h4_8PZOmXe3g2HSqYp44sdv/view"
+          "href": "https://drive.google.com/file/d/1yTgY9zcIBfl-2xnEgsOx5FC6DXr2Uew9/view"
         },
         {
           "label": "Card 4",
-          "href": "https://drive.google.com/file/d/1aellk1kmSDir3ZyfkXUun7U7DB5k9fUs/view"
+          "href": "https://drive.google.com/file/d/1Gf330e2mpmhucrQQcaYHhV85gN46KJd5/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-21 to match X: moved from Wed 2026-12-23 to Mon 2026-12-21, the date of its X post (SQuID took Ep 9.1's slot, Julian t499u). Mirror of the X card post the same day. post_ready folder first in media: https://drive.google.com/drive/folders/1WcvYcDn2rlQc9Db5NmPYGsFltx444QlC. Final 4-card set 2026-12-11 (hook \"Does every DKA patient need an ICU?\", Claude Opus 5.5 Medium audit PASS, per Julian 2026-12-11; replaces the 2026-12-09 set, old files in archive_old: https://drive.google.com/drive/folders/1JdaRaeHGLI5nVNoAt48kqHXWgMGkICTk). Drive folder: https://drive.google.com/drive/folders/1YmnH794cxfJzXvefA4xmU7FGXvCbGVio.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-21 to match X: moved from Wed 2026-12-23 to Mon 2026-12-21, the date of its X post (SQuID took Ep 9.1's slot, Julian t499u). Mirror of the X card post the same day. post_ready folder first in media: https://drive.google.com/drive/folders/1o4yASqZUBT_lF6UCOEOzpKT3jLm4ZMAS. v2 teaching-visual remake 2026-12-21 (Julian t502u): 4 cards, 1080x1350, Astra 6.3 Medium with cards 1, 3 and 4 refined at High; Claude Opus 5.5 Medium audit v2 re-audit PASS, zero must-fix items. Drive folder (owner-only): https://drive.google.com/drive/folders/1VyAegmqKuwAhCRNxK-Ax1skFC_MeKBZI. post_ready pixel-rebuilt, IHDR/IDAT/IEND only, verified. Supersedes the 2026-12-11 set (old post_ready https://drive.google.com/drive/folders/1WcvYcDn2rlQc9Db5NmPYGsFltx444QlC, old folder https://drive.google.com/drive/folders/1YmnH794cxfJzXvefA4xmU7FGXvCbGVio).",
       "posted": false,
       "thumb": "asset:squid-card1.jpg",
-      "ratio": "1122/1402",
+      "ratio": "1080/1350",
       "time": "10:00 AM ET",
       "captions": [
         "Does every DKA patient need an ICU?\nIn one academic center, selected mild-to-moderate DKA patients got subcutaneous lispro on an observation unit. ED stays were shorter, with no safety difference by rescue dextrose.\n\nSwipe for who qualifies, the glucose-check schedule, and the limits.\n\nBy Naillid Felipe, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #DKA",
