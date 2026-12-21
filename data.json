@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T12:24:00-05:00",
+  "generatedAt": "2026-12-21T16:04:26-05:00",
   "dataAsOf": "2026-12-21 8:36 AM ET",
   "today": "2026-12-21",
   "igPaused": false,
@@ -2322,11 +2322,11 @@
         },
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1oop7iRhRW44ggY8MUA-OMnPWE91Pjan2/view"
+          "href": "https://drive.google.com/file/d/1ypyXrTGua5m_PPVNhQC-j9jYTbZHjBLd/view"
         },
         {
           "label": "Card 1",
-          "href": "https://drive.google.com/file/d/1sHYK9wo6Mx3AJeECoc5MfcBeHMM0qFU3/view"
+          "href": "https://drive.google.com/file/d/1yH2TX1L-IpulmkZyChwxFqZ0Zd5t5Ke-/view"
         },
         {
           "label": "Card 2",
@@ -2338,7 +2338,7 @@
         },
         {
           "label": "Card 4",
-          "href": "https://drive.google.com/file/d/1RQ7lUj6tb7QFUphka_Z0-DIg6qP2WQ6x/view"
+          "href": "https://drive.google.com/file/d/1cqO5UrjQ2HAClMo87tHpBEiEjtJf7wVn/view"
         }
       ],
       "sheetStatus": "READY",
@@ -2349,7 +2349,7 @@
       "captions": [
         "Who are we when it comes to pain management?\n\nDr. Motov's 2015 Grand Rounds asks us to stop hiding the symptom and start hitting the mechanism. 4 cards on channels, enzymes, receptors, a stacked analgesic plan, and low-dose ketamine.\n\nhttps://coreem.net/podcast/episode-9-1/",
         "Every ED pain drug hits a target: an enzyme, a channel or a receptor.\n\nNSAIDs for colic, tricyclics and gabapentinoids for neuropathic pain, ketamine at the NMDA receptor. Opioids stay on as the titrated rescue.\n\nFull Grand Rounds with Dr. Motov:\nhttps://coreem.net/podcast/episode-9-1/",
-        "Low-dose ketamine (0.2-0.3 mg/kg) blunts NMDA wind-up and lowers the opioid dose needed in trauma.\n\nDr. Sergey Motov's 2015 Grand Rounds is a mechanism-first map of ED analgesia. 4 cards, then the full talk:\nhttps://coreem.net/podcast/episode-9-1/"
+        "Low-dose ketamine (0.2-0.3 mg/kg) blocks the NMDA receptor, blunting the pain amplification (wind-up) that repeated signaling causes, and lowers the opioid dose needed in trauma.\n\n4 cards, then Dr. Motov's 2015 Grand Rounds:\nhttps://coreem.net/podcast/episode-9-1/"
       ]
     },
     {
@@ -2817,11 +2817,11 @@
         },
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1oop7iRhRW44ggY8MUA-OMnPWE91Pjan2/view"
+          "href": "https://drive.google.com/file/d/1ypyXrTGua5m_PPVNhQC-j9jYTbZHjBLd/view"
         },
         {
           "label": "Card 1",
-          "href": "https://drive.google.com/file/d/1sHYK9wo6Mx3AJeECoc5MfcBeHMM0qFU3/view"
+          "href": "https://drive.google.com/file/d/1yH2TX1L-IpulmkZyChwxFqZ0Zd5t5Ke-/view"
         },
         {
           "label": "Card 2",
@@ -2833,10 +2833,10 @@
         },
         {
           "label": "Card 4",
-          "href": "https://drive.google.com/file/d/1RQ7lUj6tb7QFUphka_Z0-DIg6qP2WQ6x/view"
+          "href": "https://drive.google.com/file/d/1cqO5UrjQ2HAClMo87tHpBEiEjtJf7wVn/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 76. Aligned 2026-12-21 to match X: moved from Mon 2026-12-21 to Wed 2026-12-23, the date of its X post, and changed from Reel to a 4-card carousel (Julian t499u). post_ready folder first in media: https://drive.google.com/drive/folders/1AGvouq5rrP9Le_dh7ztIFVXox0zscJXt. 4 cards, 1080x1350, built in ChatGPT Astra 6.3 (Medium, with targeted High-effort fixes), darker-purple editorial palette with the Core EM logo in its original colors (Julian t500u) and its own visual flavor (t501u), sentence-case titles. Claude Opus 5.5 Medium audit: the darker-purple editorial set passed (overall PASS, all 4 cards ready to ship; earlier rounds flagged credit labels, text size and card 3 wording, all fixed). Optional polish noted by the audit and not blocking: Card 2 migraine bracket vs Triptans, a double colon on Card 2, straight quote marks on Card 3, spacing above the Card 4 Ketofol line. The talk is from 2015; cards are labeled \"Grand Rounds, 2015\" with ACEP Now (Ducharme 2015) credited per card. Drive folder Core EM Infographics / Ep 9.1 Pain Management (owner-only): https://drive.google.com/drive/folders/1hL15uN-Mb-BWlDrgSvffCasw5Qfs75zH. post_ready (rebuilt 2026-12-21 from the final cards): 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, single IDAT, chunks verified, pixel-identical to the cards): https://drive.google.com/drive/folders/1AGvouq5rrP9Le_dh7ztIFVXox0zscJXt. Preview all (PDF): https://drive.google.com/file/d/1oop7iRhRW44ggY8MUA-OMnPWE91Pjan2/view. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 76. Aligned 2026-12-21 to match X: moved from Mon 2026-12-21 to Wed 2026-12-23, the date of its X post, and changed from Reel to a 4-card carousel (Julian t499u). post_ready folder first in media: https://drive.google.com/drive/folders/1AGvouq5rrP9Le_dh7ztIFVXox0zscJXt. 4 cards, 1080x1350, built in ChatGPT Astra 6.3 (Medium, with targeted High-effort fixes), darker-purple editorial palette with the Core EM logo in its original colors (Julian t500u) and its own visual flavor (t501u), sentence-case titles. Claude Opus 5.5 Medium audit: the darker-purple editorial set passed (overall PASS, all 4 cards ready to ship; earlier rounds flagged credit labels, text size and card 3 wording, all fixed). Optional polish noted by the audit and not blocking: Card 2 migraine bracket vs Triptans, a double colon on Card 2, straight quote marks on Card 3, spacing above the Card 4 Ketofol line. The talk is from 2015; cards are labeled \"Grand Rounds, 2015\" with ACEP Now (Ducharme 2015) credited per card. Drive folder Core EM Infographics / Ep 9.1 Pain Management (owner-only): https://drive.google.com/drive/folders/1hL15uN-Mb-BWlDrgSvffCasw5Qfs75zH. post_ready (rebuilt 2026-12-21 from the final cards): 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, single IDAT, chunks verified, pixel-identical to the cards): https://drive.google.com/drive/folders/1AGvouq5rrP9Le_dh7ztIFVXox0zscJXt. Preview all (PDF): https://drive.google.com/file/d/1ypyXrTGua5m_PPVNhQC-j9jYTbZHjBLd/view. Three caption options for X and IG are in the Core EM Calendar app. Revised 2026-12-21 per Julian (t504u): Card 1 title is now \"Treat the pain mechanism, not the symptom\" (was a vaguer poppy-seeds title); Card 4 drops \"no dose given\" and explains wind-up as repeated NMDA signaling that amplifies pain; infusion-rate wording kept. Cards 2 and 3 unchanged. Drive links for card 1, card 4 and the preview PDF are new. Julian posts himself.",
       "posted": false,
       "thumb": "asset:ep91-card1.jpg",
       "ratio": "1080/1350",
@@ -2844,7 +2844,7 @@
       "captions": [
         "Who are we when it comes to pain management?\n\nDr. Sergey Motov's 2015 Grand Rounds asks us to stop hiding the symptom and start hitting the mechanism. Swipe for channels, enzymes and receptors, a stacked analgesic plan with opioids as the titrated rescue, and low-dose ketamine.\n\nFull talk on the Core EM podcast, Episode 9.1 (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PainManagement",
         "Every ED pain drug hits a target: an enzyme, a channel or a receptor.\n\nNSAIDs for colic, tricyclics and gabapentinoids for neuropathic pain, ketamine at the NMDA receptor. Opioids stay on as the titrated rescue, not the first move.\n\nMechanism examples from ACEP Now (Ducharme, 2015), framework from Dr. Motov's Grand Rounds. Core EM podcast Episode 9.1 (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PainManagement",
-        "Low-dose ketamine (0.2-0.3 mg/kg) blunts NMDA wind-up and lowers the opioid dose needed in trauma.\n\nDr. Sergey Motov's 2015 Grand Rounds is a mechanism-first map of ED analgesia. Four cards here, the full talk on the Core EM podcast, Episode 9.1 (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PainManagement"
+        "Low-dose ketamine (0.2-0.3 mg/kg) blocks the NMDA receptor, blunting the pain amplification (wind-up) that repeated signaling causes, and lowers the opioid dose needed in trauma.\n\nDr. Sergey Motov's 2015 Grand Rounds is a mechanism-first map of ED analgesia. Four cards here, the full talk on the Core EM podcast, Episode 9.1 (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PainManagement"
       ]
     },
     {
