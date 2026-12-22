@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T08:37:11-05:00",
+  "generatedAt": "2026-12-22T12:06:56-05:00",
   "dataAsOf": "2026-12-22 8:36 AM ET",
   "today": "2026-12-22",
   "igPaused": false,
@@ -1307,16 +1307,11 @@
           "href": "https://drive.google.com/file/d/1zI1J_yXgF3L7kHV2oqWFOVJu3bvEr_ON/view"
         }
       ],
-      "sheetStatus": "READY",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-22 11:16 AM ET https://x.com/Core_EM/status/2135409225010700725",
+      "posted": true,
       "thumb": "asset:measles-card1.jpg",
       "ratio": "1080/1350",
-      "time": "8:00 AM ET",
-      "captions": [
-        "Measles was supposed to be a history lesson.\nIt keeps coming back for a refresher.\n\nSwipe for how to recognize measles and protect everyone in the waiting room.\n\nBy Erica Cohen, MD\nhttps://coreem.net/core/measles/\n#FOAMed #EmergencyMedicine",
-        "Fever, rash, and a waiting room full of people.\nThink measles before it spreads.\n\nSwipe for recognition, isolation, and the complications to watch for.\n\nBy Erica Cohen, MD\nhttps://coreem.net/core/measles/\n#FOAMed #EmergencyMedicine",
-        "Many clinicians have never seen measles.\nThat's exactly why it's dangerous.\n\nSwipe for the clues that should make you mask up and isolate.\n\nBy Erica Cohen, MD\nhttps://coreem.net/core/measles/\n#FOAMed #EmergencyMedicine"
-      ]
+      "time": "8:00 AM ET"
     },
     {
       "id": "2026-12-26|X|Infant Botulism",
@@ -2898,16 +2893,11 @@
           "href": "https://drive.google.com/file/d/1zI1J_yXgF3L7kHV2oqWFOVJu3bvEr_ON/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 75. post_ready folder first in media: https://drive.google.com/drive/folders/1_pRBDkiJwFdJSo_68LrSUGVppAfYz-s_. 2026-12-20: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 GPT-6.3 Medium (Julian's account) plus High effort targeted fixes on Cards 2 and 3 only. Claude Opus 5.5 Medium audit PASS after re-audit (Cards 2 and 3 failed round 1 and passed round 2; Cards 1 and 4 PASS WITH NOTE). Card files: Card 1 v1, Card 2 v2, Card 3 v2, Card 4 v1. Claude audit: https://claude.ai/chat/847b279a-303c-3a25-8988-46bacc117ecf. Clinical currency items from the audit for Julian's review (not blocking fidelity): Card 4 vitamin A 200,000 IU band includes pregnant adults (high-dose vitamin A generally avoided in pregnancy; article silent), vitamin A toxicity/misuse during the 2025 outbreak (article has no toxicity note), and no PEP row for healthy non-immune patients 12 months and older (CDC: MMR within 72 hours). Drive folder Core EM Infographics / Measles: https://drive.google.com/drive/folders/1TXSVcEbzZb13mAjn6GOuVgSyeOLtnBRf. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, single IDAT, chunks verified): https://drive.google.com/drive/folders/1_pRBDkiJwFdJSo_68LrSUGVppAfYz-s_. Preview all (PDF): https://drive.google.com/file/d/1su1byT5e_1TnqFGIGGqhYkIlUYgqjaY5/view. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself.",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-22. Julian confirmed posted 2026-12-22 (\"Already done\"). No IG URL captured. Earlier: READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 75. post_ready folder first in media: https://drive.google.com/drive/folders/1_pRBDkiJwFdJSo_68LrSUGVppAfYz-s_. 2026-12-20: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 GPT-6.3 Medium (Julian's account) plus High effort targeted fixes on Cards 2 and 3 only. Claude Opus 5.5 Medium audit PASS after re-audit (Cards 2 and 3 failed round 1 and passed round 2; Cards 1 and 4 PASS WITH NOTE). Card files: Card 1 v1, Card 2 v2, Card 3 v2, Card 4 v1. Claude audit: https://claude.ai/chat/847b279a-303c-3a25-8988-46bacc117ecf. Clinical currency items from the audit for Julian's review (not blocking fidelity): Card 4 vitamin A 200,000 IU band includes pregnant adults (high-dose vitamin A generally avoided in pregnancy; article silent), vitamin A toxicity/misuse during the 2025 outbreak (article has no toxicity note), and no PEP row for healthy non-immune patients 12 months and older (CDC: MMR within 72 hours). Drive folder Core EM Infographics / Measles: https://drive.google.com/drive/folders/1TXSVcEbzZb13mAjn6GOuVgSyeOLtnBRf. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, single IDAT, chunks verified): https://drive.google.com/drive/folders/1_pRBDkiJwFdJSo_68LrSUGVppAfYz-s_. Preview all (PDF): https://drive.google.com/file/d/1su1byT5e_1TnqFGIGGqhYkIlUYgqjaY5/view. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself.",
+      "posted": true,
       "thumb": "asset:measles-card1.jpg",
       "ratio": "1080/1350",
-      "time": "10:00 AM ET",
-      "captions": [
-        "Measles was supposed to be a history lesson.\nIt keeps coming back for a refresher.\n\nSwipe for how to recognize measles and protect everyone in the waiting room.\n\nBy Erica Cohen, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Measles",
-        "Fever, rash, and a waiting room full of people.\nThink measles before it spreads.\n\nSwipe for recognition, isolation, and the complications to watch for.\n\nBy Erica Cohen, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Measles",
-        "Many clinicians have never seen measles.\nThat's exactly why it's dangerous.\n\nSwipe for the clues that should make you mask up and isolate.\n\nBy Erica Cohen, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Measles"
-      ]
+      "time": "10:00 AM ET"
     },
     {
       "id": "2026-12-28|IG|Ep 224 Kidney Stones",
