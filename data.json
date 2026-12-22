@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T12:06:56-05:00",
+  "generatedAt": "2026-12-22T12:25:35-05:00",
   "dataAsOf": "2026-12-22 8:36 AM ET",
   "today": "2026-12-22",
   "igPaused": false,
@@ -6534,6 +6534,31 @@
       "notes": [
         "Fact-checked against PubMed abstract (Brown et al., NEJM 2020, PMID 31995686): 316 patients ages 14 to 50 with first-known unilateral moderate-to-large PSP; 84.6% (137/162) in conservative arm avoided intervention; complete-case 8-week re-expansion 94.4% (118/125) vs 98.5% (129/131), p=0.02 for noninferiority, though imputing missing data after day 56 as failure fell outside the -9% margin (82.5% vs 93.5%). All cited figures match.",
         "Adjust the opening if your own local inpatient/consult pushback experience differs."
+      ]
+    },
+    {
+      "id": "x-reply-2026-12-22-squid-drgeorgedavis-nursing-buyin",
+      "status": "pending",
+      "platform": "X",
+      "account": "@Core_EM",
+      "authorHandle": "@drgeorgedavis",
+      "authorName": "George Davis, MD",
+      "authorVerified": true,
+      "replyText": "@Core_EM Getting mild-to-moderate DKA off an insulin drip is a huge operational win when ICU beds are tight. In the follow-up SQuID II cohort, ICU admissions dropped from 54% to under 21% with no increase in rescue dextrose. Was floor nursing buy-in the hardest hurdle to launching it?",
+      "replyUrl": "https://x.com/drgeorgedavis/status/2135394517469532559",
+      "parent": {
+        "title": "The SQuID Protocol: Subcutaneous Insulin in DKA",
+        "url": "https://x.com/Core_EM/status/2135180286388560036",
+        "articleUrl": "https://coreem.net/journal-reviews/11255/",
+        "postedAt": "2026-12-21T20:07:04-05:00",
+        "postId": "2026-12-21|X|The SQuID Protocol: Subcutaneous Insulin in DKA"
+      },
+      "why": "Verified EM physician citing SQuID II cohort outcomes and asking a practical implementation question on a high-performing post (3,080 views, 70 likes, 49 bookmarks)",
+      "draftText": "That SQuID II drop in ICU use is striking. Nursing buy-in is usually the biggest hurdle: q2h glucose checks and subQ dosing on the floor only work with shared ownership from nursing, pharmacy, and hospitalists, plus clear order sets and tight inclusion criteria.",
+      "createdAt": "2026-12-22T12:25:00-05:00",
+      "notes": [
+        "Verified @drgeorgedavis's SQuID II numbers against Griffey et al. (Acad Emerg Med 2025, PMID 39308229): single-center n=84 LTM DKA cohort (62 SQuID, 22 IV insulin), ICU admissions dropped from 54% to under 21%, rescue dextrose 8% (5/62) vs 18% (4/22, NS).",
+        "Fact-check / voice note: he asks about your experience launching it; draft answers generally so it does not assume your hospital's local protocol. Adjust if you want to mention your own shop."
       ]
     }
   ]
