@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T19:11:18-05:00",
-  "dataAsOf": "2026-12-21 8:36 AM ET",
-  "today": "2026-12-21",
+  "generatedAt": "2026-12-22T07:36:20-05:00",
+  "dataAsOf": "2026-12-22 morning reminder",
+  "today": "2026-12-22",
   "igPaused": false,
   "posts": [
     {
@@ -2249,16 +2249,11 @@
           "href": "https://drive.google.com/file/d/1Gf330e2mpmhucrQQcaYHhV85gN46KJd5/view"
         }
       ],
-      "sheetStatus": "READY",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-21 8:07 PM ET https://x.com/Core_EM/status/2135180286388560036",
+      "posted": true,
       "thumb": "asset:squid-card1.jpg",
       "ratio": "1080/1350",
-      "time": "8:00 AM ET",
-      "captions": [
-        "Does every DKA patient need an ICU?\nSelected mild-to-moderate DKA patients got subcutaneous lispro: shorter ED stays, no safety difference by rescue dextrose.\n\nSwipe for who qualifies and the limits.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
-        "Mild DKA does not always mean an ICU bed.\nThe SQuID protocol used subcutaneous lispro with glucose checks every 2 hours on an observation unit.\n\nSwipe for eligibility and results.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine",
-        "Shorter ED stays, and no safety difference by rescue dextrose.\nThat was the SQuID result in 177 patients with mild-to-moderate DKA at one center.\n\nSwipe for who qualified and the caveats.\n\nBy Naillid Felipe, MD\nhttps://coreem.net/journal-reviews/11255/\n#FOAMed #EmergencyMedicine"
-      ]
+      "time": "8:00 AM ET"
     },
     {
       "id": "2026-12-25|X|GRACE-3: Dizziness Guidelines",
@@ -4650,8 +4645,8 @@
       ]
     },
     {
-      "id": "2026-12-21|IG|The SQuID Protocol: Subcutaneous Insulin in DKA",
-      "date": "2026-12-21",
+      "id": "2026-12-27|IG|The SQuID Protocol: Subcutaneous Insulin in DKA",
+      "date": "2026-12-27",
       "platform": "IG",
       "title": "The SQuID Protocol: Subcutaneous Insulin in DKA",
       "format": "carousel",
@@ -4684,7 +4679,7 @@
           "href": "https://drive.google.com/file/d/1Gf330e2mpmhucrQQcaYHhV85gN46KJd5/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Aligned 2026-12-21 to match X: moved from Wed 2026-12-23 to Mon 2026-12-21, the date of its X post (SQuID took Ep 9.1's slot, Julian t499u). Mirror of the X card post the same day. post_ready folder first in media: https://drive.google.com/drive/folders/1o4yASqZUBT_lF6UCOEOzpKT3jLm4ZMAS. v2 teaching-visual remake 2026-12-21 (Julian t502u): 4 cards, 1080x1350, Astra 6.3 Medium with cards 1, 3 and 4 refined at High; Claude Opus 5.5 Medium audit v2 re-audit PASS, zero must-fix items. Drive folder (owner-only): https://drive.google.com/drive/folders/1VyAegmqKuwAhCRNxK-Ax1skFC_MeKBZI. post_ready pixel-rebuilt, IHDR/IDAT/IEND only, verified. Supersedes the 2026-12-11 set (old post_ready https://drive.google.com/drive/folders/1WcvYcDn2rlQc9Db5NmPYGsFltx444QlC, old folder https://drive.google.com/drive/folders/1YmnH794cxfJzXvefA4xmU7FGXvCbGVio).",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Auto-rescheduled 2026-12-22 from Mon 2026-12-21 10:00 AM ET to Sun 2026-12-27 10:00 AM ET (Instagram mirror not seen posted by the next day; X was posted Mon 2026-12-21 8:07 PM ET). Alternative offered: Sun 2027-01-03 10:00 AM ET. Earlier: READY. Post time: 10:00 AM ET. Aligned 2026-12-21 to match X: moved from Wed 2026-12-23 to Mon 2026-12-21, the date of its X post (SQuID took Ep 9.1's slot, Julian t499u). Mirror of the X card post the same day. post_ready folder first in media: https://drive.google.com/drive/folders/1o4yASqZUBT_lF6UCOEOzpKT3jLm4ZMAS. v2 teaching-visual remake 2026-12-21 (Julian t502u): 4 cards, 1080x1350, Astra 6.3 Medium with cards 1, 3 and 4 refined at High; Claude Opus 5.5 Medium audit v2 re-audit PASS, zero must-fix items. Drive folder (owner-only): https://drive.google.com/drive/folders/1VyAegmqKuwAhCRNxK-Ax1skFC_MeKBZI. post_ready pixel-rebuilt, IHDR/IDAT/IEND only, verified. Supersedes the 2026-12-11 set (old post_ready https://drive.google.com/drive/folders/1WcvYcDn2rlQc9Db5NmPYGsFltx444QlC, old folder https://drive.google.com/drive/folders/1YmnH794cxfJzXvefA4xmU7FGXvCbGVio).",
       "posted": false,
       "thumb": "asset:squid-card1.jpg",
       "ratio": "1080/1350",
