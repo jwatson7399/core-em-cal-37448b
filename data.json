@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T07:38:42-05:00",
+  "generatedAt": "2026-12-23T08:13:12-05:00",
   "dataAsOf": "2026-12-22 8:36 AM ET",
   "today": "2026-12-23",
   "igPaused": false,
@@ -955,24 +955,50 @@
       ]
     },
     {
-      "id": "|X|Residency lecture 01 Creepy Crawlies (Edom Girma, MD)",
-      "date": "",
+      "id": "2026-12-30|X|Residency lecture 01 Creepy Crawlies (Edom Girma, MD)",
+      "date": "2026-12-30",
       "platform": "X",
       "title": "Residency lecture 01 Creepy Crawlies (Edom Girma, MD)",
-      "format": "video",
+      "format": "carousel",
       "slotType": "X",
-      "author": "",
-      "postText": "",
+      "author": "Edom Girma, MD",
+      "postText": "Pattern first, bug second.\n\nItchy rashes look alike. Check where they sit: lice on the scalp or in clothing seams, scabies in the finger webs, wrists and axillae, bedbug bites on exposed skin.\n\n4 cards from Dr. Edom Girma's residency lecture, Creepy Crawlies.",
       "media": [
         {
-          "label": "Video",
-          "href": "https://drive.google.com/file/d/1J7o9dkfNVepN4lxKi485tSzB2t_-A0WY/view"
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/1J45TiGVSM_T70RW1MiSxhEdmBj182vit"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/16Se8P4-2MjFpSpiBoqgW3-PendZl3Syt/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1Jz27jsQH2XK8blIzX0c6U3aIC94CDLRk/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1IkMRUJToRCNQ2C8g-uQTDtFnJQFt11D1/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1WGkDVbz641y94h7FRXKivAQMnzBKUhF3/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1_lQXjnVFz9rwk211JlSqcUBXRzsitxTZ/view"
         }
       ],
-      "sheetStatus": "HOLD",
+      "sheetStatus": "READY. Post time: 8:00 AM ET. Infographic Schedule slot 52 (row 55). Converted 2026-12-23 from the planned video short to a 4-card set in the Ep 9.1 lecture style (Julian t509u). Instagram mirror same day 10:00 AM ET.",
       "posted": false,
-      "thumb": "asset:lecture-x.jpg",
-      "ratio": "4/5"
+      "thumb": "asset:crawlies-card1.jpg",
+      "ratio": "1080/1350",
+      "time": "8:00 AM ET",
+      "captions": [
+        "Pattern first, bug second.\n\nItchy rashes look alike. Check where they sit: lice on the scalp or in clothing seams, scabies in the finger webs, wrists and axillae, bedbug bites on exposed skin.\n\n4 cards from Dr. Edom Girma's residency lecture, Creepy Crawlies.",
+        "Crusted scabies is the same mite as regular scabies, with much higher stakes.\n\nLess itch, a huge mite burden, extremely contagious. Isolate, use contact precautions, and treat with permethrin plus oral ivermectin.\n\nResidency lecture, Creepy Crawlies: Edom Girma, MD",
+        "Black widow venom is neurotoxic: muscle spasm, a rigid abdomen, hypertension, sweating.\n\nBrown recluse venom is cytotoxic: a slowly evolving wound that can necrose, and hemolysis can follow. Check labs.\n\nPus or necrosis? Treat as a bacterial skin infection until proven otherwise."
+      ]
     },
     {
       "id": "2026-11-28|X|EKG 13176 LVAD VT",
@@ -4719,6 +4745,52 @@
         "CT misses most strokes in dizzy patients.\nGRACE-3 cites head CT as about 10% sensitive for stroke, versus up to 95% for MRI.\n\nSwipe for the three dizziness syndromes, when HINTS applies, and the workup for episodic dizziness.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Dizziness #Stroke",
         "Dizzy patient, normal head CT? Do not feel reassured.\nHINTS only applies when nystagmus is present and the clinician is trained to use it.\n\nSwipe for AVS, s-EVS, and t-EVS.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Dizziness #Stroke",
         "\"Spinning or lightheaded?\" is a poor question.\nGRACE-3 asks when the dizziness happens and what triggers it, then sorts patients into AVS, s-EVS, or t-EVS.\n\nSwipe for the workup for each, including Dix-Hallpike and the Epley maneuver.\n\nBy Naillid Felipe, MD and Justin Rice, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Dizziness #Stroke"
+      ]
+    },
+    {
+      "id": "2026-12-30|IG|Residency lecture 01 Creepy Crawlies (Edom Girma, MD)",
+      "date": "2026-12-30",
+      "platform": "IG",
+      "title": "Residency lecture 01 Creepy Crawlies (Edom Girma, MD)",
+      "format": "carousel",
+      "slotType": "MIRROR X",
+      "author": "Edom Girma, MD",
+      "postText": "Pattern first, bug second.\n\nItchy rashes look alike. Check where they sit: lice on the scalp or in clothing seams, scabies in the finger webs, wrists and axillae, bedbug bites on exposed skin. Swipe for scabies vs crusted scabies, black widow vs brown recluse, and the ED workflow with its don't-miss list.\n\nFrom the Core EM residency lecture \"Creepy Crawlies\" by Edom Girma, MD.\n#FOAMed #EmergencyMedicine #MedEd #Scabies",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/1J45TiGVSM_T70RW1MiSxhEdmBj182vit"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/16Se8P4-2MjFpSpiBoqgW3-PendZl3Syt/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1Jz27jsQH2XK8blIzX0c6U3aIC94CDLRk/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1IkMRUJToRCNQ2C8g-uQTDtFnJQFt11D1/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1WGkDVbz641y94h7FRXKivAQMnzBKUhF3/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1_lQXjnVFz9rwk211JlSqcUBXRzsitxTZ/view"
+        }
+      ],
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day (Infographic Schedule slot 52, row 55). Content Log row 59. Converted 2026-12-23 from the held Reel to a 4-card carousel on Wed 2026-12-30, the date of its X post. post_ready folder first in media: https://drive.google.com/drive/folders/1J45TiGVSM_T70RW1MiSxhEdmBj182vit. 4 cards, 1080x1350, Ep 9.1 lecture style, credit Edom Girma, MD. Drive folder (owner-only): https://drive.google.com/drive/folders/1etF9NSNy0B4R7eXF9NEFbeP-kNmO4xz1. Preview all (PDF): https://drive.google.com/file/d/16Se8P4-2MjFpSpiBoqgW3-PendZl3Syt/view. Three caption options for X and IG are in the Core EM Calendar app. Earlier: HOLD. Held 2026-12-02 until X has a date (Julian). Was Wed 2026-12-23 10:00 AM ET. Old IG video kept for reference: https://drive.google.com/file/d/1UNOVFSqFvGqLsDINOG4XKqCyqliLu_X4/view. Julian posts it himself.",
+      "posted": false,
+      "thumb": "asset:crawlies-card1.jpg",
+      "ratio": "1080/1350",
+      "time": "10:00 AM ET",
+      "captions": [
+        "Pattern first, bug second.\n\nItchy rashes look alike. Check where they sit: lice on the scalp or in clothing seams, scabies in the finger webs, wrists and axillae, bedbug bites on exposed skin. Swipe for scabies vs crusted scabies, black widow vs brown recluse, and the ED workflow with its don't-miss list.\n\nFrom the Core EM residency lecture \"Creepy Crawlies\" by Edom Girma, MD.\n#FOAMed #EmergencyMedicine #MedEd #Scabies",
+        "Crusted scabies is the same mite as regular scabies, with much higher stakes.\n\nLess itch, a huge mite burden, extremely contagious. Isolate with contact precautions and treat with topical permethrin plus oral ivermectin. A keratolytic cream (one that softens thick crusts) helps permethrin penetrate.\n\nFrom the Core EM residency lecture \"Creepy Crawlies\" by Edom Girma, MD.\n#FOAMed #EmergencyMedicine #MedEd #Scabies",
+        "Black widow venom is neurotoxic: muscle spasm, a rigid abdomen, hypertension, sweating.\n\nBrown recluse venom is cytotoxic: a slowly evolving wound that can necrose, and hemolysis (red blood cell breakdown) can follow, so check labs. Pus, redness or necrosis? Treat as a bacterial skin infection until proven otherwise.\n\nFrom the Core EM residency lecture \"Creepy Crawlies\" by Edom Girma, MD.\n#FOAMed #EmergencyMedicine #MedEd #SpiderBite"
       ]
     }
   ],
