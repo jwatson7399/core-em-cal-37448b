@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T08:46:38-05:00",
+  "generatedAt": "2026-12-23T12:19:53-05:00",
   "dataAsOf": "2026-12-23 8:36 AM ET",
   "today": "2026-12-23",
   "igPaused": false,
@@ -6626,6 +6626,31 @@
       "notes": [
         "Verified @drgeorgedavis's SQuID II numbers against Griffey et al. (Acad Emerg Med 2025, PMID 39308229): single-center n=84 LTM DKA cohort (62 SQuID, 22 IV insulin), ICU admissions dropped from 54% to under 21%, rescue dextrose 8% (5/62) vs 18% (4/22, NS).",
         "Fact-check / voice note: he asks about your experience launching it; draft answers generally so it does not assume your hospital's local protocol. Adjust if you want to mention your own shop."
+      ]
+    },
+    {
+      "id": "x-reply-2026-12-23-measles-drgeorgedavis-triage",
+      "status": "pending",
+      "platform": "X",
+      "account": "@Core_EM",
+      "authorHandle": "@drgeorgedavis",
+      "authorName": "George Davis, MD",
+      "authorVerified": true,
+      "replyText": "@Core_EM The trap in the ED is that measles spreads up to 4 days before the rash appears and lingers in the air for 2 hours. Catching fever plus the 3 C's at triage before waiting-room exposure is the hard part. Have you updated your triage screening triggers for it?",
+      "replyUrl": "https://x.com/drgeorgedavis/status/2135750998232612908",
+      "parent": {
+        "title": "Core EM Measles card set",
+        "url": "https://x.com/Core_EM/status/2135409225010700725",
+        "articleUrl": "https://coreem.net/core/measles/",
+        "postedAt": "2026-12-22T11:16:47-05:00",
+        "postId": "2026-12-22|X|Measles"
+      },
+      "why": "Verified EM physician asking a practical ED triage screening question on the Measles card set (2,040 views, 40 likes, 23 bookmarks).",
+      "draftText": "That 4-day prodrome and 2-hour airborne window make waiting-room exposure the real risk. Pairing fever and rash or the 3 C's with vaccine status, travel, or known exposure at triage helps, with immediate masking and an airborne isolation room right away.",
+      "createdAt": "2026-12-23T12:20:00-05:00",
+      "notes": [
+        "Clinical check: measles is contagious from 4 days before through 4 days after rash onset, and virus can remain infectious in the air for up to 2 hours (CDC). Both figures in @drgeorgedavis's reply are accurate.",
+        "Voice / local-practice note: he asks whether you updated your own triage screening triggers; the draft answers generally so it does not assume your hospital's local EHR or triage changes. Edit if you want to mention your own shop's setup."
       ]
     }
   ]
