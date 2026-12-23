@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T07:38:21-05:00",
+  "generatedAt": "2026-12-23T07:38:42-05:00",
   "dataAsOf": "2026-12-22 8:36 AM ET",
   "today": "2026-12-23",
   "igPaused": false,
@@ -2331,16 +2331,11 @@
           "href": "https://drive.google.com/file/d/1cqO5UrjQ2HAClMo87tHpBEiEjtJf7wVn/view"
         }
       ],
-      "sheetStatus": "READY",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-23 7:35 AM ET https://x.com/Core_EM/status/2135716034900562088",
+      "posted": true,
       "thumb": "asset:ep91-card1.jpg",
       "ratio": "1080/1350",
-      "time": "8:00 AM ET",
-      "captions": [
-        "Who are we when it comes to pain management?\n\nDr. Motov's 2015 Grand Rounds asks us to stop hiding the symptom and start hitting the mechanism. 4 cards on channels, enzymes, receptors, a stacked analgesic plan, and low-dose ketamine.\n\nhttps://coreem.net/podcast/episode-9-1/",
-        "Every ED pain drug hits a target: an enzyme, a channel or a receptor.\n\nNSAIDs for colic, tricyclics and gabapentinoids for neuropathic pain, ketamine at the NMDA receptor. Opioids stay on as the titrated rescue.\n\nFull Grand Rounds with Dr. Motov:\nhttps://coreem.net/podcast/episode-9-1/",
-        "Low-dose ketamine (0.2-0.3 mg/kg) blocks the NMDA receptor, blunting the pain amplification (wind-up) that repeated signaling causes, and lowers the opioid dose needed in trauma.\n\n4 cards, then Dr. Motov's 2015 Grand Rounds:\nhttps://coreem.net/podcast/episode-9-1/"
-      ]
+      "time": "8:00 AM ET"
     },
     {
       "id": "2026-11-21|IG|Ep 71 Acute Pulmonary Edema",
