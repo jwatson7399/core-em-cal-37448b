@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T18:53:34-05:00",
+  "generatedAt": "2026-12-24T18:54:25-05:00",
   "dataAsOf": "2026-12-24 8:39 AM ET",
   "today": "2026-12-24",
   "igPaused": false,
@@ -1387,7 +1387,7 @@
           "href": "https://drive.google.com/file/d/1AoSmrStDCirjrBASvUXtZUt549CVFPSY/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 8:00 AM ET. Instagram mirror same day 10:00 AM ET. Content Log row 78. 2026-12-24: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 GPT-6.3 Medium (Julian's account) plus High effort targeted fixes. Claude Opus 5.6 Medium audit PASS (v2, 2026-12-24). Drive folder Core EM Infographics / Infant Botulism: https://drive.google.com/drive/folders/1A78h_jws7pUFD56G5_T6ZRa2R63eFK0e. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, single IDAT, chunks verified): https://drive.google.com/drive/folders/1ir0Z0XLj9A4SlledK0_JkpdsxGH51VW9. Preview all (PDF): https://drive.google.com/file/d/1M6dtcsn1NyvyAkcZLeq4P8x7AYlC71eR/view. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself. Previously: TO MAKE.",
+      "sheetStatus": "READY. Post time: 8:00 AM ET. Instagram mirror same day 10:00 AM ET. Content Log row 78. 2026-12-24: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 GPT-6.3 Medium (Julian's account) plus High effort targeted fixes. Claude Opus 5.6 Medium audit PASS (v2, 2026-12-24). Drive folder Core EM Infographics / Infant Botulism: https://drive.google.com/drive/folders/1A78h_jws7pUFD56G5_T6ZRa2R63eFK0e. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, single IDAT, chunks verified): https://drive.google.com/drive/folders/1ir0Z0XLj9A4SlledK0_JkpdsxGH51VW9. Preview all (PDF): https://drive.google.com/file/d/1M6dtcsn1NyvyAkcZLeq4P8x7AYlC71eR/view. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself. Previously: not started.",
       "posted": false,
       "thumb": "asset:botulism-card1.jpg",
       "ratio": "4:5",
@@ -3023,7 +3023,7 @@
           "href": "https://drive.google.com/file/d/1AoSmrStDCirjrBASvUXtZUt549CVFPSY/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 78. post_ready folder first in media: https://drive.google.com/drive/folders/1ir0Z0XLj9A4SlledK0_JkpdsxGH51VW9. 2026-12-24: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 GPT-6.3 Medium (Julian's account) plus High effort targeted fixes. Claude Opus 5.6 Medium audit PASS (v2, 2026-12-24). Drive folder Core EM Infographics / Infant Botulism: https://drive.google.com/drive/folders/1A78h_jws7pUFD56G5_T6ZRa2R63eFK0e. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, single IDAT, chunks verified): https://drive.google.com/drive/folders/1ir0Z0XLj9A4SlledK0_JkpdsxGH51VW9. Preview all (PDF): https://drive.google.com/file/d/1M6dtcsn1NyvyAkcZLeq4P8x7AYlC71eR/view. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself. Previously: TO WRITE.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 78. post_ready folder first in media: https://drive.google.com/drive/folders/1ir0Z0XLj9A4SlledK0_JkpdsxGH51VW9. 2026-12-24: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 GPT-6.3 Medium (Julian's account) plus High effort targeted fixes. Claude Opus 5.6 Medium audit PASS (v2, 2026-12-24). Drive folder Core EM Infographics / Infant Botulism: https://drive.google.com/drive/folders/1A78h_jws7pUFD56G5_T6ZRa2R63eFK0e. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, single IDAT, chunks verified): https://drive.google.com/drive/folders/1ir0Z0XLj9A4SlledK0_JkpdsxGH51VW9. Preview all (PDF): https://drive.google.com/file/d/1M6dtcsn1NyvyAkcZLeq4P8x7AYlC71eR/view. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself. Previously: caption not written.",
       "posted": false,
       "thumb": "asset:botulism-card1.jpg",
       "ratio": "4:5",
@@ -5256,15 +5256,6 @@
       "gaps": [
         "needs media made",
         "no post text"
-      ]
-    },
-    {
-      "id": "2026-12-26|X|Infant Botulism",
-      "date": "2026-12-26",
-      "platform": "X",
-      "title": "Infant Botulism",
-      "gaps": [
-        "needs media made"
       ]
     },
     {
