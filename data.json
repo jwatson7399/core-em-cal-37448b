@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T12:19:33-05:00",
+  "generatedAt": "2026-12-24T18:52:34-05:00",
   "dataAsOf": "2026-12-24 8:39 AM ET",
   "today": "2026-12-24",
   "igPaused": false,
@@ -1360,12 +1360,38 @@
       "format": "carousel",
       "slotType": "X",
       "author": "Erica Cohen, MD",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "TO MAKE",
+      "postText": "A floppy baby with constipation\nisn't always just a quiet baby.\n\nSwipe for how to recognize infant botulism.\n\nBy Erica Cohen, MD\nhttps://coreem.net/core/infant-botulism/\n#FOAMed #EmergencyMedicine",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/1ir0Z0XLj9A4SlledK0_JkpdsxGH51VW9"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1M6dtcsn1NyvyAkcZLeq4P8x7AYlC71eR/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1S9fqTzumeIgNLKyQ10Mubd87AF7Ijp5R/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1OWmDr5tlOyqaUifrVlIOv9RtOcuIz1M5/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/116IrhzOiAGEcAcU_AHwIpgN1B7YM4LN0/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1AoSmrStDCirjrBASvUXtZUt549CVFPSY/view"
+        }
+      ],
+      "sheetStatus": "READY. Post time: 8:00 AM ET. Instagram mirror same day 10:00 AM ET. Content Log row 78. 2026-12-24: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 GPT-6.3 Medium (Julian's account) plus High effort targeted fixes. Claude Opus 5.6 Medium audit PASS (v2, 2026-12-24). Drive folder Core EM Infographics / Infant Botulism: https://drive.google.com/drive/folders/1A78h_jws7pUFD56G5_T6ZRa2R63eFK0e. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, single IDAT, chunks verified): https://drive.google.com/drive/folders/1ir0Z0XLj9A4SlledK0_JkpdsxGH51VW9. Preview all (PDF): https://drive.google.com/file/d/1M6dtcsn1NyvyAkcZLeq4P8x7AYlC71eR/view. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself. Earlier: TO MAKE.",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:botulism-card1.jpg",
+      "ratio": "4:5",
+      "time": "8:00 AM ET",
       "captions": [
         "A floppy baby with constipation\nisn't always just a quiet baby.\n\nSwipe for how to recognize infant botulism.\n\nBy Erica Cohen, MD\nhttps://coreem.net/core/infant-botulism/\n#FOAMed #EmergencyMedicine",
         "Infant botulism is rare.\nIt's also very treatable if you think of it.\n\nSwipe for the presentation and the treatment of infant botulism.\n\nBy Erica Cohen, MD\nhttps://coreem.net/core/infant-botulism/\n#FOAMed #EmergencyMedicine",
@@ -2969,13 +2995,39 @@
       "title": "Infant Botulism",
       "format": "carousel",
       "slotType": "MIRROR X",
-      "author": "",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "TO WRITE",
+      "author": "Erica Cohen, MD",
+      "postText": "A floppy baby with constipation\nisn't always just a quiet baby.\n\nSwipe for how to recognize infant botulism.\n\nBy Erica Cohen, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PedsEM",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/1ir0Z0XLj9A4SlledK0_JkpdsxGH51VW9"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1M6dtcsn1NyvyAkcZLeq4P8x7AYlC71eR/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1S9fqTzumeIgNLKyQ10Mubd87AF7Ijp5R/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1OWmDr5tlOyqaUifrVlIOv9RtOcuIz1M5/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/116IrhzOiAGEcAcU_AHwIpgN1B7YM4LN0/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1AoSmrStDCirjrBASvUXtZUt549CVFPSY/view"
+        }
+      ],
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 78. post_ready folder first in media: https://drive.google.com/drive/folders/1ir0Z0XLj9A4SlledK0_JkpdsxGH51VW9. 2026-12-24: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 GPT-6.3 Medium (Julian's account) plus High effort targeted fixes. Claude Opus 5.6 Medium audit PASS (v2, 2026-12-24). Drive folder Core EM Infographics / Infant Botulism: https://drive.google.com/drive/folders/1A78h_jws7pUFD56G5_T6ZRa2R63eFK0e. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, single IDAT, chunks verified): https://drive.google.com/drive/folders/1ir0Z0XLj9A4SlledK0_JkpdsxGH51VW9. Preview all (PDF): https://drive.google.com/file/d/1M6dtcsn1NyvyAkcZLeq4P8x7AYlC71eR/view. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself. Earlier: TO WRITE.",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:botulism-card1.jpg",
+      "ratio": "4:5",
+      "time": "10:00 AM ET",
       "captions": [
         "A floppy baby with constipation\nisn't always just a quiet baby.\n\nSwipe for how to recognize infant botulism.\n\nBy Erica Cohen, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PedsEM",
         "Infant botulism is rare.\nIt's also very treatable if you think of it.\n\nSwipe for the presentation and the treatment of infant botulism.\n\nBy Erica Cohen, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PedsEM",
@@ -5212,8 +5264,7 @@
       "platform": "X",
       "title": "Infant Botulism",
       "gaps": [
-        "needs media made",
-        "no post text"
+        "needs media made"
       ]
     },
     {
@@ -5601,16 +5652,6 @@
       "date": "2026-12-28",
       "platform": "IG",
       "title": "Ep 224 Kidney Stones",
-      "gaps": [
-        "no media link",
-        "no post text"
-      ]
-    },
-    {
-      "id": "2026-12-26|IG|Infant Botulism",
-      "date": "2026-12-26",
-      "platform": "IG",
-      "title": "Infant Botulism",
       "gaps": [
         "no media link",
         "no post text"
