@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T08:42:28-05:00",
+  "generatedAt": "2026-12-24T10:59:30-05:00",
   "dataAsOf": "2026-12-24 8:39 AM ET",
   "today": "2026-12-24",
   "igPaused": false,
@@ -2823,6 +2823,47 @@
       "posted": true,
       "thumb": "asset:jaw-card1.jpg",
       "ratio": "1120/1400",
+      "time": "10:00 AM ET"
+    },
+    {
+      "id": "2026-12-23|IG|Ep 9.1 The Evolution of Pain Management with Sergey Motov",
+      "date": "2026-12-23",
+      "platform": "IG",
+      "title": "Ep 9.1 The Evolution of Pain Management with Sergey Motov",
+      "format": "carousel",
+      "slotType": "MIRROR X",
+      "author": "",
+      "postText": "Who are we when it comes to pain management?\n\nDr. Sergey Motov's 2015 Grand Rounds asks us to stop hiding the symptom and start hitting the mechanism. Swipe for channels, enzymes and receptors, a stacked analgesic plan with opioids as the titrated rescue, and low-dose ketamine.\n\nFull talk on the Core EM podcast, Episode 9.1 (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #PainManagement",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/1AGvouq5rrP9Le_dh7ztIFVXox0zscJXt"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1JC_uF0QMpB_T7LnkCF9Vx5pUtDfb5LBV/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1QfnmwEvLW9-Vj8igSnsbotxfAgFMlyxo/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1W8bM-HitVGeTRvw_A24t114UUTIt0Xvj/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1SfSJmmTotqtk3G7t_eqrFW5ATGkn8qdZ/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1cqO5UrjQ2HAClMo87tHpBEiEjtJf7wVn/view"
+        }
+      ],
+      "sheetStatus": "POSTED 2026-12-24 10:55 AM ET https://www.instagram.com/p/DhVktd8IOne/ (posted late, the day after its X post on Wed 2026-12-23; Julian confirmed 2026-12-24, \"i posted it today\"). Earlier: SKIPPED 2026-12-24: IG mirror missed on 12-23, not rescheduled (IG catch-ups dropped per 2026-12-11 rule). Earlier: READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 76. Aligned 2026-12-21 to match X: moved from Mon 2026-12-21 to Wed 2026-12-23, the date of its X post, and changed from Reel to a 4-card carousel (Julian t499u). post_ready folder first in media: https://drive.google.com/drive/folders/1AGvouq5rrP9Le_dh7ztIFVXox0zscJXt. 4 cards, 1080x1350, built in ChatGPT Astra 6.3 (Medium, with targeted High-effort fixes), darker-purple editorial palette with the Core EM logo in its original colors (Julian t500u) and its own visual flavor (t501u), sentence-case titles. Claude Opus 5.5 Medium audit: the darker-purple editorial set passed (overall PASS, all 4 cards ready to ship; earlier rounds flagged credit labels, text size and card 3 wording, all fixed). Optional polish noted by the audit and not blocking: Card 2 migraine bracket vs Triptans, a double colon on Card 2, straight quote marks on Card 3, spacing above the Card 4 Ketofol line. The talk is from 2015; cards are labeled \"Grand Rounds, 2015\" with ACEP Now (Ducharme 2015) credited per card. Drive folder Core EM Infographics / Ep 9.1 Pain Management (owner-only): https://drive.google.com/drive/folders/1hL15uN-Mb-BWlDrgSvffCasw5Qfs75zH. post_ready (rebuilt 2026-12-21 from the final cards): 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, single IDAT, chunks verified, pixel-identical to the cards): https://drive.google.com/drive/folders/1AGvouq5rrP9Le_dh7ztIFVXox0zscJXt. Preview all (PDF): https://drive.google.com/file/d/1JC_uF0QMpB_T7LnkCF9Vx5pUtDfb5LBV/view. Three caption options for X and IG are in the Core EM Calendar app. Revised 2026-12-21 per Julian (t504u): Card 1 title is now \"Treat the pain mechanism, not the symptom\" (was \"From poppy seeds to targets\"); Card 4 no longer says \"no dose given\" and now explains wind-up as repeated NMDA signaling that amplifies pain (infusion-rate wording kept as \"Side effects tracked infusion rate\"). Cards 2 and 3 unchanged. Card 1, Card 4, post_ready cards 1 and 4 and the preview PDF were re-uploaded with new Drive links (old files trashed). Julian posts himself. Revised 2026-12-21 per Julian (t505u): removed the confusing \"About 15 years before 2015\" timeline pin from Card 1; Cards 2, 3 and 4 unchanged. Revised Card 1 passed its Claude Opus 5.5 Medium audit. Card 1, post_ready Card 1 and the preview PDF were re-uploaded with new Drive links (old files trashed). Revised 2026-12-21 per Julian (t506u): Julian felt Card 1 was aimless because it no longer read as a timeline history of pain meds, so Card 1 was rebuilt by ChatGPT Astra 6.3 from the brainstormed options; Julian chose Option 1, \"Same complaint, different mechanisms\". Card 1 is now titled \"Pain is a symptom. What's driving it?\" with the subtitle \"A mechanism-based approach to pain management in the ED.\" and shows one \"Pain\" node branching to three mechanisms: Prostaglandins (Renal colic), Ion channels (Neuropathic pain) and Receptors (Migraine), with the line \"Different mechanisms call for different analgesics.\" and credit \"Mechanisms: ACEP Now, Ducharme 2015\". Cards 2, 3 and 4 unchanged. New Card 1 passed its Claude Opus 5.5 Medium audit (PASS, zero must-fix items; optional polish, not blocking: the migraine receptor shape resembles the ion channels in the middle panel). Card 1, post_ready Card 1 and the preview PDF were re-uploaded with new Drive links (old versions moved to the \"superseded (old Card 1 versions)\" subfolder of the Drive folder, not trashed).",
+      "posted": true,
+      "thumb": "asset:ep91-card1.jpg",
+      "ratio": "1080/1350",
       "time": "10:00 AM ET"
     },
     {
