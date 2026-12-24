@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T10:59:30-05:00",
+  "generatedAt": "2026-12-24T12:19:33-05:00",
   "dataAsOf": "2026-12-24 8:39 AM ET",
   "today": "2026-12-24",
   "igPaused": false,
@@ -6652,6 +6652,31 @@
       "notes": [
         "Clinical check: measles is contagious from 4 days before through 4 days after rash onset, and virus can remain infectious in the air for up to 2 hours (CDC). Both figures in @drgeorgedavis's reply are accurate.",
         "Voice / local-practice note: he asks whether you updated your own triage screening triggers; the draft answers generally so it does not assume your hospital's local EHR or triage changes. Edit if you want to mention your own shop's setup."
+      ]
+    },
+    {
+      "id": "x-reply-2026-12-24-motov-pain-drgeorgedavis-multimodal",
+      "status": "pending",
+      "platform": "X",
+      "account": "@Core_EM",
+      "authorHandle": "@drgeorgedavis",
+      "authorName": "George Davis, MD",
+      "authorVerified": true,
+      "replyText": "@Core_EM Thinking about which receptor, channel, or enzyme we're hitting is a good way to pair an NSAID or acetaminophen with a nerve block or sub-dissociative ketamine instead of reaching straight for opioids. Which non-opioid combination has worked best in your ED?",
+      "replyUrl": "https://x.com/drgeorgedavis/status/2136088962724700627",
+      "parent": {
+        "title": "Ep 9.1 The Evolution of Pain Management with Sergey Motov",
+        "url": "https://x.com/Core_EM/status/2135716034900562088",
+        "articleUrl": "https://coreem.net/podcast/episode-9-1/",
+        "postedAt": "2026-12-23T07:35:57-05:00",
+        "postId": "2026-12-23|X|Ep 9.1 The Evolution of Pain Management with Sergey Motov"
+      },
+      "why": "Verified EM physician asking a practical multimodal analgesia question on the Ep 9.1 Pain Management card set (2,440 views, 62 likes, 25 bookmarks).",
+      "draftText": "For extremity or hip fractures, acetaminophen plus an NSAID (when safe) with an ultrasound-guided nerve block is hard to beat. When a block is not an option, stacking an NSAID and acetaminophen with a slow sub-dissociative ketamine infusion works well.",
+      "createdAt": "2026-12-24T12:20:00-05:00",
+      "notes": [
+        "Clinical check: pairing acetaminophen + NSAID (when no renal/GI/bleeding contraindications) with an US-guided nerve block for extremity/hip fractures, or a slow sub-dissociative ketamine infusion when a block is not an option, aligns with Dr. Motov's Ep 9.1 talk and standard EM multimodal analgesia.",
+        "Voice / local-practice note: he asks which non-opioid combination has worked best in your ED; the draft answers generally so it does not assume a specific local protocol. Personalize if you want to mention a favorite regimen from your own shifts."
       ]
     }
   ]
