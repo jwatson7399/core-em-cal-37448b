@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T08:04:23-05:00",
+  "generatedAt": "2026-12-25T08:08:41-05:00",
   "dataAsOf": "2026-12-24 8:39 AM ET",
   "today": "2026-12-25",
   "igPaused": false,
@@ -158,16 +158,11 @@
           "href": "https://drive.google.com/drive/folders/15C4aHvQzjpgFFfhtKRVTMm82sHrY8YcB"
         }
       ],
-      "sheetStatus": "READY 2026-12-23: new structured 4:5 video (1080x1350, 6:13) with the new caption style. Post time: 8:00 AM ET Thu 2026-12-24; Julian posts it himself. Drive (.mov): https://drive.google.com/file/d/1flQdQ90jfjb5oSjUwmgLvLdKzzxLnT6S/view . MP4: https://drive.google.com/file/d/1sPM3njphkBlG3C4Fm4UPXdMz8bPqchN-/view . Content Log row 77. Earlier: Post time: 8:00 AM ET. Moved for 4-week timing test (2026-11-26), was Mon 2026-12-21, no set time. Moved 2026-12-02 from Monday 2026-12-21 8:00 AM ET to Thursday 2026-12-24 8:00 AM ET so POCUS for PE Part 2 could take Thu 12/10 (Julian t443u).",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-24 11:06 AM ET https://x.com/Core_EM/status/2136131348788109760. Earlier: READY 2026-12-23: new structured 4:5 video (1080x1350, 6:13) with the new caption style. Post time: 8:00 AM ET Thu 2026-12-24; Julian posts it himself. Drive (.mov): https://drive.google.com/file/d/1flQdQ90jfjb5oSjUwmgLvLdKzzxLnT6S/view . MP4: https://drive.google.com/file/d/1sPM3njphkBlG3C4Fm4UPXdMz8bPqchN-/view . Content Log row 77. Earlier: Post time: 8:00 AM ET. Moved for 4-week timing test (2026-11-26), was Mon 2026-12-21, no set time. Moved 2026-12-02 from Monday 2026-12-21 8:00 AM ET to Thursday 2026-12-24 8:00 AM ET so POCUS for PE Part 2 could take Thu 12/10 (Julian t443u).",
+      "posted": true,
       "thumb": "asset:ep225-x.jpg",
       "ratio": "1080/1350",
-      "time": "8:00 AM ET",
-      "captions": [
-        "Group A strep is usually just a sore throat.\nUsually.\n\nWatch for the jump from strep throat to invasive disease and toxic shock.\n\n#TBT Core EM Ep 225 (2026) with Dr. Ellen Duncan\nhttps://coreem.net/podcast/episode-225-group-a-strep/\n#FOAMed",
-        "The bug behind a routine sore throat\nis also behind some of the sickest kids you'll see.\n\nWatch for how to spot when group A strep has gone invasive.\n\n#TBT Core EM Ep 225 (2026) with Dr. Ellen Duncan\nhttps://coreem.net/podcast/episode-225-group-a-strep/\n#FOAMed",
-        "Most strep throats go home with antibiotics.\nA few need the whole resuscitation bay.\n\nWatch for the warning signs that separate the two.\n\n#TBT Core EM Ep 225 (2026) with Dr. Ellen Duncan\nhttps://coreem.net/podcast/episode-225-group-a-strep/\n#FOAMed"
-      ]
+      "time": "8:00 AM ET"
     },
     {
       "id": "2026-12-28|X|Ep 224 Kidney Stones",
