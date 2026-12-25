@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T08:37:25-05:00",
+  "generatedAt": "2026-12-25T12:22:59-05:00",
   "dataAsOf": "2026-12-25 8:35 AM ET",
   "today": "2026-12-25",
   "igPaused": false,
@@ -6704,6 +6704,31 @@
       "notes": [
         "Clinical check: pairing acetaminophen + NSAID (when no renal/GI/bleeding contraindications) with an US-guided nerve block for extremity/hip fractures, or a slow sub-dissociative ketamine infusion when a block is not an option, aligns with Dr. Motov's Ep 9.1 talk and standard EM multimodal analgesia.",
         "Voice / local-practice note: he asks which non-opioid combination has worked best in your ED; the draft answers generally so it does not assume a specific local protocol. Personalize if you want to mention a favorite regimen from your own shifts."
+      ]
+    },
+    {
+      "id": "x-reply-2026-12-25-gas-drgeorgedavis-early-clues",
+      "status": "pending",
+      "platform": "X",
+      "account": "@Core_EM",
+      "authorHandle": "@drgeorgedavis",
+      "authorName": "George Davis, MD",
+      "authorVerified": true,
+      "replyText": "@Core_EM Invasive GAS and toxic shock are easy to miss before hypotension or a rash show up. Unexplained tachycardia or pain out of proportion is the cue to add clindamycin or linezolid early with a beta-lactam to blunt toxin production. What early clue catches your eye first?",
+      "replyUrl": "https://x.com/drgeorgedavis/status/2136456088555848070",
+      "parent": {
+        "title": "Ep 225 Group A Strep",
+        "url": "https://x.com/Core_EM/status/2136131348788109760",
+        "articleUrl": "https://coreem.net/podcast/episode-225-group-a-strep/",
+        "postedAt": "2026-12-24T11:06:15-05:00",
+        "postId": "2026-12-24|X|Ep 225 Group A Strep"
+      },
+      "why": "Verified EM physician asking a practical clinical question on early recognition of invasive GAS and toxic shock on the Ep 225 Group A Strep video post (969 views, 24 likes, 10 bookmarks).",
+      "draftText": "Tachycardia that will not settle with antipyretics or fluids, especially with an ill appearance or delayed cap refill before blood pressure drops. Pain out of proportion to the exam is the other big red flag, particularly on a bounce-back visit.",
+      "createdAt": "2026-12-25T12:24:00-05:00",
+      "notes": [
+        "Clinical check: adding clindamycin or linezolid to a beta-lactam for antitoxin effect in invasive GAS / STSS is accurate (linezolid is a standard alternative to clindamycin, particularly given rising GAS clindamycin resistance).",
+        "Context note: Ep 225 focuses on pediatric Group A strep, so the draft highlights compensated-shock clues (persistent tachycardia, ill appearance, delayed cap refill before hypotension) alongside pain out of proportion and bounce-back visits."
       ]
     }
   ]
