@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T07:36:04-05:00",
+  "generatedAt": "2026-12-25T08:04:23-05:00",
   "dataAsOf": "2026-12-24 8:39 AM ET",
   "today": "2026-12-25",
   "igPaused": false,
@@ -2316,8 +2316,8 @@
       "time": "8:00 AM ET"
     },
     {
-      "id": "2026-12-25|X|GRACE-3: Dizziness Guidelines",
-      "date": "2026-12-25",
+      "id": "2027-01-03|X|GRACE-3: Dizziness Guidelines",
+      "date": "2027-01-03",
       "platform": "X",
       "title": "GRACE-3: Dizziness Guidelines",
       "format": "carousel",
@@ -2350,7 +2350,7 @@
           "href": "https://drive.google.com/file/d/1AoTdUHWVF_ihlRiDj428e_l761y1899v/view"
         }
       ],
-      "sheetStatus": "READY",
+      "sheetStatus": "READY Moved from Dec 25 (Julian skipped Christmas). Moved to Sun 2027-01-03 (X 8:00 AM ET, IG 10:00 AM ET).",
       "posted": false,
       "thumb": "asset:dizziness-card1.jpg",
       "ratio": "1122/1402",
@@ -4775,8 +4775,8 @@
       ]
     },
     {
-      "id": "2026-12-25|IG|GRACE-3: Dizziness Guidelines",
-      "date": "2026-12-25",
+      "id": "2027-01-03|IG|GRACE-3: Dizziness Guidelines",
+      "date": "2027-01-03",
       "platform": "IG",
       "title": "GRACE-3: Dizziness Guidelines",
       "format": "carousel",
@@ -4809,7 +4809,7 @@
           "href": "https://drive.google.com/file/d/1AoTdUHWVF_ihlRiDj428e_l761y1899v/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. post_ready folder first in media: https://drive.google.com/drive/folders/1UiXO23F6DXwOdM9FYLOa_MfwbutVVVC9. Final 4-card set 2026-12-11 (hook \"CT misses most strokes in dizzy patients\", Claude Opus 5.5 Medium audit PASS, per Julian 2026-12-11; replaces the 2026-12-09 set, old files in archive_old: https://drive.google.com/drive/folders/1eFIMBXCYZhqUPu45dyBR0yvXakCAHF8D). Drive folder: https://drive.google.com/drive/folders/1fPOr5Ol8RbhV4gODCUVl1hDexJfs1xQz.",
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day. post_ready folder first in media: https://drive.google.com/drive/folders/1UiXO23F6DXwOdM9FYLOa_MfwbutVVVC9. Final 4-card set 2026-12-11 (hook \"CT misses most strokes in dizzy patients\", Claude Opus 5.5 Medium audit PASS, per Julian 2026-12-11; replaces the 2026-12-09 set, old files in archive_old: https://drive.google.com/drive/folders/1eFIMBXCYZhqUPu45dyBR0yvXakCAHF8D). Drive folder: https://drive.google.com/drive/folders/1fPOr5Ol8RbhV4gODCUVl1hDexJfs1xQz. Moved from Dec 25 (Julian skipped Christmas). Moved to Sun 2027-01-03 (X 8:00 AM ET, IG 10:00 AM ET).",
       "posted": false,
       "thumb": "asset:dizziness-card1.jpg",
       "ratio": "1122/1402",
