@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-27T07:35:52-05:00",
-  "dataAsOf": "Sunday, December 27, 2026, 7:35 AM ET",
+  "generatedAt": "2026-12-27T08:34:54-05:00",
+  "dataAsOf": "Sunday, December 27, 2026, 8:33 AM ET",
   "today": "2026-12-27",
   "igPaused": false,
   "posts": [
@@ -181,6 +181,10 @@
         {
           "label": "Video 4:5 (MP4)",
           "href": "https://drive.google.com/file/d/1A7kDgQcfyjF3kinu2tIr4nr4Q0s_eSe3/view"
+        },
+        {
+          "label": "SRT",
+          "href": "https://drive.google.com/file/d/1R5Kp4OAXvHyhFAPW6XyJnQsRt16MoAY5/view"
         },
         {
           "label": "Drive folder",
