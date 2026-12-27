@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T08:34:46-05:00",
+  "generatedAt": "2026-12-26T19:34:09-05:00",
   "dataAsOf": "2026-12-26 8:34 AM ET",
   "today": "2026-12-26",
   "igPaused": false,
@@ -172,12 +172,25 @@
       "format": "video",
       "slotType": "X",
       "author": "",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "TO MAKE",
+      "postText": "A kidney stone is small.\nThe pain it causes is not.\n\nWatch for imaging choices, pain control, and who needs a urologist tonight.\n\n#TBT Core EM Ep 224 (2026) with Dr. Avir Mitra\nhttps://coreem.net/podcast/episode-224-kidney-stones/\n#FOAMed",
+      "media": [
+        {
+          "label": "Video 4:5 (.mov, 1080x1350, post this)",
+          "href": "https://drive.google.com/file/d/18ajvpDA5nf15o9gzGjmscX9QwjeBzGqz/view"
+        },
+        {
+          "label": "Video 4:5 (MP4)",
+          "href": "https://drive.google.com/file/d/1A7kDgQcfyjF3kinu2tIr4nr4Q0s_eSe3/view"
+        },
+        {
+          "label": "Drive folder",
+          "href": "https://drive.google.com/drive/folders/1XKbTjfmMPy85zR-Thy8ipNTiH77omjJ-"
+        }
+      ],
+      "sheetStatus": "READY 2026-12-26: new structured 4:5 video (1080x1350, 5:55) with the new caption style. Post time: 8:00 AM ET Mon 2026-12-28; Julian posts it himself. Claude Opus 5.6 Medium build + videoReview PASS (v1, 2026-12-26). Drive (.mov): https://drive.google.com/file/d/18ajvpDA5nf15o9gzGjmscX9QwjeBzGqz/view . MP4: https://drive.google.com/file/d/1A7kDgQcfyjF3kinu2tIr4nr4Q0s_eSe3/view . SRT: https://drive.google.com/file/d/1R5Kp4OAXvHyhFAPW6XyJnQsRt16MoAY5/view . Folder: https://drive.google.com/drive/folders/1XKbTjfmMPy85zR-Thy8ipNTiH77omjJ- . Content Log row 79. Earlier: Post time: 8:00 AM ET. Moved for 4-week timing test (2026-11-26), was Thu 2026-12-24, no set time. Moved 2026-12-02 from Thursday 2026-12-24 8:00 AM ET to Monday 2026-12-28 8:00 AM ET so POCUS for PE Part 2 could take Thu 12/10 (Julian t443u).",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:ep224-x.jpg",
+      "ratio": "1080/1350",
       "time": "8:00 AM ET",
       "captions": [
         "A kidney stone is small.\nThe pain it causes is not.\n\nWatch for imaging choices, pain control, and who needs a urologist tonight.\n\n#TBT Core EM Ep 224 (2026) with Dr. Avir Mitra\nhttps://coreem.net/podcast/episode-224-kidney-stones/\n#FOAMed",
@@ -2970,12 +2983,25 @@
       "format": "Reel",
       "slotType": "MIRROR X",
       "author": "",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Thu 2026-12-24 to Mon 2026-12-28, the date of its X post, so both platforms get it the same day (Julian t445u).",
+      "postText": "A kidney stone is small.\nThe pain it causes is not.\n\nWatch for imaging choices, pain control, and who needs a urologist tonight.\n\n#TBT Core EM Ep 224 (2026) with Dr. Avir Mitra and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #KidneyStones",
+      "media": [
+        {
+          "label": "Video 4:5 (.mov, 1080x1350, post this)",
+          "href": "https://drive.google.com/file/d/18ajvpDA5nf15o9gzGjmscX9QwjeBzGqz/view"
+        },
+        {
+          "label": "Video 4:5 (MP4)",
+          "href": "https://drive.google.com/file/d/1A7kDgQcfyjF3kinu2tIr4nr4Q0s_eSe3/view"
+        },
+        {
+          "label": "Drive folder",
+          "href": "https://drive.google.com/drive/folders/1XKbTjfmMPy85zR-Thy8ipNTiH77omjJ-"
+        }
+      ],
+      "sheetStatus": "READY 2026-12-26: 4:5 video (1080x1350, 5:55), same file as the X post. Post time: 10:00 AM ET. Mirror of the X video post the same day. Claude Opus 5.6 Medium build + videoReview PASS (v1, 2026-12-26). Drive (.mov): https://drive.google.com/file/d/18ajvpDA5nf15o9gzGjmscX9QwjeBzGqz/view . MP4: https://drive.google.com/file/d/1A7kDgQcfyjF3kinu2tIr4nr4Q0s_eSe3/view . Content Log row 79. Earlier: caption not written. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Thu 2026-12-24 to Mon 2026-12-28, the date of its X post, so both platforms get it the same day (Julian t445u).",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:ep224-x.jpg",
+      "ratio": "1080/1350",
       "time": "10:00 AM ET",
       "captions": [
         "A kidney stone is small.\nThe pain it causes is not.\n\nWatch for imaging choices, pain control, and who needs a urologist tonight.\n\n#TBT Core EM Ep 224 (2026) with Dr. Avir Mitra and host Brian Gilberti\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #KidneyStones",
@@ -4874,16 +4900,6 @@
       ]
     },
     {
-      "id": "2026-12-28|X|Ep 224 Kidney Stones",
-      "date": "2026-12-28",
-      "platform": "X",
-      "title": "Ep 224 Kidney Stones",
-      "gaps": [
-        "needs media made",
-        "no post text"
-      ]
-    },
-    {
       "id": "2026-12-31|X|Ep 129 Toxic Alcohols",
       "date": "2026-12-31",
       "platform": "X",
@@ -5628,16 +5644,6 @@
       "date": "2027-05-10",
       "platform": "IG",
       "title": "Ep 149 Simplified Approach to Peds Trauma",
-      "gaps": [
-        "no media link",
-        "no post text"
-      ]
-    },
-    {
-      "id": "2026-12-28|IG|Ep 224 Kidney Stones",
-      "date": "2026-12-28",
-      "platform": "IG",
-      "title": "Ep 224 Kidney Stones",
       "gaps": [
         "no media link",
         "no post text"
