@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T16:36:16-05:00",
+  "generatedAt": "2026-12-28T18:48:21-05:00",
   "dataAsOf": "Monday, December 28, 2026, 8:41 AM ET",
   "today": "2026-12-28",
   "igPaused": false,
@@ -995,7 +995,7 @@
         },
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1evnf3q3KN5Tsncl3kTu_Hrp7F4J2O0ch/view"
+          "href": "https://drive.google.com/file/d/1qUMRMh-GI4Mia7R7aJfQdXdqv9Gk-Fbi/view"
         },
         {
           "label": "Card 1",
@@ -1011,10 +1011,10 @@
         },
         {
           "label": "Card 4",
-          "href": "https://drive.google.com/file/d/1rXjMSlrgnAozLXwINA9aoVgxWhdxHigL/view"
+          "href": "https://drive.google.com/file/d/1qGYQTbhrRU7uFC4o3wI62RghmJyvTWBW/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 8:00 AM ET. Infographic Schedule slot 52 (row 55). Converted 2026-12-23 from the planned video short to a 4-card set in the Ep 9.1 lecture style (Julian t509u). Instagram mirror same day 10:00 AM ET. Restyled 2026-12-23 to notebook style (Residency lecture notes), Julian approved.",
+      "sheetStatus": "READY. Current audit: Claude Opus 5.6 Medium PASS (Dec 28). Cards 1-3 passed; fixed Card 4 passed recheck. Post time: 8:00 AM ET. Infographic Schedule slot 52 (row 55). Converted 2026-12-23 from the planned video short to a 4-card set in the Ep 9.1 lecture style (Julian t509u). Instagram mirror same day 10:00 AM ET. Restyled 2026-12-23 to notebook style (Residency lecture notes), Julian approved.",
       "posted": false,
       "thumb": "asset:crawlies-card1.jpg",
       "ratio": "1080/1350",
@@ -4913,7 +4913,7 @@
         },
         {
           "label": "Preview all (PDF)",
-          "href": "https://drive.google.com/file/d/1evnf3q3KN5Tsncl3kTu_Hrp7F4J2O0ch/view"
+          "href": "https://drive.google.com/file/d/1qUMRMh-GI4Mia7R7aJfQdXdqv9Gk-Fbi/view"
         },
         {
           "label": "Card 1",
@@ -4929,10 +4929,10 @@
         },
         {
           "label": "Card 4",
-          "href": "https://drive.google.com/file/d/1rXjMSlrgnAozLXwINA9aoVgxWhdxHigL/view"
+          "href": "https://drive.google.com/file/d/1qGYQTbhrRU7uFC4o3wI62RghmJyvTWBW/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day (Infographic Schedule slot 52, row 55). Content Log row 59. Converted 2026-12-23 from the held Reel to a 4-card carousel on Wed 2026-12-30, the date of its X post. post_ready folder first in media: https://drive.google.com/drive/folders/1J45TiGVSM_T70RW1MiSxhEdmBj182vit. 4 cards, 1080x1350, Ep 9.1 lecture style, credit Edom Girma, MD. Drive folder (owner-only): https://drive.google.com/drive/folders/1etF9NSNy0B4R7eXF9NEFbeP-kNmO4xz1. Preview all (PDF): https://drive.google.com/file/d/1evnf3q3KN5Tsncl3kTu_Hrp7F4J2O0ch/view. Three caption options for X and IG are in the Core EM Calendar app. Earlier: HOLD. Held 2026-12-02 until X has a date (Julian). Was Wed 2026-12-23 10:00 AM ET. Old IG video kept for reference: https://drive.google.com/file/d/1UNOVFSqFvGqLsDINOG4XKqCyqliLu_X4/view. Julian posts it himself. Restyled 2026-12-23 to notebook style (Residency lecture notes), Julian approved.",
+      "sheetStatus": "READY. Current audit: Claude Opus 5.6 Medium PASS (Dec 28). Cards 1-3 passed; fixed Card 4 passed recheck. Post time: 10:00 AM ET. Mirror of the X card post the same day (Infographic Schedule slot 52, row 55). Content Log row 59. Converted 2026-12-23 from the held Reel to a 4-card carousel on Wed 2026-12-30, the date of its X post. post_ready folder first in media: https://drive.google.com/drive/folders/1J45TiGVSM_T70RW1MiSxhEdmBj182vit. 4 cards, 1080x1350, Ep 9.1 lecture style, credit Edom Girma, MD. Drive folder (owner-only): https://drive.google.com/drive/folders/1etF9NSNy0B4R7eXF9NEFbeP-kNmO4xz1. Preview all (PDF): https://drive.google.com/file/d/1qUMRMh-GI4Mia7R7aJfQdXdqv9Gk-Fbi/view. Three caption options for X and IG are in the Core EM Calendar app. Earlier: HOLD. Held 2026-12-02 until X has a date (Julian). Was Wed 2026-12-23 10:00 AM ET. Old IG video kept for reference: https://drive.google.com/file/d/1UNOVFSqFvGqLsDINOG4XKqCyqliLu_X4/view. Julian posts it himself. Restyled 2026-12-23 to notebook style (Residency lecture notes), Julian approved.",
       "posted": false,
       "thumb": "asset:crawlies-card1.jpg",
       "ratio": "1080/1350",
