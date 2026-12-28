@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T12:42:51-05:00",
+  "generatedAt": "2026-12-28T16:36:16-05:00",
   "dataAsOf": "Monday, December 28, 2026, 8:41 AM ET",
   "today": "2026-12-28",
   "igPaused": false,
@@ -4941,6 +4941,98 @@
         "Pattern first, bug second.\n\nItchy rashes look alike. Check where they sit: lice on the scalp or in clothing seams, scabies in the finger webs, wrists and axillae, bedbug bites on exposed skin. Swipe for scabies vs crusted scabies, black widow vs brown recluse, and the ED workflow with its don't-miss list.\n\nFrom the Core EM residency lecture \"Creepy Crawlies\" by Edom Girma, MD.\n#FOAMed #EmergencyMedicine #MedEd #Scabies",
         "Crusted scabies is the same mite as regular scabies, with much higher stakes.\n\nLess itch, a huge mite burden, extremely contagious. Isolate with contact precautions and treat with topical permethrin plus oral ivermectin. A keratolytic cream (one that softens thick crusts) helps permethrin penetrate.\n\nFrom the Core EM residency lecture \"Creepy Crawlies\" by Edom Girma, MD.\n#FOAMed #EmergencyMedicine #MedEd #Scabies",
         "Black widow venom is neurotoxic: severe pain, muscle rigidity, hypertension, sweating.\n\nBrown recluse venom is cytotoxic: a slowly evolving wound that can necrose, and hemolysis (red blood cell breakdown) can follow, so check labs. Pus, redness or necrosis? Treat as a bacterial skin infection until proven otherwise.\n\nFrom the Core EM residency lecture \"Creepy Crawlies\" by Edom Girma, MD.\n#FOAMed #EmergencyMedicine #MedEd #SpiderBite"
+      ]
+    },
+    {
+      "id": "2027-01-13|X|Overlooked and Under-Examined: Gender Disparities in Emergency Care",
+      "date": "2027-01-13",
+      "platform": "X",
+      "title": "Overlooked and Under-Examined: Gender Disparities in Emergency Care",
+      "format": "carousel",
+      "slotType": "X",
+      "author": "Sarah Fetterolf, MD",
+      "postText": "Women with abdominal pain can wait longer for analgesia.\n\nIn 981 patients with acute nontraumatic abdominal pain, median time to analgesia was 65 min for women vs 49 min for men.\n\nBy Sarah Fetterolf, MD\nhttps://coreem.net/blog/med-student-blog/overlooked-and-under-examined-gender-disparities-in-emergency-care/\n#FOAMed #EmergencyMedicine",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/1g5wTmZABKxP5bw15fxmt2mTD2yhNGzft"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1mYV65evT7WwszESfRWbwGJiGg5Ebroui/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1HS1iZc53T1SrejgmOe98y9BrriMRrUi6/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1m5LKSQKM7KqbKkDe1eR8cEbU8jiookyw/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1XZTxsAZkDY2nL_B7ehFHcoGfxq9PJ7iv/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1Mz45oxuABqjvpX0rWCu82ofmgGe2cOzs/view"
+        }
+      ],
+      "sheetStatus": "REVIEW",
+      "posted": false,
+      "thumb": "asset:gender-disparities-card1.jpg",
+      "ratio": "1080/1350",
+      "time": "8:00 AM ET",
+      "captions": [
+        "Women with abdominal pain can wait longer for analgesia.\n\nIn 981 patients with acute nontraumatic abdominal pain, median time to analgesia was 65 min for women vs 49 min for men.\n\nBy Sarah Fetterolf, MD\nhttps://coreem.net/blog/med-student-blog/overlooked-and-under-examined-gender-disparities-in-emergency-care/\n#FOAMed #EmergencyMedicine",
+        "If you're skipping a pelvic exam, know why.\n\nA US analysis estimated only 24.3% of ED patients with vaginal bleeding got one.\n\nSwipe for gender disparities in emergency care.\n\nBy Sarah Fetterolf, MD\nhttps://coreem.net/blog/med-student-blog/overlooked-and-under-examined-gender-disparities-in-emergency-care/\n#FOAMed #EmergencyMedicine",
+        "Consulting gyn doesn't hand off your patient.\n\nIn Brown et al, pelvic exams unexpectedly changed the plan in ~6% of cases.\n\nSwipe for gender disparities in emergency care.\n\nBy Sarah Fetterolf, MD\nhttps://coreem.net/blog/med-student-blog/overlooked-and-under-examined-gender-disparities-in-emergency-care/\n#FOAMed #EmergencyMedicine"
+      ]
+    },
+    {
+      "id": "2027-01-13|IG|Overlooked and Under-Examined: Gender Disparities in Emergency Care",
+      "date": "2027-01-13",
+      "platform": "IG",
+      "title": "Overlooked and Under-Examined: Gender Disparities in Emergency Care",
+      "format": "carousel",
+      "slotType": "MIRROR X",
+      "author": "Sarah Fetterolf, MD",
+      "postText": "Women with abdominal pain can wait longer for analgesia.\n\nIn 981 patients with acute nontraumatic abdominal pain, median time to analgesia was 65 min for women vs 49 min for men.\n\nBy Sarah Fetterolf, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WomensHealth",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/1g5wTmZABKxP5bw15fxmt2mTD2yhNGzft"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1mYV65evT7WwszESfRWbwGJiGg5Ebroui/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1HS1iZc53T1SrejgmOe98y9BrriMRrUi6/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1m5LKSQKM7KqbKkDe1eR8cEbU8jiookyw/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1XZTxsAZkDY2nL_B7ehFHcoGfxq9PJ7iv/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1Mz45oxuABqjvpX0rWCu82ofmgGe2cOzs/view"
+        }
+      ],
+      "sheetStatus": "REVIEW",
+      "posted": false,
+      "thumb": "asset:gender-disparities-card1.jpg",
+      "ratio": "1080/1350",
+      "time": "10:00 AM ET",
+      "captions": [
+        "Women with abdominal pain can wait longer for analgesia.\n\nIn 981 patients with acute nontraumatic abdominal pain, median time to analgesia was 65 min for women vs 49 min for men.\n\nBy Sarah Fetterolf, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WomensHealth",
+        "If you're skipping a pelvic exam, know why.\n\nA US analysis estimated only 24.3% of ED patients with vaginal bleeding got one.\n\nSwipe for gender disparities in emergency care.\n\nBy Sarah Fetterolf, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WomensHealth",
+        "Consulting gyn doesn't hand off your patient.\n\nIn Brown et al, pelvic exams unexpectedly changed the plan in ~6% of cases.\n\nSwipe for gender disparities in emergency care.\n\nBy Sarah Fetterolf, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #WomensHealth"
       ]
     }
   ],
