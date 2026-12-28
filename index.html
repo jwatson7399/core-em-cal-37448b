@@ -44,6 +44,9 @@
   --toastBtn:#2dd4bf;
   --tab-h:58px;--radius:16px;
   --safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px);
+  /* iPhone Duo puts the status bar in a side column. fitInsets() zeroes these when iOS already narrowed the page. */
+  --safe-l:env(safe-area-inset-left,0px);--safe-r:env(safe-area-inset-right,0px);
+  --pad-l:calc(16px + var(--safe-l));--pad-r:calc(16px + var(--safe-r));
   --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   color-scheme:light;
 }
@@ -70,10 +73,10 @@ a{color:var(--accent)}
 .hidden{display:none!important}
 
 /* Header */
-.top{position:sticky;top:0;z-index:20;background:var(--bg);padding:calc(var(--safe-t) + 6px) 16px 6px;display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:20;background:var(--bg);padding:calc(var(--safe-t) + 6px) var(--pad-r) 6px var(--pad-l);display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line)}
 .top h1{font-size:20px;margin:0;flex:1;letter-spacing:-.01em}
-.stamp{font-size:12px;color:var(--muted);text-align:right;line-height:1.2}
-.iconbtn{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--card2)}
+.stamp{font-size:12px;color:var(--muted);text-align:right;line-height:1.2;text-wrap:balance}
+.iconbtn{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--card2)}
 .iconbtn svg{width:20px;height:20px}
 .iconbtn.spin svg{animation:spin 1s linear infinite}
 #theme-toggle .icon-moon{display:none}
@@ -82,7 +85,7 @@ a{color:var(--accent)}
 @keyframes spin{to{transform:rotate(360deg)}}
 
 /* Views */
-main{padding:12px 16px calc(var(--tab-h) + var(--safe-b) + 24px)}
+main{padding:12px var(--pad-r) calc(var(--tab-h) + var(--safe-b) + 24px) var(--pad-l)}
 .view{display:none}.view.on{display:block}
 h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:20px 4px 8px}
 h2:first-child{margin-top:4px}
@@ -143,18 +146,26 @@ h2:first-child{margin-top:4px}
 .row .thumb{width:44px;height:44px}
 
 /* Merged calendar: month grid on top, swipeable week below */
-#v-calendar.on{display:flex;flex-direction:column;max-height:calc(100dvh - var(--safe-t) - 62px - var(--tab-h) - var(--safe-b) - 12px);min-height:0;overflow:hidden}
+/* The page scrolls, not this view: six-week months and short screens must be able to reach the whole day card. */
 .weekbar{display:flex;align-items:center;gap:8px;margin:8px 4px 8px}
 .weekbar .lbl{flex:1;font-weight:700}
 .smallbtn{font-size:14px;font-weight:600;padding:0 14px;min-height:44px;border-radius:999px;background:var(--card2)}
-.strip{display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 9%;scrollbar-width:none;-webkit-overflow-scrolling:touch;flex:1 1 auto;min-height:160px;align-items:stretch;overscroll-behavior-x:contain;touch-action:pan-x}
+.strip{display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 9%;scrollbar-width:none;min-height:160px;align-items:stretch;overscroll-behavior-x:contain;touch-action:pan-x pan-y}
 .strip::-webkit-scrollbar{display:none}
-.day{flex:0 0 100%;box-sizing:border-box;scroll-snap-align:center;scroll-snap-stop:always;background:var(--card2);border-radius:20px;padding:14px;height:auto;min-height:0;max-height:100%;overflow:hidden;display:flex;flex-direction:column}
+.day{flex:0 0 100%;min-width:0;box-sizing:border-box;scroll-snap-align:center;scroll-snap-stop:always;background:var(--card2);border-radius:20px;padding:14px;display:flex;flex-direction:column}
 .day h3{margin:0 0 10px;font-size:18px;display:flex;align-items:center;gap:8px}
 .day.is-today h3 .tb{font-size:12px;background:var(--accent);color:var(--accentText);padding:2px 8px;border-radius:999px}
 .day .row{background:var(--card)}
 .day .nothing{color:var(--muted);margin:auto;text-align:center;font-size:15px}
 .dots{display:flex;justify-content:center;gap:6px;margin-top:12px}
+/* Unfolded iPhone Duo on its side: month on the left, day card on the right. */
+@media (min-width:840px){
+  #v-calendar.on{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:32px;align-items:start}
+  #v-calendar .monthbar,#v-calendar .grid{grid-column:1}
+  #v-calendar .weekbar,#v-calendar .strip{grid-column:2}
+  #v-calendar .monthbar,#v-calendar .weekbar{grid-row:1;margin:0 0 6px;min-height:44px}
+  #v-calendar .grid,#v-calendar .strip{grid-row:2}
+}
 
 /* Month */
 .monthbar{display:flex;align-items:center;gap:8px;margin:0 0 6px;flex:none}
@@ -177,7 +188,7 @@ h2:first-child{margin-top:4px}
 .cell .plus{font-size:9px;color:var(--muted)}
 
 /* Tab bar */
-.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:var(--safe-b)}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;background:var(--card);border-top:1px solid var(--line);padding:0 var(--safe-r) var(--safe-b) var(--safe-l)}
 .tab{flex:1;height:var(--tab-h);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11px;font-weight:600;color:var(--muted);position:relative}
 .tab svg{width:24px;height:24px}
 .tab.on{color:var(--accent)}
@@ -186,11 +197,11 @@ h2:first-child{margin-top:4px}
 /* Bottom sheet */
 .backdrop{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:opacity .2s}
 .backdrop.on{opacity:1;pointer-events:auto}
-.sheet{position:fixed;left:0;right:0;bottom:0;z-index:41;max-height:88dvh;overflow-y:auto;background:var(--card);border-radius:20px 20px 0 0;padding:8px 16px calc(var(--safe-b) + 16px);transform:translateY(100%);transition:transform .25s ease;overscroll-behavior:contain}
-.sheet.on{transform:none}
-.sheethead{position:sticky;top:-8px;margin:-8px -16px 4px;padding:8px 16px 4px;background:var(--card);z-index:2;display:flex;align-items:center}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:41;max-height:88dvh;overflow-y:auto;background:var(--card);border-radius:20px 20px 0 0;padding:8px var(--pad-r) calc(var(--safe-b) + 16px) var(--pad-l);transform:translateY(100%);visibility:hidden;transition:transform .25s ease,visibility .25s;overscroll-behavior:contain}
+.sheet.on{transform:none;visibility:visible}
+.sheethead{position:sticky;top:-8px;margin:-8px calc(0px - var(--pad-r)) 4px calc(0px - var(--pad-l));padding:8px var(--pad-r) 4px var(--pad-l);background:var(--card);z-index:2;display:flex;align-items:center}
 .grab{width:40px;height:5px;border-radius:3px;background:var(--line);margin:4px auto 8px}
-.closebtn{position:absolute;right:8px;top:2px;font-weight:600;color:var(--accent);min-height:44px;min-width:44px;padding:0 10px}
+.closebtn{position:absolute;right:calc(8px + var(--safe-r));top:2px;font-weight:600;color:var(--accent);min-height:44px;min-width:44px;padding:0 10px}
 .sheet h3{margin:0 0 4px;font-size:19px}
 .sheet .txt{background:var(--card2);border-radius:12px;padding:12px;user-select:text;-webkit-user-select:text}
 .sheet .acts{flex-wrap:wrap}
@@ -198,7 +209,7 @@ h2:first-child{margin-top:4px}
 .links{margin:14px 0 4px}
 .links a{display:flex;align-items:center;min-height:44px;padding:0 4px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600}
 .links a.first{font-weight:700}
-.note{font-size:13px;color:var(--muted);margin:6px 2px}
+.note{font-size:13px;color:var(--muted);margin:6px 2px;overflow-wrap:anywhere}
 .keyrow{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
 .themeseg{display:flex;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:3px;margin:4px 0 8px}
 .themeseg button{flex:1;min-height:44px;border-radius:9px;font-weight:600;font-size:15px;color:var(--muted)}
@@ -207,11 +218,11 @@ h2:first-child{margin-top:4px}
 .quick{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
 
 /* Toast */
-.toast{position:fixed;left:16px;right:16px;bottom:calc(var(--tab-h) + var(--safe-b) + 12px);z-index:70;background:var(--text);color:var(--bg);border-radius:14px;padding:12px 14px;display:flex;align-items:center;gap:12px;font-size:15px;transform:translateY(150%);opacity:0;visibility:hidden;pointer-events:none;transition:transform .2s ease,opacity .2s,visibility .2s}
+.toast{position:fixed;left:var(--pad-l);right:var(--pad-r);bottom:calc(var(--tab-h) + var(--safe-b) + 12px);z-index:70;background:var(--text);color:var(--bg);border-radius:14px;padding:12px 14px;display:flex;align-items:center;gap:12px;font-size:15px;transform:translateY(150%);opacity:0;visibility:hidden;pointer-events:none;transition:transform .2s ease,opacity .2s,visibility .2s}
 .toast.on{transform:none;opacity:1;visibility:visible;pointer-events:auto}
 .toast button{min-height:44px;min-width:44px;margin:-10px 0 -10px auto;font-weight:700;color:var(--toastBtn)}
 /* Playbook (X only). Every value shown here comes from playbook.json. */
-.jump{position:sticky;top:var(--top-h,57px);z-index:15;background:var(--bg);display:flex;gap:6px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;margin:-12px -16px 8px;padding:8px 16px;border-bottom:1px solid var(--line);overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.jump{position:sticky;top:var(--top-h,57px);z-index:15;background:var(--bg);display:flex;gap:6px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;margin:-12px calc(0px - var(--pad-r)) 8px calc(0px - var(--pad-l));padding:8px var(--pad-r) 8px var(--pad-l);border-bottom:1px solid var(--line);overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
 .jump::-webkit-scrollbar{display:none}
 .jump button{flex:none;min-height:44px;padding:0 14px;border-radius:999px;background:var(--card2);font-size:14px;font-weight:600;white-space:nowrap}
 .jump button.on{background:var(--accent);color:var(--accentText)}
@@ -345,7 +356,7 @@ details.box>.body{padding:0 0 14px}
 .editbox .btn{background:var(--card)}
 .editbox .btn.primary{background:var(--accent)}
 .origtxt{white-space:pre-wrap;font-size:14px;color:var(--muted);overflow-wrap:anywhere;padding:0 0 10px;user-select:text;-webkit-user-select:text}
-.editor{position:fixed;left:0;right:0;top:0;height:100vh;height:100dvh;z-index:60;display:flex;flex-direction:column;background:var(--bg);color:var(--text);padding:var(--safe-t) 12px calc(var(--safe-b) + 8px);overscroll-behavior:contain}
+.editor{position:fixed;left:0;right:0;top:0;height:100vh;height:100dvh;z-index:60;display:flex;flex-direction:column;background:var(--bg);color:var(--text);padding:var(--safe-t) calc(12px + var(--safe-r)) calc(var(--safe-b) + 8px) calc(12px + var(--safe-l));overscroll-behavior:contain}
 .editor[hidden]{display:none}
 .editor.kb{padding-bottom:8px}
 .edhead{display:flex;align-items:center;gap:8px;min-height:52px;flex:none}
@@ -984,30 +995,62 @@ function stripRange() {
   if (dates.length) { if (dates[0] < a) a = dates[0]; if (dates[dates.length - 1] > b) b = dates[dates.length - 1]; }
   return [a, b];
 }
-function buildStrip() {
-  try {
-    const [a, b] = stripRange();
-    let h = "";
-    if (isDate(a) && isDate(b) && a <= b) {
-      for (let d = a; isDate(d) && d <= b; d = addDays(d, 1)) {
-        const list = S.byDate.get(d) || [];
-        const shown = list.slice(0, 3), extra = list.length - shown.length;
-        h += `<section class="day${d === S.today ? " is-today" : ""}" data-date="${d}">
+/* Only a few weeks of day cards exist at a time. All of them at once made one scrolling layer
+   about 57,000px wide, which is a lot of graphics memory on a phone. */
+const STRIP_SIDE = 10, STRIP_EDGE = 4; // cards kept each side of the selected day; closer than STRIP_EDGE to an end adds more
+function stripWindow(day) {
+  let [a, b] = stripRange();
+  if (day < a) a = day;
+  if (day > b) b = day;
+  const lo = addDays(day, -STRIP_SIDE), hi = addDays(day, STRIP_SIDE);
+  return [lo > a ? lo : a, hi < b ? hi : b];
+}
+function dayCards(a, b) {
+  let h = "";
+  for (let d = a; isDate(d) && d <= b; d = addDays(d, 1)) {
+    const list = S.byDate.get(d) || [];
+    const shown = list.slice(0, 3), extra = list.length - shown.length;
+    h += `<section class="day${d === S.today ? " is-today" : ""}" data-date="${d}">
       <h3>${fmtDay(d)}${d === S.today ? '<span class="tb">Today</span>' : ""}</h3>
       ${list.length ? shown.map((i) => rowHTML(i)).join("") : `<div class="nothing">Nothing scheduled</div>`}
       ${extra > 0 ? `<button class="smallbtn" data-act="daysheet" data-date="${d}">+${extra} more</button>` : ""}
     </section>`;
-      }
-    }
-    $("#strip").innerHTML = h;
-    S.stripBuiltFor = S.today;
+  }
+  return h;
+}
+const dayCard = (date) => document.querySelector(`#strip .day[data-date="${date}"]`);
+function buildStrip(day) {
+  stripTouch = false;
+  try {
+    $("#strip").innerHTML = dayCards(...stripWindow(day));
+    centerStrip(day, false);
   } catch (e) {
     console.error("buildStrip failed", e);
     if ($("#strip")) $("#strip").innerHTML = `<div class="nothing">Couldn't draw the week strip. Try refresh.</div>`;
-    S.stripBuiltFor = S.today;
   }
+  S.stripBuiltFor = S.today;
 }
-let programmatic = false;
+/* Slide the window along when a swipe ends near one end. Cards still in it are kept, so nothing flickers. */
+function extendStrip(day) {
+  const cards = document.querySelectorAll("#strip .day[data-date]");
+  if (!cards.length) return;
+  const first = cards[0].dataset.date, last = cards[cards.length - 1].dataset.date;
+  const [a, b] = stripWindow(day);
+  if (!(a < first && daysBetween(first, day) < STRIP_EDGE) && !(b > last && daysBetween(day, last) < STRIP_EDGE)) return;
+  holdStrip(200);
+  cards.forEach((el) => { if (el.dataset.date < a || el.dataset.date > b) el.remove(); });
+  if (a < first) $("#strip").insertAdjacentHTML("afterbegin", dayCards(a, addDays(first, -1)));
+  if (b > last) $("#strip").insertAdjacentHTML("beforeend", dayCards(addDays(last, 1), b));
+  centerStrip(day, false);
+}
+let programmatic = false, stripTouch = false, stripWidth = 0;
+/* Ignore scroll events caused by the app itself, then check where the strip ended up. */
+function holdStrip(ms) {
+  programmatic = true;
+  clearTimeout(onStripScroll.t);
+  clearTimeout(holdStrip.t);
+  holdStrip.t = setTimeout(() => { programmatic = false; onStripScroll(); }, ms);
+}
 function snappedDay() {
   const root = $("#strip");
   if (!root) return null;
@@ -1027,22 +1070,27 @@ function snappedDay() {
 function onStripScroll() {
   if (programmatic) return;
   clearTimeout(onStripScroll.t);
-  onStripScroll.t = setTimeout(() => {
-    const day = snappedDay();
-    if (!day || day === S.selected) return;
-    S.selected = day;
-    updateCalendarChrome();
-  }, 90);
+  onStripScroll.t = setTimeout(stripSettled, 90);
 }
-function scrollStripTo(date, smooth) {
-  const el = document.querySelector(`#strip .day[data-date="${date}"]`);
+function stripSettled() {
+  if (programmatic || S.view !== "calendar") return;
+  if (stripWidth && $("#strip").clientWidth !== stripWidth) return; // mid-fold: the resize watcher re-centers the same day
+  const day = snappedDay();
+  if (!day) return;
+  if (day !== S.selected) { S.selected = day; updateCalendarChrome(); }
+  if (!stripTouch) extendStrip(day); // never add or remove cards under a finger
+}
+function centerStrip(date, smooth) {
+  const el = dayCard(date), strip = $("#strip");
   if (!el) return;
-  const strip = $("#strip");
-  programmatic = true;
   const left = el.getBoundingClientRect().left - strip.getBoundingClientRect().left + strip.scrollLeft - (strip.clientWidth - el.clientWidth) / 2;
   strip.scrollTo({ left, behavior: smooth ? "smooth" : "auto" });
-  clearTimeout(scrollStripTo.t);
-  scrollStripTo.t = setTimeout(() => { programmatic = false; }, smooth ? 700 : 200);
+}
+function scrollStripTo(date, smooth) {
+  if (!isDate(date)) return;
+  if (S.stripBuiltFor !== S.today || !dayCard(date)) { buildStrip(date); smooth = false; }
+  holdStrip(smooth ? 700 : 200);
+  centerStrip(date, smooth);
   S.selected = date;
   updateCalendarChrome();
 }
@@ -1110,7 +1158,7 @@ function render() {
     try {
       const target = (isDate(S.selected) && S.selected) || S.today;
       programmatic = true;
-      if (S.stripBuiltFor !== S.today) buildStrip();
+      if (S.stripBuiltFor !== S.today || !dayCard(target)) buildStrip(target);
       S.month = isDate(target) ? target.slice(0, 7) : S.today.slice(0, 7);
       renderMonth();
       requestAnimationFrame(() => scrollStripTo(target, false));
@@ -1784,6 +1832,20 @@ document.addEventListener("scroll", (ev) => {
   spyQueued = true;
   requestAnimationFrame(() => { spyQueued = false; pbSpy(); });
 }, { passive: true, capture: true });
+/* A Home Screen app on the closed iPhone Duo can get a page that already stops short of the status column.
+   If iOS reports that column as a side inset as well, padding for it again would waste the space twice. */
+function fitInsets() {
+  const root = document.documentElement;
+  root.style.removeProperty("--safe-l"); root.style.removeProperty("--safe-r");
+  const cs = getComputedStyle(root);
+  const side = (parseFloat(cs.getPropertyValue("--safe-l")) || 0) + (parseFloat(cs.getPropertyValue("--safe-r")) || 0);
+  if (!side) return;
+  const w = window.innerWidth, sw = screen.width, sh = screen.height;
+  const full = w > window.innerHeight ? Math.max(sw, sh) : Math.min(sw, sh);
+  if (Math.abs(full - w - side) <= 2) { root.style.setProperty("--safe-l", "0px"); root.style.setProperty("--safe-r", "0px"); }
+}
+window.addEventListener("resize", fitInsets);
+fitInsets();
 function setTopH() { document.documentElement.style.setProperty("--top-h", $(".top").offsetHeight + "px"); }
 window.addEventListener("resize", setTopH);
 setTopH();
@@ -2191,11 +2253,29 @@ function jumpMonth(delta) {
   const [y, m] = S.month.split("-").map(Number);
   S.month = fromUTC(Date.UTC(y, m - 1 + delta, 1)).slice(0, 7);
   S.selected = (S.today.slice(0, 7) === S.month) ? S.today : (S.month + "-01");
-  if (S.stripBuiltFor !== S.today) buildStrip();
   renderMonth();
   scrollStripTo(S.selected, true);
 }
-$("#strip").addEventListener("scroll", onStripScroll, { passive: true });
+(() => {
+  const strip = $("#strip");
+  strip.addEventListener("scroll", onStripScroll, { passive: true });
+  // Quick back-to-back swipes leave less than onStripScroll's wait between them.
+  strip.addEventListener("scrollend", stripSettled, { passive: true });
+  strip.addEventListener("touchstart", () => { stripTouch = true; }, { passive: true });
+  const up = (e) => { if (!e.touches.length) { stripTouch = false; onStripScroll(); } };
+  strip.addEventListener("touchend", up, { passive: true });
+  strip.addEventListener("touchcancel", up, { passive: true });
+  // Folding, unfolding or rotating changes the card width: stay on the same day.
+  if (window.ResizeObserver) new ResizeObserver(() => {
+    const w = strip.clientWidth;
+    if (!w || w === stripWidth) return;
+    const first = !stripWidth;
+    stripWidth = w;
+    if (first || S.view !== "calendar") return;
+    holdStrip(200);
+    requestAnimationFrame(() => scrollStripTo(S.selected, false));
+  }).observe(strip);
+})();
 
 /* Swipe-down on the sheet's grab bar closes it */
 (() => {

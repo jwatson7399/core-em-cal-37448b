@@ -1,9 +1,10 @@
 /* Posting calendar service worker.
    Shell: cache first, refreshed in the background.
    Page loads, data.json and playbook.json: network first, cached copy when offline.
+   Page loads also fall back to the cached copy after 2.5 seconds without an answer.
    A sign-in redirect from Cloudflare Access is passed through, never cached. */
 
-const VERSION = "pc-v58-t1227-winter-break";
+const VERSION = "pc-v59-t1228-iphone-duo";
 const SHELL_CACHE = VERSION + "-shell";
 const DATA_CACHE = VERSION + "-data";
 const MEDIA_CACHE = VERSION + "-media";
@@ -80,13 +81,15 @@ self.addEventListener("fetch", (event) => {
 
   if (req.mode === "navigate") {
     event.respondWith((async () => {
-      try {
-        return await networkFirst(req, SHELL_CACHE, "./");
-      } catch (e) {
-        const cache = await caches.open(SHELL_CACHE);
-        const shell = await cache.match("./");
-        return shell ? markFromCache(shell) : Response.error();
-      }
+      const network = networkFirst(req, SHELL_CACHE, "./");
+      event.waitUntil(network.catch(() => {}));
+      const cache = await caches.open(SHELL_CACHE);
+      const shell = await cache.match("./");
+      if (!shell) return network.catch(() => Response.error());
+      // A stalled connection must not leave the launch screen blank.
+      const timeout = new Promise((resolve) => setTimeout(resolve, 2500, null));
+      const res = await Promise.race([network.catch(() => null), timeout]);
+      return res || markFromCache(shell);
     })());
     return;
   }
