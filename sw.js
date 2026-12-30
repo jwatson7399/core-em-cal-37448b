@@ -4,7 +4,7 @@
    Page loads also fall back to the cached copy after 2.5 seconds without an answer.
    A sign-in redirect from Cloudflare Access is passed through, never cached. */
 
-const VERSION = "pc-v60-t1228-crawlies-card4";
+const VERSION = "pc-v61-t1229-ep129-ready";
 const SHELL_CACHE = VERSION + "-shell";
 const DATA_CACHE = VERSION + "-data";
 const MEDIA_CACHE = VERSION + "-media";

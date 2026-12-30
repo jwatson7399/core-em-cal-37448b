@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T08:41:33-05:00",
+  "generatedAt": "2026-12-29T20:15:05-05:00",
   "dataAsOf": "Tuesday, December 29, 2026, 8:41 AM ET",
   "today": "2026-12-29",
   "igPaused": false,
@@ -210,12 +210,29 @@
       "format": "video",
       "slotType": "X",
       "author": "",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "TO MAKE",
+      "postText": "Toxic alcohols don't announce themselves.\nThe labs do, if you know where to look.\n\nWatch for how to diagnose and treat methanol and ethylene glycol.\n\n#TBT Core EM Ep 129 (2018) with Dr. Meghan Spyres\nhttps://coreem.net/podcast/episode-129-0-toxic-alcohols/\n#FOAMed",
+      "media": [
+        {
+          "label": "Video 4:5 (.mov, 1080x1350, post this)",
+          "href": "https://drive.google.com/file/d/1v2aQo18YrW_qTBWaPccHcYapfT80k_cO/view"
+        },
+        {
+          "label": "Video 4:5 (MP4)",
+          "href": "https://drive.google.com/file/d/1CAh74M3ill40Cw1lCvDQePE7CmWlILac/view"
+        },
+        {
+          "label": "SRT",
+          "href": "https://drive.google.com/file/d/1RAjr92xML7k-DpBbmXyYE3OGIi4Uyt30/view"
+        },
+        {
+          "label": "Drive folder",
+          "href": "https://drive.google.com/drive/folders/14N9a_-8saI-ybAy2xhWRLneVFqWNW5-8"
+        }
+      ],
+      "sheetStatus": "READY 2026-12-29: new structured 4:5 video (1080x1350, 6:13) with the new caption style. Post time: 8:00 AM ET Thu 2026-12-31; Julian posts it himself. Claude Opus 5.6 Medium build; independent Claude Opus 5.6 Medium audit PASS (v2, 2026-12-29). Drive (.mov): https://drive.google.com/file/d/1v2aQo18YrW_qTBWaPccHcYapfT80k_cO/view . MP4: https://drive.google.com/file/d/1CAh74M3ill40Cw1lCvDQePE7CmWlILac/view . SRT: https://drive.google.com/file/d/1RAjr92xML7k-DpBbmXyYE3OGIi4Uyt30/view . Folder: https://drive.google.com/drive/folders/14N9a_-8saI-ybAy2xhWRLneVFqWNW5-8 . Content Log row 82. Earlier: TO MAKE",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:ep129-x.jpg",
+      "ratio": "1080/1350",
       "time": "8:00 AM ET",
       "captions": [
         "Toxic alcohols don't announce themselves.\nThe labs do, if you know where to look.\n\nWatch for how to diagnose and treat methanol and ethylene glycol.\n\n#TBT Core EM Ep 129 (2018) with Dr. Meghan Spyres\nhttps://coreem.net/podcast/episode-129-0-toxic-alcohols/\n#FOAMed",
@@ -3093,12 +3110,29 @@
       "format": "Reel",
       "slotType": "MIRROR X",
       "author": "",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Mon 2026-12-28 to Thu 2026-12-31, the date of its X post, so both platforms get it the same day (Julian t445u).",
+      "postText": "Toxic alcohols don't announce themselves.\nThe labs do, if you know where to look.\n\nWatch for how to diagnose and treat methanol and ethylene glycol.\n\n#TBT Core EM Ep 129 (2018) with Dr. Meghan Spyres\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #ToxicAlcohols",
+      "media": [
+        {
+          "label": "Video 4:5 (.mov, 1080x1350, post this)",
+          "href": "https://drive.google.com/file/d/1v2aQo18YrW_qTBWaPccHcYapfT80k_cO/view"
+        },
+        {
+          "label": "Video 4:5 (MP4)",
+          "href": "https://drive.google.com/file/d/1CAh74M3ill40Cw1lCvDQePE7CmWlILac/view"
+        },
+        {
+          "label": "SRT",
+          "href": "https://drive.google.com/file/d/1RAjr92xML7k-DpBbmXyYE3OGIi4Uyt30/view"
+        },
+        {
+          "label": "Drive folder",
+          "href": "https://drive.google.com/drive/folders/14N9a_-8saI-ybAy2xhWRLneVFqWNW5-8"
+        }
+      ],
+      "sheetStatus": "READY 2026-12-29: 4:5 video (1080x1350, 6:13), same file as the X post. Post time: 10:00 AM ET. Mirror of the X video post the same day. Claude Opus 5.6 Medium build; independent Claude Opus 5.6 Medium audit PASS (v2, 2026-12-29). Drive (.mov): https://drive.google.com/file/d/1v2aQo18YrW_qTBWaPccHcYapfT80k_cO/view . MP4: https://drive.google.com/file/d/1CAh74M3ill40Cw1lCvDQePE7CmWlILac/view . Content Log row 82. Earlier: TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: moved from Mon 2026-12-28 to Thu 2026-12-31, the date of its X post, so both platforms get it the same day (Julian t445u).",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:ep129-x.jpg",
+      "ratio": "1080/1350",
       "time": "10:00 AM ET",
       "captions": [
         "Toxic alcohols don't announce themselves.\nThe labs do, if you know where to look.\n\nWatch for how to diagnose and treat methanol and ethylene glycol.\n\n#TBT Core EM Ep 129 (2018) with Dr. Meghan Spyres\nFull episode at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #TBT #ToxicAlcohols",
@@ -5053,8 +5087,7 @@
       "platform": "X",
       "title": "Ep 129 Toxic Alcohols",
       "gaps": [
-        "needs media made",
-        "no post text"
+        "needs media made"
       ]
     },
     {
@@ -5782,16 +5815,6 @@
       "date": "2027-05-10",
       "platform": "IG",
       "title": "Ep 149 Simplified Approach to Peds Trauma",
-      "gaps": [
-        "no media link",
-        "no post text"
-      ]
-    },
-    {
-      "id": "2026-12-31|IG|Ep 129 Toxic Alcohols",
-      "date": "2026-12-31",
-      "platform": "IG",
-      "title": "Ep 129 Toxic Alcohols",
       "gaps": [
         "no media link",
         "no post text"
