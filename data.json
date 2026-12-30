@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T20:15:05-05:00",
+  "generatedAt": "2026-12-29T22:04:50-05:00",
   "dataAsOf": "Tuesday, December 29, 2026, 8:41 AM ET",
   "today": "2026-12-29",
   "igPaused": false,
@@ -1462,16 +1462,11 @@
           "href": "https://drive.google.com/file/d/1X9gbpxLHqEfxA-bTulDtXstfUrVq0VfS/view"
         }
       ],
-      "sheetStatus": "READY",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-29 7:27 PM ET https://x.com/Core_EM/status/2138069331233964368",
+      "posted": true,
       "thumb": "asset:nrb-card1.jpg",
       "ratio": "1080/1350",
-      "time": "8:00 AM ET",
-      "captions": [
-        "The non-rebreather is the most familiar mask in the ED.\nIt is also widely misunderstood.\n\nSwipe for the perils, pearls, and pitfalls of the non-rebreather.\n\nBy Len Belotti, DO, MBS\nhttps://coreem.net/core/non-rebreather-masks-perils-pearls-and-pitfalls/\n#FOAMed #EmergencyMedicine",
-        "Slapping on a non-rebreather feels like doing something.\nIt may not be doing what you think.\n\nSwipe for what the mask really delivers and when to switch.\n\nBy Len Belotti, DO, MBS\nhttps://coreem.net/core/non-rebreather-masks-perils-pearls-and-pitfalls/\n#FOAMed #EmergencyMedicine",
-        "The humble non-rebreather\nhas more pitfalls than you'd guess.\n\nSwipe for how to use it well and when to move on.\n\nBy Len Belotti, DO, MBS\nhttps://coreem.net/core/non-rebreather-masks-perils-pearls-and-pitfalls/\n#FOAMed #EmergencyMedicine"
-      ]
+      "time": "8:00 AM ET"
     },
     {
       "id": "2027-01-05|X|Testicular Ultrasound in the Emergency Department",
@@ -3175,16 +3170,11 @@
           "href": "https://drive.google.com/file/d/1X9gbpxLHqEfxA-bTulDtXstfUrVq0VfS/view"
         }
       ],
-      "sheetStatus": "READY",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-29. Julian confirmed posted 2026-12-29 (\"Already done\"). No IG URL captured. Earlier: READY for Tue 2026-12-29. Post time: 10:00 AM ET. Mirror of the X card post the same day. Content Log row 80. post_ready folder first in media: https://drive.google.com/drive/folders/1tKTS_BMf3LMgymCGqvJoh2WZGPejVJSm. 2026-12-27: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 GPT-6.3 Medium (Julian's account) plus targeted fixes on Cards 2 and 3. Claude Opus 5.6 Medium audit PASS (v2, 2026-12-27). Drive folder Core EM Infographics / Non-Rebreather Masks: https://drive.google.com/drive/folders/1QEXWuTe_U5qDjXthKORRRBtpg17Mr3DH. post_ready: 1080x1350 PNGs rebuilt from raw pixels, no extra chunks or metadata (IHDR/IDAT/IEND only, single IDAT, chunks verified): https://drive.google.com/drive/folders/1tKTS_BMf3LMgymCGqvJoh2WZGPejVJSm. Preview all (PDF): https://drive.google.com/file/d/18ATdU-AdJrIuv3bX2FuzLWipVoJdqXOh/view. Three caption options for X and IG are in the Core EM Calendar app, credited to Len Belotti, DO, MBS (article author; page byline Jonathan Kobles, MD). Julian posts himself. 2026-12-28: Card 3 patched with Claude's primary-source fixes (35.5% vs. 29.1% 30-day mortality for NRB >2 hours before intubation vs. no NRB; HFNC vs. NRB intubation 38% vs. 47%, not significant, lower 90-day mortality; preoxygenation chart noted as 30 healthy volunteers, 3 minutes per device), made with ChatGPT Astra 6.3. Claude Opus 5.6 Medium audit PASS (v3, 2026-12-28): Card 3 PASS WITH NOTE, zero must-fix items. v3 Card 3 in Drive: https://drive.google.com/file/d/1cPNN8DRWv0MuesJd_m993ODZ5WW6Ud6P/view (post_ready card3.png replaced in the same post_ready folder). New preview PDF (v3): https://drive.google.com/file/d/18ATdU-AdJrIuv3bX2FuzLWipVoJdqXOh/view. Old v2 Card 3 files and old preview PDF moved to Drive trash.",
+      "posted": true,
       "thumb": "asset:nrb-card1.jpg",
       "ratio": "1080/1350",
-      "time": "10:00 AM ET",
-      "captions": [
-        "The non-rebreather is the most familiar mask in the ED.\nIt is also widely misunderstood.\n\nSwipe for the perils, pearls, and pitfalls of the non-rebreather.\n\nBy Len Belotti, DO, MBS\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Airway",
-        "Slapping on a non-rebreather feels like doing something.\nIt may not be doing what you think.\n\nSwipe for what the mask really delivers and when to switch.\n\nBy Len Belotti, DO, MBS\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Airway",
-        "The humble non-rebreather\nhas more pitfalls than you'd guess.\n\nSwipe for how to use it well and when to move on.\n\nBy Len Belotti, DO, MBS\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd #Airway"
-      ]
+      "time": "10:00 AM ET"
     },
     {
       "id": "2027-01-04|IG|Ep 221 High-Output Heart Failure",
