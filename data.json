@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T07:39:35-05:00",
-  "dataAsOf": "Wednesday, December 30, 2026, 8:39 AM ET",
+  "generatedAt": "2026-12-31T08:35:11-05:00",
+  "dataAsOf": "Thursday, December 31, 2026, 8:34 AM ET",
   "today": "2026-12-31",
   "igPaused": false,
   "posts": [
@@ -1031,16 +1031,11 @@
           "href": "https://drive.google.com/file/d/1TT9XnnQ9ARLccuumCczBw78A5p64j-Zh/view"
         }
       ],
-      "sheetStatus": "READY. Titles switched to Kalam Bold per Julian 2026-12-29; Opus 5.6 Medium re-audit PASS. Current audit: Claude Opus 5.6 Medium PASS (Dec 28). Cards 1-3 passed; fixed Card 4 passed recheck. Post time: 8:00 AM ET. Infographic Schedule slot 52 (row 55). Converted 2026-12-23 from the planned video short to a 4-card set in the Ep 9.1 lecture style (Julian t509u). Instagram mirror same day 10:00 AM ET. Restyled 2026-12-23 to notebook style (Residency lecture notes), Julian approved.",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-30 7:37 AM ET https://x.com/Core_EM/status/2138253171747152070",
+      "posted": true,
       "thumb": "asset:crawlies-card1.jpg",
       "ratio": "1080/1350",
-      "time": "8:00 AM ET",
-      "captions": [
-        "Pattern first, bug second.\n\nItchy rashes look alike. Check where they sit: lice on the scalp or in clothing seams, scabies in the finger webs, wrists and axillae, bedbug bites on exposed skin.\n\n4 cards from Dr. Edom Girma's residency lecture, Creepy Crawlies.",
-        "Crusted scabies is the same mite as regular scabies, with much higher stakes.\n\nLess itch, a huge mite burden, extremely contagious. Isolate, use contact precautions, and treat with permethrin plus oral ivermectin.\n\nResidency lecture, Creepy Crawlies: Edom Girma, MD",
-        "Black widow venom is neurotoxic: severe pain, muscle rigidity, hypertension, sweating.\n\nBrown recluse venom is cytotoxic: a slowly evolving wound that can necrose, and hemolysis can follow. Check labs.\n\nPus or necrosis? Treat as a bacterial skin infection until proven otherwise."
-      ]
+      "time": "8:00 AM ET"
     },
     {
       "id": "2026-11-28|X|EKG 13176 LVAD VT",
@@ -4956,16 +4951,11 @@
           "href": "https://drive.google.com/file/d/1TT9XnnQ9ARLccuumCczBw78A5p64j-Zh/view"
         }
       ],
-      "sheetStatus": "READY. Titles switched to Kalam Bold per Julian 2026-12-29; Opus 5.6 Medium re-audit PASS. Current audit: Claude Opus 5.6 Medium PASS (Dec 28). Cards 1-3 passed; fixed Card 4 passed recheck. Post time: 10:00 AM ET. Mirror of the X card post the same day (Infographic Schedule slot 52, row 55). Content Log row 59. Converted 2026-12-23 from the held Reel to a 4-card carousel on Wed 2026-12-30, the date of its X post. post_ready folder first in media: https://drive.google.com/drive/folders/1J45TiGVSM_T70RW1MiSxhEdmBj182vit. 4 cards, 1080x1350, Ep 9.1 lecture style, credit Edom Girma, MD. Drive folder (owner-only): https://drive.google.com/drive/folders/1etF9NSNy0B4R7eXF9NEFbeP-kNmO4xz1. Preview all (PDF): https://drive.google.com/file/d/1jTP-svi-BNM3AAfEUph3l3QPPw_Bxj1c/view. Three caption options for X and IG are in the Core EM Calendar app. Earlier: HOLD. Held 2026-12-02 until X has a date (Julian). Was Wed 2026-12-23 10:00 AM ET. Old IG video kept for reference: https://drive.google.com/file/d/1UNOVFSqFvGqLsDINOG4XKqCyqliLu_X4/view. Julian posts it himself. Restyled 2026-12-23 to notebook style (Residency lecture notes), Julian approved.",
-      "posted": false,
+      "sheetStatus": "POSTED 2026-12-30 7:44 AM ET https://www.instagram.com/core.em/p/DhkrqViG4U8/ (found by read-only browser check of @core.em on 2026-12-31 morning). Earlier: Titles switched to Kalam Bold per Julian 2026-12-29; Opus 5.6 Medium re-audit PASS. Current audit: Claude Opus 5.6 Medium PASS (Dec 28). Cards 1-3 passed; fixed Card 4 passed recheck. Restyled 2026-12-23 to notebook style (Residency lecture notes), Julian approved. Old purple cards, PDF and post_ready files moved to Drive subfolder purple_v1_superseded: https://drive.google.com/drive/folders/1CQKbHlhTtjtUboDPoPCCj97Hdq2kBK5Q. READY. Post time: 10:00 AM ET. Mirror of the X card post the same day (Infographic Schedule slot 52, row 55). Content Log row 59. Converted 2026-12-23 from the held Reel to a 4-card carousel on Wed 2026-12-30, the date of its X post. post_ready folder first in media: https://drive.google.com/drive/folders/1J45TiGVSM_T70RW1MiSxhEdmBj182vit. 4 cards, 1080x1350, Ep 9.1 lecture style, credit Edom Girma, MD. Drive folder (owner-only): https://drive.google.com/drive/folders/1etF9NSNy0B4R7eXF9NEFbeP-kNmO4xz1. Preview all (PDF): https://drive.google.com/file/d/1jTP-svi-BNM3AAfEUph3l3QPPw_Bxj1c/view. Three caption options for X and IG are in the Core EM Calendar app. Earlier: HOLD. Held 2026-12-02 until X has a date (Julian). Was Wed 2026-12-23 10:00 AM ET. Old IG video kept for reference: https://drive.google.com/file/d/1UNOVFSqFvGqLsDINOG4XKqCyqliLu_X4/view. Julian posts it himself.",
+      "posted": true,
       "thumb": "asset:crawlies-card1.jpg",
       "ratio": "1080/1350",
-      "time": "10:00 AM ET",
-      "captions": [
-        "Pattern first, bug second.\n\nItchy rashes look alike. Check where they sit: lice on the scalp or in clothing seams, scabies in the finger webs, wrists and axillae, bedbug bites on exposed skin. Swipe for scabies vs crusted scabies, black widow vs brown recluse, and the ED workflow with its don't-miss list.\n\nFrom the Core EM residency lecture \"Creepy Crawlies\" by Edom Girma, MD.\n#FOAMed #EmergencyMedicine #MedEd #Scabies",
-        "Crusted scabies is the same mite as regular scabies, with much higher stakes.\n\nLess itch, a huge mite burden, extremely contagious. Isolate with contact precautions and treat with topical permethrin plus oral ivermectin. A keratolytic cream (one that softens thick crusts) helps permethrin penetrate.\n\nFrom the Core EM residency lecture \"Creepy Crawlies\" by Edom Girma, MD.\n#FOAMed #EmergencyMedicine #MedEd #Scabies",
-        "Black widow venom is neurotoxic: severe pain, muscle rigidity, hypertension, sweating.\n\nBrown recluse venom is cytotoxic: a slowly evolving wound that can necrose, and hemolysis (red blood cell breakdown) can follow, so check labs. Pus, redness or necrosis? Treat as a bacterial skin infection until proven otherwise.\n\nFrom the Core EM residency lecture \"Creepy Crawlies\" by Edom Girma, MD.\n#FOAMed #EmergencyMedicine #MedEd #SpiderBite"
-      ]
+      "time": "10:00 AM ET"
     },
     {
       "id": "2027-01-13|X|Overlooked and Under-Examined: Gender Disparities in Emergency Care",
