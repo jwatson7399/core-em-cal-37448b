@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T08:44:38-05:00",
+  "generatedAt": "2027-01-01T12:22:13-05:00",
   "dataAsOf": "Friday, January 1, 2027, 8:42 AM ET",
   "today": "2027-01-01",
   "igPaused": false,
@@ -6878,6 +6878,32 @@
         "Clinical check: adding clindamycin or linezolid to a beta-lactam for antitoxin effect in invasive GAS / STSS is accurate (linezolid is a standard alternative to clindamycin, particularly given rising GAS clindamycin resistance).",
         "Context note: Ep 225 focuses on pediatric Group A strep, so the draft highlights compensated-shock clues (persistent tachycardia, ill appearance, delayed cap refill before hypotension) alongside pain out of proportion and bounce-back visits."
       ]
+    },
+    {
+      "id": "x-reply-2027-01-01-drgeorgedavis-toxic-alcohol-osm",
+      "status": "pending",
+      "platform": "X",
+      "account": "@Core_EM",
+      "authorHandle": "@drgeorgedavis",
+      "authorName": "George Davis",
+      "authorVerified": false,
+      "replyText": "@Core_EM The trap is the late presenter. As the parent alcohol is metabolized, the osmolal gap falls while the anion gap climbs, so a normal osm gap doesn't rule it out. If the story fits, start fomepizole and call poison control. Do you send a serum osm on every unexplained AG acidosis?",
+      "replyUrl": "https://x.com/drgeorgedavis/status/2139009956699349064",
+      "parent": {
+        "title": "Ep 129 Toxic Alcohols",
+        "url": "https://x.com/Core_EM/status/2138652485359112630",
+        "articleUrl": "https://coreem.net/podcast/episode-129-0-toxic-alcohols/",
+        "postedAt": "2026-12-31T10:04:21-05:00",
+        "postId": "2026-12-31|X|Ep 129 Toxic Alcohols"
+      },
+      "why": "EM physician (bio: ER physician) adds a correct teaching point and asks a direct practice question on the Ep 129 Toxic Alcohols #TBT video (1,884 views, 32 likes, 22 bookmarks).",
+      "draftText": "Not every one, but any AG acidosis without a clear cause like DKA, lactate or uremia gets an osm. A normal gap never talks me out of fomepizole if the story fits. Also watch for a lactate that looks too high for the picture, since glycolate can falsely raise it on some analyzers.",
+      "notes": [
+        "Clinical check: his point is accurate. Osmolal gap falls and anion gap rises as methanol or ethylene glycol is metabolized, and baseline osm gap varies widely, so a normal gap does not exclude toxic alcohol.",
+        "Clinical check: glycolate (ethylene glycol metabolite) can falsely elevate lactate on some lactate oxidase analyzers, especially some blood gas and point-of-care devices; this varies by lab, so worth confirming with your own lab if you want to keep that line.",
+        "Draft is exactly 280 characters; any edit needs a trim."
+      ],
+      "createdAt": "2027-01-01T12:22:09-05:00"
     }
   ]
 }
