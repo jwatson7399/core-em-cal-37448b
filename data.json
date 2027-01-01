@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T14:16:04-05:00",
+  "generatedAt": "2026-12-31T19:03:20-05:00",
   "dataAsOf": "Thursday, December 31, 2026, 2:15 PM ET",
   "today": "2026-12-31",
   "igPaused": false,
@@ -1902,12 +1902,37 @@
       "format": "carousel",
       "slotType": "X",
       "author": "Alexandra Ortego, MD",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "TO MAKE",
+      "postText": "Aortic dissection is rare.\nMissing it is not something you forget.\n\nSwipe for the clues that should make you think dissection.\n\nBy Alexandra Ortego, MD\nhttps://coreem.net/core/aortic-dissection/\n#FOAMed #EmergencyMedicine",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/1imkBuOi-SsoBn_F4VtS6fDKwKYROdPG5"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1WIyoefdzjPAy6w1VXq9d8Pm7X29Yicys/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1XpdW6KQHSdf0O9YWINywgBYt4HKOqbtf/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1LDL7TXu45484YmUozYHAK4uGNQg2Wx3d/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1a5t53uBUKIFuUgiT7rWEVz0ejXGGpwex/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1WPfmXCrEhcsseLVgE6mlLy7zPfb-Il2r/view"
+        }
+      ],
+      "sheetStatus": "READY",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:aortic-dissection-card1.jpg",
+      "ratio": "1080/1350",
       "time": "8:00 AM ET",
       "captions": [
         "Aortic dissection is rare.\nMissing it is not something you forget.\n\nSwipe for the clues that should make you think dissection.\n\nBy Alexandra Ortego, MD\nhttps://coreem.net/core/aortic-dissection/\n#FOAMed #EmergencyMedicine",
@@ -4402,12 +4427,37 @@
       "format": "carousel",
       "slotType": "MIRROR X",
       "author": "",
-      "postText": "",
-      "media": [],
-      "sheetStatus": "TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: mirror row created for the X card set on Sat 2027-01-02 (Julian t445u). IG caption options are in captions.json.",
+      "postText": "Aortic dissection is rare.\nMissing it is not something you forget.\n\nSwipe for the clues that should make you think dissection.\n\nBy Alexandra Ortego, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd",
+      "media": [
+        {
+          "label": "post_ready folder (1080x1350, post from these)",
+          "href": "https://drive.google.com/drive/folders/1imkBuOi-SsoBn_F4VtS6fDKwKYROdPG5"
+        },
+        {
+          "label": "Preview all (PDF)",
+          "href": "https://drive.google.com/file/d/1WIyoefdzjPAy6w1VXq9d8Pm7X29Yicys/view"
+        },
+        {
+          "label": "Card 1",
+          "href": "https://drive.google.com/file/d/1XpdW6KQHSdf0O9YWINywgBYt4HKOqbtf/view"
+        },
+        {
+          "label": "Card 2",
+          "href": "https://drive.google.com/file/d/1LDL7TXu45484YmUozYHAK4uGNQg2Wx3d/view"
+        },
+        {
+          "label": "Card 3",
+          "href": "https://drive.google.com/file/d/1a5t53uBUKIFuUgiT7rWEVz0ejXGGpwex/view"
+        },
+        {
+          "label": "Card 4",
+          "href": "https://drive.google.com/file/d/1WPfmXCrEhcsseLVgE6mlLy7zPfb-Il2r/view"
+        }
+      ],
+      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day (Infographic Schedule slot 29, row 32). 2026-12-31: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 Medium. Claude Opus 5.6 Medium audit PASS on all 4 cards (v2, 2026-12-31): /workspace/coreem/daily/2026-12-31/aortic_dissection/claude_audit_v2.md. Drive folder Core EM Infographics / Aortic Dissection: https://drive.google.com/drive/folders/1S4VJLK6z7ch0nX9aM3HkmP1_YA8m5nEv. post_ready: https://drive.google.com/drive/folders/1imkBuOi-SsoBn_F4VtS6fDKwKYROdPG5. Preview all (PDF): https://drive.google.com/file/d/1WIyoefdzjPAy6w1VXq9d8Pm7X29Yicys/view. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself. Earlier: TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: mirror row created for the X card set on Sat 2027-01-02 (Julian t445u). IG caption options are in captions.json.",
       "posted": false,
-      "thumb": "",
-      "ratio": "",
+      "thumb": "asset:aortic-dissection-card1.jpg",
+      "ratio": "1080/1350",
       "time": "10:00 AM ET",
       "captions": [
         "Aortic dissection is rare.\nMissing it is not something you forget.\n\nSwipe for the clues that should make you think dissection.\n\nBy Alexandra Ortego, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd",
@@ -5572,16 +5622,6 @@
       ]
     },
     {
-      "id": "2027-01-02|X|Aortic Dissection",
-      "date": "2027-01-02",
-      "platform": "X",
-      "title": "Aortic Dissection",
-      "gaps": [
-        "needs media made",
-        "no post text"
-      ]
-    },
-    {
       "id": "2027-01-16|X|Spinal Epidural Abscess",
       "date": "2027-01-16",
       "platform": "X",
@@ -6296,16 +6336,6 @@
       "date": "2027-01-19",
       "platform": "IG",
       "title": "Hyperkalemia",
-      "gaps": [
-        "no media link",
-        "no post text"
-      ]
-    },
-    {
-      "id": "2027-01-02|IG|Aortic Dissection",
-      "date": "2027-01-02",
-      "platform": "IG",
-      "title": "Aortic Dissection",
       "gaps": [
         "no media link",
         "no post text"
