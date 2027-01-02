@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T12:22:13-05:00",
-  "dataAsOf": "Friday, January 1, 2027, 8:42 AM ET",
-  "today": "2027-01-01",
+  "generatedAt": "2027-01-02T08:39:12-05:00",
+  "dataAsOf": "Saturday, January 2, 2027, 8:39 AM ET",
+  "today": "2027-01-02",
   "igPaused": false,
   "posts": [
     {
@@ -1929,16 +1929,11 @@
           "href": "https://drive.google.com/file/d/1WPfmXCrEhcsseLVgE6mlLy7zPfb-Il2r/view"
         }
       ],
-      "sheetStatus": "READY",
-      "posted": false,
+      "sheetStatus": "POSTED 2027-01-01 5:31 PM ET https://x.com/Core_EM/status/2139127301925453916",
+      "posted": true,
       "thumb": "asset:aortic-dissection-card1.jpg",
       "ratio": "1080/1350",
-      "time": "8:00 AM ET",
-      "captions": [
-        "Aortic dissection is rare.\nMissing it is not something you forget.\n\nSwipe for the clues that should make you think dissection.\n\nBy Alexandra Ortego, MD\nhttps://coreem.net/core/aortic-dissection/\n#FOAMed #EmergencyMedicine",
-        "Chest pain plus something that doesn't fit.\nThink aorta.\n\nSwipe for how to catch and treat aortic dissection.\n\nBy Alexandra Ortego, MD\nhttps://coreem.net/core/aortic-dissection/\n#FOAMed #EmergencyMedicine",
-        "The deadliest chest pain\noften looks like something more common.\n\nSwipe for an ED approach to aortic dissection.\n\nBy Alexandra Ortego, MD\nhttps://coreem.net/core/aortic-dissection/\n#FOAMed #EmergencyMedicine"
-      ]
+      "time": "8:00 AM ET"
     },
     {
       "id": "2027-01-16|X|Spinal Epidural Abscess",
@@ -4454,16 +4449,11 @@
           "href": "https://drive.google.com/file/d/1WPfmXCrEhcsseLVgE6mlLy7zPfb-Il2r/view"
         }
       ],
-      "sheetStatus": "READY. Post time: 10:00 AM ET. Mirror of the X card post the same day (Infographic Schedule slot 29, row 32). 2026-12-31: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 Medium. Claude Opus 5.6 Medium audit PASS on all 4 cards (v2, 2026-12-31): /workspace/coreem/daily/2026-12-31/aortic_dissection/claude_audit_v2.md. Drive folder Core EM Infographics / Aortic Dissection: https://drive.google.com/drive/folders/1S4VJLK6z7ch0nX9aM3HkmP1_YA8m5nEv. post_ready: https://drive.google.com/drive/folders/1imkBuOi-SsoBn_F4VtS6fDKwKYROdPG5. Preview all (PDF): https://drive.google.com/file/d/1WIyoefdzjPAy6w1VXq9d8Pm7X29Yicys/view. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself. Earlier: TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: mirror row created for the X card set on Sat 2027-01-02 (Julian t445u). IG caption options are in captions.json.",
-      "posted": false,
+      "sheetStatus": "POSTED 2027-01-01 5:32 PM ET https://www.instagram.com/core.em/p/Dhq4hoyIKXV/ (found by read-only browser check of @core.em on 2027-01-02 morning). Earlier: READY. Post time: 10:00 AM ET. Mirror of the X card post the same day (Infographic Schedule slot 29, row 32). 2026-12-31: 4-card set finished (1080x1350), made with ChatGPT Astra 6.3 Medium. Claude Opus 5.6 Medium audit PASS on all 4 cards (v2, 2026-12-31): /workspace/coreem/daily/2026-12-31/aortic_dissection/claude_audit_v2.md. Drive folder Core EM Infographics / Aortic Dissection: https://drive.google.com/drive/folders/1S4VJLK6z7ch0nX9aM3HkmP1_YA8m5nEv. post_ready: https://drive.google.com/drive/folders/1imkBuOi-SsoBn_F4VtS6fDKwKYROdPG5. Preview all (PDF): https://drive.google.com/file/d/1WIyoefdzjPAy6w1VXq9d8Pm7X29Yicys/view. Three caption options for X and IG are in the Core EM Calendar app. Julian posts himself. Earlier: TO WRITE. Post time: 10:00 AM ET. Aligned 2026-12-02 to match X: mirror row created for the X card set on Sat 2027-01-02 (Julian t445u). IG caption options are in captions.json.",
+      "posted": true,
       "thumb": "asset:aortic-dissection-card1.jpg",
       "ratio": "1080/1350",
-      "time": "10:00 AM ET",
-      "captions": [
-        "Aortic dissection is rare.\nMissing it is not something you forget.\n\nSwipe for the clues that should make you think dissection.\n\nBy Alexandra Ortego, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd",
-        "Chest pain plus something that doesn't fit.\nThink aorta.\n\nSwipe for how to catch and treat aortic dissection.\n\nBy Alexandra Ortego, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd",
-        "The deadliest chest pain\noften looks like something more common.\n\nSwipe for an ED approach to aortic dissection.\n\nBy Alexandra Ortego, MD\nFull review at coreem.net (link in bio)\n#FOAMed #EmergencyMedicine #MedEd"
-      ]
+      "time": "10:00 AM ET"
     },
     {
       "id": "2027-01-16|IG|Spinal Epidural Abscess",
