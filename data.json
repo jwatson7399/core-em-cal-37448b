@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T08:39:12-05:00",
+  "generatedAt": "2027-01-02T12:18:57-05:00",
   "dataAsOf": "Saturday, January 2, 2027, 8:39 AM ET",
   "today": "2027-01-02",
   "igPaused": false,
@@ -6894,6 +6894,32 @@
         "Draft is exactly 280 characters; any edit needs a trim."
       ],
       "createdAt": "2027-01-01T12:22:09-05:00"
+    },
+    {
+      "id": "x-reply-2027-01-02-aortic-dissection-drgeorgedavis-cta-clue",
+      "status": "pending",
+      "platform": "X",
+      "account": "@Core_EM",
+      "authorHandle": "@drgeorgedavis",
+      "authorName": "George Davis, MD",
+      "authorVerified": false,
+      "replyText": "@Core_EM Great set of clues. CTA is easy to get, so the real miss is not thinking of it. Chest pain with syncope, back pain with a neuro deficit, or \"ACS\" that doesn't quite fit should all push you to scan. Which clue most often gets you to order the CTA?",
+      "replyUrl": "https://x.com/drgeorgedavis/status/2139376356311904575",
+      "parent": {
+        "title": "Aortic Dissection",
+        "url": "https://x.com/Core_EM/status/2139127301925453916",
+        "articleUrl": "https://coreem.net/core/aortic-dissection/",
+        "postedAt": "2027-01-01T17:31:06-05:00",
+        "postId": "2027-01-02|X|Aortic Dissection"
+      },
+      "why": "EM physician adds correct red flags and asks a direct practice question on the high-performing Aortic Dissection card set (6,181 views, 145 likes, 78 bookmarks).",
+      "draftText": "Pain plus something that doesn't fit one organ system. Chest pain with a neuro deficit, syncope, or a pulse or BP difference between arms. Abrupt pain that is worst at onset too. If the story is high risk, a normal mediastinum or negative D-dimer doesn't talk me out of the scan.",
+      "notes": [
+        "Clinical check: his red flags are accurate (syncope, neuro deficit, atypical ACS). Pulse or BP differential and abrupt, worst-at-onset pain are standard ADD-RS high-risk features.",
+        "Clinical check: normal mediastinum on CXR does not exclude dissection, and guidelines (ACEP/ADvISED) support D-dimer only to help rule out in low-risk patients (ADD-RS 0 to 1), not high risk, so the last line stays conservative.",
+        "Draft is 279 characters."
+      ],
+      "createdAt": "2027-01-02T12:18:53-05:00"
     }
   ]
 }
